@@ -1,0 +1,1695 @@
+{
+  "version": 1,
+  "mode": "blocks",
+  "stages": [
+    {
+      "level": 1,
+      "stage": 1,
+      "questions": [
+        "blocks/01",
+        "blocks/02",
+        "blocks/03",
+        "blocks/04",
+        "blocks/13",
+        "blocks/11",
+        "blocks/09"
+      ],
+      "extra": [
+        "blocks/13",
+        "blocks/11",
+        "blocks/09"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 2,
+      "questions": [
+        "blocks/05",
+        "blocks/06",
+        "blocks/07",
+        "blocks/08",
+        "blocks/01",
+        "blocks/15",
+        "blocks/04"
+      ],
+      "extra": [
+        "blocks/01",
+        "blocks/15",
+        "blocks/04"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 3,
+      "questions": [
+        "blocks/09",
+        "blocks/10",
+        "blocks/11",
+        "blocks/12",
+        "blocks/03",
+        "blocks/02",
+        "blocks/08"
+      ],
+      "extra": [
+        "blocks/03",
+        "blocks/02",
+        "blocks/08"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 4,
+      "questions": [
+        "blocks/13",
+        "blocks/14",
+        "blocks/15",
+        "blocks/16",
+        "blocks/08",
+        "blocks/04",
+        "blocks/12"
+      ],
+      "extra": [
+        "blocks/08",
+        "blocks/04",
+        "blocks/12"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 1,
+      "questions": [
+        "blocks/17",
+        "blocks/18",
+        "blocks/19",
+        "blocks/20",
+        "blocks/23",
+        "blocks/25",
+        "blocks/31"
+      ],
+      "extra": [
+        "blocks/23",
+        "blocks/25",
+        "blocks/31"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 2,
+      "questions": [
+        "blocks/21",
+        "blocks/22",
+        "blocks/23",
+        "blocks/24",
+        "blocks/28",
+        "blocks/31",
+        "blocks/20"
+      ],
+      "extra": [
+        "blocks/28",
+        "blocks/31",
+        "blocks/20"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 3,
+      "questions": [
+        "blocks/25",
+        "blocks/26",
+        "blocks/27",
+        "blocks/28",
+        "blocks/22",
+        "blocks/23",
+        "blocks/17"
+      ],
+      "extra": [
+        "blocks/22",
+        "blocks/23",
+        "blocks/17"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 4,
+      "questions": [
+        "blocks/29",
+        "blocks/30",
+        "blocks/31",
+        "blocks/32",
+        "blocks/24",
+        "blocks/19",
+        "blocks/18"
+      ],
+      "extra": [
+        "blocks/24",
+        "blocks/19",
+        "blocks/18"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 1,
+      "questions": [
+        "blocks/33",
+        "blocks/34",
+        "blocks/35",
+        "blocks/36",
+        "blocks/42",
+        "blocks/43",
+        "blocks/46"
+      ],
+      "extra": [
+        "blocks/42",
+        "blocks/43",
+        "blocks/46"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 2,
+      "questions": [
+        "blocks/37",
+        "blocks/38",
+        "blocks/39",
+        "blocks/40",
+        "blocks/34",
+        "blocks/44",
+        "blocks/41"
+      ],
+      "extra": [
+        "blocks/34",
+        "blocks/44",
+        "blocks/41"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 3,
+      "questions": [
+        "blocks/41",
+        "blocks/42",
+        "blocks/43",
+        "blocks/44",
+        "blocks/34",
+        "blocks/36",
+        "blocks/37"
+      ],
+      "extra": [
+        "blocks/34",
+        "blocks/36",
+        "blocks/37"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 4,
+      "questions": [
+        "blocks/45",
+        "blocks/46",
+        "blocks/47",
+        "blocks/48",
+        "blocks/34",
+        "blocks/44",
+        "blocks/41"
+      ],
+      "extra": [
+        "blocks/34",
+        "blocks/44",
+        "blocks/41"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "uid": "blocks/01",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "2"
+        },
+        {
+          "id": "2",
+          "text": "1"
+        },
+        {
+          "id": "3",
+          "text": "4"
+        },
+        {
+          "id": "4",
+          "text": "5"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/01.png",
+      "solution": "shapes/blocks/01_answer.png",
+      "layerCounts": [
+        2
+      ]
+    },
+    {
+      "uid": "blocks/02",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "1"
+        },
+        {
+          "id": "2",
+          "text": "2"
+        },
+        {
+          "id": "3",
+          "text": "3"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/02.png",
+      "solution": "shapes/blocks/02_answer.png",
+      "layerCounts": [
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/03",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "1"
+        },
+        {
+          "id": "2",
+          "text": "3"
+        },
+        {
+          "id": "3",
+          "text": "2"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/03.png",
+      "solution": "shapes/blocks/03_answer.png",
+      "layerCounts": [
+        2
+      ]
+    },
+    {
+      "uid": "blocks/04",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "2"
+        },
+        {
+          "id": "2",
+          "text": "1"
+        },
+        {
+          "id": "3",
+          "text": "3"
+        },
+        {
+          "id": "4",
+          "text": "6"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/04.png",
+      "solution": "shapes/blocks/04_answer.png",
+      "layerCounts": [
+        3
+      ]
+    },
+    {
+      "uid": "blocks/05",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "2"
+        },
+        {
+          "id": "2",
+          "text": "3"
+        },
+        {
+          "id": "3",
+          "text": "1"
+        },
+        {
+          "id": "4",
+          "text": "6"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/05.png",
+      "solution": "shapes/blocks/05_answer.png",
+      "layerCounts": [
+        2,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/06",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "3"
+        },
+        {
+          "id": "2",
+          "text": "2"
+        },
+        {
+          "id": "3",
+          "text": "4"
+        },
+        {
+          "id": "4",
+          "text": "6"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/06.png",
+      "solution": "shapes/blocks/06_answer.png",
+      "layerCounts": [
+        2,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/07",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "3"
+        },
+        {
+          "id": "2",
+          "text": "5"
+        },
+        {
+          "id": "3",
+          "text": "4"
+        },
+        {
+          "id": "4",
+          "text": "6"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/07.png",
+      "solution": "shapes/blocks/07_answer.png",
+      "layerCounts": [
+        4
+      ]
+    },
+    {
+      "uid": "blocks/08",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "3"
+        },
+        {
+          "id": "2",
+          "text": "7"
+        },
+        {
+          "id": "3",
+          "text": "6"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/08.png",
+      "solution": "shapes/blocks/08_answer.png",
+      "layerCounts": [
+        3,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/09",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "3"
+        },
+        {
+          "id": "2",
+          "text": "5"
+        },
+        {
+          "id": "3",
+          "text": "7"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/09.png",
+      "solution": "shapes/blocks/09_answer.png",
+      "layerCounts": [
+        4
+      ]
+    },
+    {
+      "uid": "blocks/10",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "4"
+        },
+        {
+          "id": "2",
+          "text": "8"
+        },
+        {
+          "id": "3",
+          "text": "6"
+        },
+        {
+          "id": "4",
+          "text": "5"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/10.png",
+      "solution": "shapes/blocks/10_answer.png",
+      "layerCounts": [
+        3,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/11",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "4"
+        },
+        {
+          "id": "2",
+          "text": "5"
+        },
+        {
+          "id": "3",
+          "text": "3"
+        },
+        {
+          "id": "4",
+          "text": "6"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/11.png",
+      "solution": "shapes/blocks/11_answer.png",
+      "layerCounts": [
+        3,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/12",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "5"
+        },
+        {
+          "id": "2",
+          "text": "4"
+        },
+        {
+          "id": "3",
+          "text": "6"
+        },
+        {
+          "id": "4",
+          "text": "3"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/12.png",
+      "solution": "shapes/blocks/12_answer.png",
+      "layerCounts": [
+        5
+      ]
+    },
+    {
+      "uid": "blocks/13",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "5"
+        },
+        {
+          "id": "2",
+          "text": "6"
+        },
+        {
+          "id": "3",
+          "text": "7"
+        },
+        {
+          "id": "4",
+          "text": "4"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/13.png",
+      "solution": "shapes/blocks/13_answer.png",
+      "layerCounts": [
+        6
+      ]
+    },
+    {
+      "uid": "blocks/14",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "5"
+        },
+        {
+          "id": "2",
+          "text": "4"
+        },
+        {
+          "id": "3",
+          "text": "8"
+        },
+        {
+          "id": "4",
+          "text": "6"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/14.png",
+      "solution": "shapes/blocks/14_answer.png",
+      "layerCounts": [
+        6
+      ]
+    },
+    {
+      "uid": "blocks/15",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "5"
+        },
+        {
+          "id": "2",
+          "text": "4"
+        },
+        {
+          "id": "3",
+          "text": "6"
+        },
+        {
+          "id": "4",
+          "text": "9"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/15.png",
+      "solution": "shapes/blocks/15_answer.png",
+      "layerCounts": [
+        4,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/16",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "7"
+        },
+        {
+          "id": "2",
+          "text": "6"
+        },
+        {
+          "id": "3",
+          "text": "8"
+        },
+        {
+          "id": "4",
+          "text": "10"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/16.png",
+      "solution": "shapes/blocks/16_answer.png",
+      "layerCounts": [
+        7
+      ]
+    },
+    {
+      "uid": "blocks/17",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "6"
+        },
+        {
+          "id": "2",
+          "text": "10"
+        },
+        {
+          "id": "3",
+          "text": "8"
+        },
+        {
+          "id": "4",
+          "text": "7"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/17.png",
+      "solution": "shapes/blocks/17_answer.png",
+      "layerCounts": [
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/18",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "6"
+        },
+        {
+          "id": "2",
+          "text": "7"
+        },
+        {
+          "id": "3",
+          "text": "5"
+        },
+        {
+          "id": "4",
+          "text": "10"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/18.png",
+      "solution": "shapes/blocks/18_answer.png",
+      "layerCounts": [
+        6,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/19",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "6"
+        },
+        {
+          "id": "2",
+          "text": "5"
+        },
+        {
+          "id": "3",
+          "text": "10"
+        },
+        {
+          "id": "4",
+          "text": "7"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/19.png",
+      "solution": "shapes/blocks/19_answer.png",
+      "layerCounts": [
+        4,
+        3
+      ]
+    },
+    {
+      "uid": "blocks/20",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "8"
+        },
+        {
+          "id": "2",
+          "text": "6"
+        },
+        {
+          "id": "3",
+          "text": "9"
+        },
+        {
+          "id": "4",
+          "text": "7"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/20.png",
+      "solution": "shapes/blocks/20_answer.png",
+      "layerCounts": [
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/21",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "7"
+        },
+        {
+          "id": "2",
+          "text": "11"
+        },
+        {
+          "id": "3",
+          "text": "9"
+        },
+        {
+          "id": "4",
+          "text": "8"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/21.png",
+      "solution": "shapes/blocks/21_answer.png",
+      "layerCounts": [
+        5,
+        2,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/22",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "8"
+        },
+        {
+          "id": "2",
+          "text": "7"
+        },
+        {
+          "id": "3",
+          "text": "6"
+        },
+        {
+          "id": "4",
+          "text": "10"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/22.png",
+      "solution": "shapes/blocks/22_answer.png",
+      "layerCounts": [
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/23",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "8"
+        },
+        {
+          "id": "2",
+          "text": "9"
+        },
+        {
+          "id": "3",
+          "text": "11"
+        },
+        {
+          "id": "4",
+          "text": "7"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/23.png",
+      "solution": "shapes/blocks/23_answer.png",
+      "layerCounts": [
+        7,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/24",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "9"
+        },
+        {
+          "id": "2",
+          "text": "7"
+        },
+        {
+          "id": "3",
+          "text": "8"
+        },
+        {
+          "id": "4",
+          "text": "10"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/24.png",
+      "solution": "shapes/blocks/24_answer.png",
+      "layerCounts": [
+        6,
+        2,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/25",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "8"
+        },
+        {
+          "id": "2",
+          "text": "9"
+        },
+        {
+          "id": "3",
+          "text": "12"
+        },
+        {
+          "id": "4",
+          "text": "10"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/25.png",
+      "solution": "shapes/blocks/25_answer.png",
+      "layerCounts": [
+        5,
+        2,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/26",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "9"
+        },
+        {
+          "id": "2",
+          "text": "10"
+        },
+        {
+          "id": "3",
+          "text": "13"
+        },
+        {
+          "id": "4",
+          "text": "12"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/26.png",
+      "solution": "shapes/blocks/26_answer.png",
+      "layerCounts": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/27",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "8"
+        },
+        {
+          "id": "2",
+          "text": "12"
+        },
+        {
+          "id": "3",
+          "text": "10"
+        },
+        {
+          "id": "4",
+          "text": "11"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/27.png",
+      "solution": "shapes/blocks/27_answer.png",
+      "layerCounts": [
+        7,
+        2,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/28",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "8"
+        },
+        {
+          "id": "2",
+          "text": "13"
+        },
+        {
+          "id": "3",
+          "text": "10"
+        },
+        {
+          "id": "4",
+          "text": "9"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/28.png",
+      "solution": "shapes/blocks/28_answer.png",
+      "layerCounts": [
+        7,
+        2,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/29",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "11"
+        },
+        {
+          "id": "2",
+          "text": "9"
+        },
+        {
+          "id": "3",
+          "text": "14"
+        },
+        {
+          "id": "4",
+          "text": "12"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/29.png",
+      "solution": "shapes/blocks/29_answer.png",
+      "layerCounts": [
+        7,
+        2,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/30",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "9"
+        },
+        {
+          "id": "2",
+          "text": "13"
+        },
+        {
+          "id": "3",
+          "text": "10"
+        },
+        {
+          "id": "4",
+          "text": "11"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/30.png",
+      "solution": "shapes/blocks/30_answer.png",
+      "layerCounts": [
+        5,
+        5,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/31",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "10"
+        },
+        {
+          "id": "2",
+          "text": "14"
+        },
+        {
+          "id": "3",
+          "text": "11"
+        },
+        {
+          "id": "4",
+          "text": "12"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/31.png",
+      "solution": "shapes/blocks/31_answer.png",
+      "layerCounts": [
+        7,
+        3,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/32",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "10"
+        },
+        {
+          "id": "2",
+          "text": "14"
+        },
+        {
+          "id": "3",
+          "text": "12"
+        },
+        {
+          "id": "4",
+          "text": "13"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/32.png",
+      "solution": "shapes/blocks/32_answer.png",
+      "layerCounts": [
+        7,
+        3,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/33",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "9"
+        },
+        {
+          "id": "2",
+          "text": "14"
+        },
+        {
+          "id": "3",
+          "text": "12"
+        },
+        {
+          "id": "4",
+          "text": "10"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/33.png",
+      "solution": "shapes/blocks/33_answer.png",
+      "layerCounts": [
+        5,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/34",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "12"
+        },
+        {
+          "id": "2",
+          "text": "9"
+        },
+        {
+          "id": "3",
+          "text": "11"
+        },
+        {
+          "id": "4",
+          "text": "14"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/34.png",
+      "solution": "shapes/blocks/34_answer.png",
+      "layerCounts": [
+        6,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/35",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "8"
+        },
+        {
+          "id": "2",
+          "text": "14"
+        },
+        {
+          "id": "3",
+          "text": "15"
+        },
+        {
+          "id": "4",
+          "text": "13"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/35.png",
+      "solution": "shapes/blocks/35_answer.png",
+      "layerCounts": [
+        8,
+        4,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/36",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "9"
+        },
+        {
+          "id": "2",
+          "text": "11"
+        },
+        {
+          "id": "3",
+          "text": "13"
+        },
+        {
+          "id": "4",
+          "text": "15"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/36.png",
+      "solution": "shapes/blocks/36_answer.png",
+      "layerCounts": [
+        8,
+        4,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/37",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "10"
+        },
+        {
+          "id": "2",
+          "text": "12"
+        },
+        {
+          "id": "3",
+          "text": "16"
+        },
+        {
+          "id": "4",
+          "text": "14"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/37.png",
+      "solution": "shapes/blocks/37_answer.png",
+      "layerCounts": [
+        7,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/38",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "10"
+        },
+        {
+          "id": "2",
+          "text": "14"
+        },
+        {
+          "id": "3",
+          "text": "16"
+        },
+        {
+          "id": "4",
+          "text": "17"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/38.png",
+      "solution": "shapes/blocks/38_answer.png",
+      "layerCounts": [
+        8,
+        4,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/39",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "11"
+        },
+        {
+          "id": "2",
+          "text": "14"
+        },
+        {
+          "id": "3",
+          "text": "17"
+        },
+        {
+          "id": "4",
+          "text": "15"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/39.png",
+      "solution": "shapes/blocks/39_answer.png",
+      "layerCounts": [
+        7,
+        5,
+        3
+      ]
+    },
+    {
+      "uid": "blocks/40",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "15"
+        },
+        {
+          "id": "2",
+          "text": "11"
+        },
+        {
+          "id": "3",
+          "text": "18"
+        },
+        {
+          "id": "4",
+          "text": "14"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/40.png",
+      "solution": "shapes/blocks/40_answer.png",
+      "layerCounts": [
+        9,
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/41",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "16"
+        },
+        {
+          "id": "2",
+          "text": "11"
+        },
+        {
+          "id": "3",
+          "text": "17"
+        },
+        {
+          "id": "4",
+          "text": "14"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/41.png",
+      "solution": "shapes/blocks/41_answer.png",
+      "layerCounts": [
+        9,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/42",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "12"
+        },
+        {
+          "id": "2",
+          "text": "16"
+        },
+        {
+          "id": "3",
+          "text": "18"
+        },
+        {
+          "id": "4",
+          "text": "15"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/42.png",
+      "solution": "shapes/blocks/42_answer.png",
+      "layerCounts": [
+        8,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "uid": "blocks/43",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "12"
+        },
+        {
+          "id": "2",
+          "text": "17"
+        },
+        {
+          "id": "3",
+          "text": "19"
+        },
+        {
+          "id": "4",
+          "text": "18"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/43.png",
+      "solution": "shapes/blocks/43_answer.png",
+      "layerCounts": [
+        8,
+        6,
+        3
+      ]
+    },
+    {
+      "uid": "blocks/44",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "17"
+        },
+        {
+          "id": "2",
+          "text": "12"
+        },
+        {
+          "id": "3",
+          "text": "19"
+        },
+        {
+          "id": "4",
+          "text": "15"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/blocks/44.png",
+      "solution": "shapes/blocks/44_answer.png",
+      "layerCounts": [
+        8,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/45",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "12"
+        },
+        {
+          "id": "2",
+          "text": "20"
+        },
+        {
+          "id": "3",
+          "text": "18"
+        },
+        {
+          "id": "4",
+          "text": "17"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/45.png",
+      "solution": "shapes/blocks/45_answer.png",
+      "layerCounts": [
+        8,
+        5,
+        3,
+        2
+      ]
+    },
+    {
+      "uid": "blocks/46",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "13"
+        },
+        {
+          "id": "2",
+          "text": "16"
+        },
+        {
+          "id": "3",
+          "text": "18"
+        },
+        {
+          "id": "4",
+          "text": "17"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/blocks/46.png",
+      "solution": "shapes/blocks/46_answer.png",
+      "layerCounts": [
+        7,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "uid": "blocks/47",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "13"
+        },
+        {
+          "id": "2",
+          "text": "19"
+        },
+        {
+          "id": "3",
+          "text": "20"
+        },
+        {
+          "id": "4",
+          "text": "21"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/blocks/47.png",
+      "solution": "shapes/blocks/47_answer.png",
+      "layerCounts": [
+        9,
+        6,
+        4
+      ]
+    },
+    {
+      "uid": "blocks/48",
+      "mode": "blocks",
+      "text": "つみきは ぜんぶで なんこ？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "14"
+        },
+        {
+          "id": "2",
+          "text": "22"
+        },
+        {
+          "id": "3",
+          "text": "20"
+        },
+        {
+          "id": "4",
+          "text": "19"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/blocks/48.png",
+      "solution": "shapes/blocks/48_answer.png",
+      "layerCounts": [
+        8,
+        6,
+        3,
+        2
+      ]
+    }
+  ]
+}

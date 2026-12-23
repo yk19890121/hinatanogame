@@ -21,7 +21,28 @@ const UI = (() => {
 
   function init(g) {
     game = g;
-    for (const k of ['title', 'select', 'settings', 'pause', 'clear', 'over', 'read']) screens[k] = $('scr' + k[0].toUpperCase() + k.slice(1));
+    for (const k of ['title', 'select', 'settings', 'pause', 'clear', 'over', 'read', 'learn', 'load']) screens[k] = $('scr' + k[0].toUpperCase() + k.slice(1));
+    let titleMode;
+    click('btnLearn', () => {
+      titleMode = game.playMode;
+      Sound.play('select');
+      show('learn');
+    });
+    click('btnLearnBack', () => {
+      game.setPlayMode(titleMode);
+      syncMode();
+      game.toTitle();
+    });
+    LearnUI.menu(mode => {
+      game.setPlayMode(mode);
+      syncMode();
+      game.openSelect();
+    });
+    click('loadRetry', () => game.enterStage(game.lessonIndex));
+    click('loadBack', () => {
+      game.cancelLesson();
+      game.openSelect();
+    });
     initReading();
     initChoices();
     click('btnPlay', () => {
@@ -45,7 +66,8 @@ const UI = (() => {
     click('btnFull', toggleFull);
     click('btnSelBack', () => {
       Sound.play('select');
-      game.toTitle();
+      if (game.lesson) show('learn');
+      else game.toTitle();
     });
     // むずかしさ（きりかえても BGM は あたまに もどさない）
     // 1〜5: けいさん、6〜8: ぶんしょうもんだい（いろと くぎりで わける。オトナモードでは 6〜8 を かくす）
@@ -270,16 +292,22 @@ const UI = (() => {
     }
     // えらんでいる むずかしさ の ★ だけ を かきなおす（ふるい ひょうじを のこさない）。★は モードごと
     const lv = game.levelNo, adult = game.adult, kokugo = game.kokugo, AL = ADULT_LEVELS[lv - 1];
-    $('selMode').textContent = adult ? 'おとなモード（さんすう）' : kokugo ? 'こくごモード' : 'さんすうモード';
+    const lesson = game.lesson;
+    $('selMode').textContent = lesson ? lesson.name : adult ? 'おとなモード（さんすう）' : kokugo ? 'こくごモード' : 'さんすうモード';
     $('selMode').classList.toggle('adult', adult);
     $('selMode').classList.toggle('kokugo', kokugo);
-    const levelsOf = adult ? ADULT_LEVELS : kokugo ? KOKUGO_LEVELS : [...LEVELS, ...WORD_LEVELS];
-    const word = !adult && !kokugo && lv >= WORD_LV0;
+    const standard = [...LEVELS, ...WORD_LEVELS];
+    const levelsOf = adult ? ADULT_LEVELS : kokugo ? KOKUGO_LEVELS : standard;
+    $('levelSel').classList.toggle('lesson', !!lesson);
+    document.querySelector('.level-cap').textContent = lesson ? 'コース' : 'むずかしさ';
+    const word = !lesson && !adult && !kokugo && lv >= WORD_LV0;
     $('levelSel').querySelectorAll('button').forEach((b) => {
       const L = levelsOf[Number(b.dataset.lv) - 1];
-      b.hidden = !L;
+      b.hidden = lesson ? Number(b.dataset.lv) > lesson.levels : !L;
+      b.classList.toggle('word', !lesson && Number(b.dataset.lv) >= WORD_LV0);
+      b.querySelector('b').textContent = lesson ? b.dataset.lv : standard[b.dataset.lv - 1].label;
       b.classList.toggle('on', Number(b.dataset.lv) === lv);
-      if (L) b.querySelector('small').textContent = L.sub;
+      if (L) b.querySelector('small').textContent = lesson ? '' : L.sub;
     });
     grid.dataset.lv = lv;
     grid.querySelectorAll('.stage-card').forEach((b) => {
@@ -289,13 +317,14 @@ const UI = (() => {
       b.querySelector('.num').textContent = `${lv}-${i + 1}`;
       // オトナは 4ステージとも その レベルの もんだい。こくごは 物語の だいめい（ない ときは じゅんびちゅう）
       let label = adult ? AL.sub : word ? `ぶんしょう ${STAGE_LABEL[i]}` : STAGE_LABEL[i], locked = false;
+      if (lesson) label = 'クイズ 7もん';
       if (kokugo) {
         const r = Kokugo.get(lv, i + 1);
         if (!r) { label = 'よみこみちゅう…'; waitCards(lv, i); }
         else if (r.status === 'ok') label = r.data.title || `ものがたり ${i + 1}`;
         else { label = r.status === 'error' ? 'データ エラー' : 'じゅんびちゅう'; locked = true; }
       }
-      b.querySelector('.op').textContent = adult ? AL.mark : kokugo ? 'あ' : STAGES[i].mark;
+      b.querySelector('.op').textContent = lesson ? '？' : adult ? AL.mark : kokugo ? 'あ' : STAGES[i].mark;
       b.querySelector('.card-label').textContent = label;
       b.classList.toggle('word', word);
       b.classList.toggle('kokugo', kokugo);
@@ -354,7 +383,7 @@ const UI = (() => {
     const el = $('modeTag'), adult = mode === 'adult';
     el.classList.toggle('adult', adult);
     el.classList.toggle('kokugo', mode === 'kokugo');
-    el.querySelector('.mode-name').textContent = adult ? 'おとな' : mode === 'kokugo' ? 'こくごモード' : 'さんすうモード';
+    el.querySelector('.mode-name').textContent = game.lesson ? game.lesson.name : adult ? 'おとな' : mode === 'kokugo' ? 'こくごモード' : 'さんすうモード';
     if (!adult) return;
     const s = Math.max(0, Math.ceil(sec));
     $('clockText').textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
@@ -494,9 +523,9 @@ const UI = (() => {
     $('cDb').textContent = r.db;
     const msgs = ['よく がんばったね！', 'すごい！ きんにくも さんすうも ばっちり！', 'かんぺき！ きみは さいきょうの マッチョだ！'];
     if (r.kokugo) msgs[1] = 'すごい！ きんにくも こくごも ばっちり！';
-    $('cMsg').textContent = r.last ? `レベル${r.lv} ぜんぶ クリア！ きみは ${r.kokugo ? 'こくご' : 'さんすう'}の チャンピオン！` : msgs[r.stars - 1];
-    $('btnNext').textContent = r.last ? 'むずかしさを えらぶ' : 'つぎの ステージへ';
-    $('clearLevel').textContent = `${r.adult ? 'おとなモード・' : r.kokugo ? 'こくごモード・' : ''}レベル${r.lv}${!r.adult && !r.kokugo && r.lv >= WORD_LV0 ? `（${WORD_LEVELS[r.lv - WORD_LV0].sub}）` : ''}・ステージ${game.stageIdx + 1}`;
+    $('cMsg').textContent = game.lesson ? ['さいごまで がんばったね！', 'すごい！ そのちょうし！', 'クイズの たつじんだ！'][r.stars - 1] : r.last ? `レベル${r.lv} ぜんぶ クリア！ きみは ${r.kokugo ? 'こくご' : 'さんすう'}の チャンピオン！` : msgs[r.stars - 1];
+    $('btnNext').textContent = r.last ? (game.lesson ? 'コースを えらぶ' : 'むずかしさを えらぶ') : 'つぎの ステージへ';
+    $('clearLevel').textContent = game.lesson ? `${game.lesson.name}　${r.lv}-${game.stageIdx+1}` : `${r.adult ? 'おとなモード・' : r.kokugo ? 'こくごモード・' : ''}レベル${r.lv}${!r.adult && !r.kokugo && r.lv >= WORD_LV0 ? `（${WORD_LEVELS[r.lv - WORD_LV0].sub}）` : ''}・ステージ${game.stageIdx + 1}`;
     $('cTimeBox').hidden = !r.adult;
     if (r.adult) $('cTime').textContent = `${Math.floor(r.left / 60)}:${String(r.left % 60).padStart(2, '0')}`;
     renderLog(r.log || []);
@@ -514,6 +543,7 @@ const UI = (() => {
   // でた じゅんに「しき ＝ こたえ」と ○／× → ○
   function renderLog(log) {
     const list = $('clearLog');
+    if (game.lesson) return LearnUI.review(list, game.lessonStage, log);
     if (!log.length) {
       list.innerHTML = '<li class="empty">もんだいは なかったよ</li>';
       return;

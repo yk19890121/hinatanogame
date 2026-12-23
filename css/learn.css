@@ -1,0 +1,95 @@
+.play-row { display:flex; align-items:center; gap:4vmin }
+#btnLearn { background:linear-gradient(#a2ffed,#49dacf 55%,#25b5d9); color:#092951; box-shadow:0 .8vmin #147590,inset 0 2px white; padding-inline:5vmin }
+#learnGrid { display:flex; flex-wrap:wrap; justify-content:center; width:min(95vw,155vh); gap:2.5vmin }
+.course {
+  word-break:keep-all; width:23%; height:25vmin; background:linear-gradient(white,#eaf4ff); border:solid .7vmin white;
+  color:#242252; font-size:clamp(16px,3.5vmin,34px); font-weight:900; line-height:1.2;
+  border-radius:4vmin; box-shadow:0 .9vmin #849cd1,0 1.6vmin 2vmin #09173980;
+}
+.course span { display:block; font-size:10vmin; margin-bottom:1vmin }
+.course:hover,.course:focus-visible { background:#ffed97 }
+.course:active,.choice:active:not(:disabled) { transform:translateY(3px) }
+.levels.lesson button { min-width:max(44px,8vmin); justify-content:center; min-height:max(44px,7vmin); padding:0 }
+.levels.lesson button b { font-size:max(18px,3.8vmin) }
+.levels.lesson button small,.levels.lesson button::after,#loadRetry[hidden],.studying .hud,.studying #touch { display:none }
+.levels.lesson button[data-lv='6'] { margin:0 }
+
+#learnPanel:not([hidden]) {
+  position:absolute; inset:0; z-index:16; display:grid; place-items:center;
+  background:rgba(19,15,64,.58); font-weight:900; color:#20204b;
+  --gap:clamp(6px,1.7vmin,18px);
+}
+body.in-menu #learnPanel:not([hidden]) { display:none }
+.lesson-card {
+  width:min(95vw,155vh,1250px); height:min(93vh,850px);
+  display:grid; grid-template-rows:auto minmax(0,1fr) auto;
+  border:solid max(3px,.65vmin) white; border-radius:4vmin; background:#fff9e7;
+  box-shadow:0 1vmin 0 #818ac1,0 2vmin 5vmin #0c093480;
+  font-size:clamp(16px,3.6vmin,32px); line-height:1.3;
+}
+.lesson-head,.lesson-foot { display:flex; align-items:center; justify-content:space-between; padding:1vmin 2.5vmin; gap:var(--gap) }
+.lesson-head { color:white; background:linear-gradient(115deg,#393190,#2354b7); border-radius:3.4vmin 3.4vmin 0 0 }
+.lesson-head b { font-size:.85em; color:#ffe774; white-space:nowrap }
+.lesson-head strong { font-size:1.24em; text-align:center }
+.lesson-pause { width:max(44px,6vmin); height:max(44px,6vmin); background:#ffffff28; border-radius:50%; font:inherit; flex:none }
+.lesson-main { display:grid; grid-template-columns:39% 1fr; grid-template-rows:100%; padding:var(--gap); gap:var(--gap) }
+.lesson-art,.lesson-right { min-width:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1vmin; text-align:center }
+.lesson-art,.lesson-right:has(>img) { background:white; border-radius:2.5vmin; padding:1.2vmin }
+.space .lesson-art { background:radial-gradient(#253265,#080c2d) }
+.lesson-card img,.lesson-card canvas { width:100%; height:100%; min-height:0; object-fit:contain; display:block }
+.lesson-choices { width:100%; flex:1; min-height:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-auto-rows:1fr; gap:var(--gap); padding-bottom:4px }
+.choice {
+  position:relative; min-height:0; border:max(2px,.45vmin) solid #88b6ec; background:white;
+  border-radius:2.4vmin; color:#132e62; font:inherit; font-size:1.35em; box-shadow:0 .6vmin #527abe;
+  padding:1vmin; display:flex; flex-direction:column; justify-content:center; align-items:center;
+}
+.choice-no { position:absolute; left:.45vmin; top:.45vmin; border-radius:50%; background:#e1edff; font-size:clamp(13px,2.8vmin,23px); width:1.6em; line-height:1.6; z-index:1 }
+.choice-label { overflow-wrap:anywhere }
+#btnLearnBack,.levels.lesson button,#loadBack,#loadRetry { min-height:44px }
+@media(max-height:350px) {
+  .course { font-size:14px }
+  .course span { font-size:8vmin }
+  .play-row .btn { font-size:18px }
+}
+.flags .choice { font-size:1.05em; padding-top:max(20px,4.6vmin) }
+.blocks .choice { font-size:2.3em }
+.choice.right { border-color:#10a76e; box-shadow:0 .6vmin #078052; background:#e3fff1 }
+.choice.wrong { border-color:#ea4066; box-shadow:0 .6vmin #b8204c; background:#fff0f4 }
+.right .choice-no,.wrong .choice-no { background:#078052; color:white; font-size:max(17px,3.5vmin) }
+.wrong .choice-no { background:#c32148 }
+.choice:disabled { opacity:1; cursor:default }
+@media (hover:hover) { .choice:hover:enabled { background:#eaf7ff; border-color:#305bd2 } }
+.lesson-foot { justify-content:center; min-height:max(54px,10vmin); background:#ffedb5; border-radius:0 0 3.4vmin 3.4vmin; text-align:center }
+.lesson-foot span { flex:1 }
+.yes { color:#05683e }
+.no { color:#b91e46 }
+.lesson-next,.lesson-hint { flex:none; font:inherit; border-radius:3em; padding:.25em 1em; min-height:44px; background:#214cbc; color:white; box-shadow:0 3px #132e72 }
+.lesson-hint { background:#5941ac }
+.odd .lesson-main { display:flex; justify-content:center }
+.odd .lesson-right { width:92%; gap:var(--gap) }
+.odd .choice:last-child { grid-column:1/-1; width:50%; justify-self:center }
+.odd .choice { font-size:1.25em }
+.pieces .choice { padding-inline:3.4vmin }
+.heritage .lesson-main { grid-template-columns:34% 1fr }
+.heritage .lesson-choices { grid-template-columns:repeat(4,minmax(0,1fr)); gap:1vmin }
+.heritage .choice { font-size:clamp(13px,2.6vmin,24px); padding:.5vmin; justify-content:flex-start }
+.heritage .choice-label { min-height:3.9em; margin-top:auto }
+.heritage .choice img { position:absolute; top:0; left:3%; width:94%; height:calc(100% - 4.4em); }
+.heritage .choice-no { left:-.7vmin; top:-1vmin }
+.shard { pointer-events:none; z-index:2 }
+.place { font-size:1.2em }
+.clue { font-size:clamp(14px,3.1vmin,26px) }
+.clear-log-list { touch-action:pan-y }
+.review-art,.review-flags { display:flex; gap:4px; margin:.3em 0 }
+.review-art > * { width:48%; height:6em; object-fit:contain }
+.review-flags span { flex:1; min-width:0; text-align:center; font-size:.85em; overflow-wrap:anywhere }
+.review-flags img { width:100%; height:3em; object-fit:contain; display:block }
+@media (max-height:480px) {
+  .lesson-card { width:97vw; height:95vh }
+  .lesson-head { padding-block:0 }
+  .lesson-foot { font-size:15px }
+  .lesson-main { padding:2vmin }
+  .heritage .lesson-main { grid-template-columns:30% 1fr }
+  .heritage .lesson-right { gap:1.6vmin }
+  .odd .choice { font-size:18px }
+}

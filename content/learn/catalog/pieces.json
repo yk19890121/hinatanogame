@@ -1,0 +1,1472 @@
+{
+  "version": 1,
+  "mode": "pieces",
+  "stages": [
+    {
+      "level": 1,
+      "stage": 1,
+      "questions": [
+        "pieces/01",
+        "pieces/02",
+        "pieces/03",
+        "pieces/04",
+        "pieces/06",
+        "pieces/14",
+        "pieces/09"
+      ],
+      "extra": [
+        "pieces/06",
+        "pieces/14",
+        "pieces/09"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 2,
+      "questions": [
+        "pieces/05",
+        "pieces/06",
+        "pieces/07",
+        "pieces/08",
+        "pieces/15",
+        "pieces/10",
+        "pieces/09"
+      ],
+      "extra": [
+        "pieces/15",
+        "pieces/10",
+        "pieces/09"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 3,
+      "questions": [
+        "pieces/09",
+        "pieces/10",
+        "pieces/11",
+        "pieces/12",
+        "pieces/02",
+        "pieces/15",
+        "pieces/05"
+      ],
+      "extra": [
+        "pieces/02",
+        "pieces/15",
+        "pieces/05"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 4,
+      "questions": [
+        "pieces/13",
+        "pieces/14",
+        "pieces/15",
+        "pieces/16",
+        "pieces/09",
+        "pieces/06",
+        "pieces/07"
+      ],
+      "extra": [
+        "pieces/09",
+        "pieces/06",
+        "pieces/07"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 1,
+      "questions": [
+        "pieces/17",
+        "pieces/18",
+        "pieces/19",
+        "pieces/20",
+        "pieces/24",
+        "pieces/21",
+        "pieces/30"
+      ],
+      "extra": [
+        "pieces/24",
+        "pieces/21",
+        "pieces/30"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 2,
+      "questions": [
+        "pieces/21",
+        "pieces/22",
+        "pieces/23",
+        "pieces/24",
+        "pieces/26",
+        "pieces/31",
+        "pieces/25"
+      ],
+      "extra": [
+        "pieces/26",
+        "pieces/31",
+        "pieces/25"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 3,
+      "questions": [
+        "pieces/25",
+        "pieces/26",
+        "pieces/27",
+        "pieces/28",
+        "pieces/32",
+        "pieces/17",
+        "pieces/20"
+      ],
+      "extra": [
+        "pieces/32",
+        "pieces/17",
+        "pieces/20"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 4,
+      "questions": [
+        "pieces/29",
+        "pieces/30",
+        "pieces/31",
+        "pieces/32",
+        "pieces/22",
+        "pieces/19",
+        "pieces/17"
+      ],
+      "extra": [
+        "pieces/22",
+        "pieces/19",
+        "pieces/17"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 1,
+      "questions": [
+        "pieces/33",
+        "pieces/34",
+        "pieces/35",
+        "pieces/36",
+        "pieces/47",
+        "pieces/45",
+        "pieces/46"
+      ],
+      "extra": [
+        "pieces/47",
+        "pieces/45",
+        "pieces/46"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 2,
+      "questions": [
+        "pieces/37",
+        "pieces/38",
+        "pieces/39",
+        "pieces/40",
+        "pieces/46",
+        "pieces/48",
+        "pieces/36"
+      ],
+      "extra": [
+        "pieces/46",
+        "pieces/48",
+        "pieces/36"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 3,
+      "questions": [
+        "pieces/41",
+        "pieces/42",
+        "pieces/43",
+        "pieces/44",
+        "pieces/47",
+        "pieces/37",
+        "pieces/40"
+      ],
+      "extra": [
+        "pieces/47",
+        "pieces/37",
+        "pieces/40"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 4,
+      "questions": [
+        "pieces/45",
+        "pieces/46",
+        "pieces/47",
+        "pieces/48",
+        "pieces/39",
+        "pieces/36",
+        "pieces/34"
+      ],
+      "extra": [
+        "pieces/39",
+        "pieces/36",
+        "pieces/34"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "uid": "pieces/01",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/01_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/01_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/01_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/01_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/01.png",
+      "solution": "shapes/pieces/01_answer.png"
+    },
+    {
+      "uid": "pieces/02",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/02_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/02_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/02_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/02_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/02.png",
+      "solution": "shapes/pieces/02_answer.png"
+    },
+    {
+      "uid": "pieces/03",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/03_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/03_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/03_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/03_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/03.png",
+      "solution": "shapes/pieces/03_answer.png"
+    },
+    {
+      "uid": "pieces/04",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/04_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/04_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/04_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/04_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/04.png",
+      "solution": "shapes/pieces/04_answer.png"
+    },
+    {
+      "uid": "pieces/05",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/05_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/05_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/05_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/05_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/05.png",
+      "solution": "shapes/pieces/05_answer.png"
+    },
+    {
+      "uid": "pieces/06",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/06_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/06_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/06_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/06_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/06.png",
+      "solution": "shapes/pieces/06_answer.png"
+    },
+    {
+      "uid": "pieces/07",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/07_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/07_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/07_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/07_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/07.png",
+      "solution": "shapes/pieces/07_answer.png"
+    },
+    {
+      "uid": "pieces/08",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/08_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/08_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/08_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/08_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/08.png",
+      "solution": "shapes/pieces/08_answer.png"
+    },
+    {
+      "uid": "pieces/09",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/09_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/09_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/09_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/09_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/09.png",
+      "solution": "shapes/pieces/09_answer.png"
+    },
+    {
+      "uid": "pieces/10",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/10_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/10_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/10_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/10_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/10.png",
+      "solution": "shapes/pieces/10_answer.png"
+    },
+    {
+      "uid": "pieces/11",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/11_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/11_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/11_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/11_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/11.png",
+      "solution": "shapes/pieces/11_answer.png"
+    },
+    {
+      "uid": "pieces/12",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/12_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/12_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/12_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/12_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/12.png",
+      "solution": "shapes/pieces/12_answer.png"
+    },
+    {
+      "uid": "pieces/13",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/13_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/13_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/13_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/13_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/13.png",
+      "solution": "shapes/pieces/13_answer.png"
+    },
+    {
+      "uid": "pieces/14",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/14_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/14_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/14_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/14_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/14.png",
+      "solution": "shapes/pieces/14_answer.png"
+    },
+    {
+      "uid": "pieces/15",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/15_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/15_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/15_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/15_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/15.png",
+      "solution": "shapes/pieces/15_answer.png"
+    },
+    {
+      "uid": "pieces/16",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/16_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/16_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/16_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/16_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/16.png",
+      "solution": "shapes/pieces/16_answer.png"
+    },
+    {
+      "uid": "pieces/17",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/17_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/17_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/17_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/17_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/17.png",
+      "solution": "shapes/pieces/17_answer.png"
+    },
+    {
+      "uid": "pieces/18",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/18_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/18_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/18_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/18_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/18.png",
+      "solution": "shapes/pieces/18_answer.png"
+    },
+    {
+      "uid": "pieces/19",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/19_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/19_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/19_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/19_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/19.png",
+      "solution": "shapes/pieces/19_answer.png"
+    },
+    {
+      "uid": "pieces/20",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/20_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/20_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/20_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/20_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/20.png",
+      "solution": "shapes/pieces/20_answer.png"
+    },
+    {
+      "uid": "pieces/21",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/21_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/21_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/21_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/21_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/21.png",
+      "solution": "shapes/pieces/21_answer.png"
+    },
+    {
+      "uid": "pieces/22",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/22_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/22_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/22_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/22_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/22.png",
+      "solution": "shapes/pieces/22_answer.png"
+    },
+    {
+      "uid": "pieces/23",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/23_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/23_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/23_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/23_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/23.png",
+      "solution": "shapes/pieces/23_answer.png"
+    },
+    {
+      "uid": "pieces/24",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/24_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/24_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/24_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/24_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/24.png",
+      "solution": "shapes/pieces/24_answer.png"
+    },
+    {
+      "uid": "pieces/25",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/25_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/25_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/25_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/25_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/25.png",
+      "solution": "shapes/pieces/25_answer.png"
+    },
+    {
+      "uid": "pieces/26",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/26_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/26_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/26_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/26_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/26.png",
+      "solution": "shapes/pieces/26_answer.png"
+    },
+    {
+      "uid": "pieces/27",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/27_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/27_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/27_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/27_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/27.png",
+      "solution": "shapes/pieces/27_answer.png"
+    },
+    {
+      "uid": "pieces/28",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/28_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/28_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/28_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/28_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/28.png",
+      "solution": "shapes/pieces/28_answer.png"
+    },
+    {
+      "uid": "pieces/29",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/29_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/29_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/29_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/29_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/29.png",
+      "solution": "shapes/pieces/29_answer.png"
+    },
+    {
+      "uid": "pieces/30",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/30_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/30_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/30_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/30_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/30.png",
+      "solution": "shapes/pieces/30_answer.png"
+    },
+    {
+      "uid": "pieces/31",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/31_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/31_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/31_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/31_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/31.png",
+      "solution": "shapes/pieces/31_answer.png"
+    },
+    {
+      "uid": "pieces/32",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/32_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/32_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/32_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/32_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/32.png",
+      "solution": "shapes/pieces/32_answer.png"
+    },
+    {
+      "uid": "pieces/33",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/33_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/33_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/33_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/33_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/33.png",
+      "solution": "shapes/pieces/33_answer.png"
+    },
+    {
+      "uid": "pieces/34",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/34_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/34_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/34_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/34_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/34.png",
+      "solution": "shapes/pieces/34_answer.png"
+    },
+    {
+      "uid": "pieces/35",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/35_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/35_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/35_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/35_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/35.png",
+      "solution": "shapes/pieces/35_answer.png"
+    },
+    {
+      "uid": "pieces/36",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/36_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/36_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/36_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/36_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/36.png",
+      "solution": "shapes/pieces/36_answer.png"
+    },
+    {
+      "uid": "pieces/37",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/37_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/37_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/37_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/37_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/37.png",
+      "solution": "shapes/pieces/37_answer.png"
+    },
+    {
+      "uid": "pieces/38",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/38_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/38_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/38_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/38_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/38.png",
+      "solution": "shapes/pieces/38_answer.png"
+    },
+    {
+      "uid": "pieces/39",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/39_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/39_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/39_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/39_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/39.png",
+      "solution": "shapes/pieces/39_answer.png"
+    },
+    {
+      "uid": "pieces/40",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/40_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/40_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/40_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/40_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/40.png",
+      "solution": "shapes/pieces/40_answer.png"
+    },
+    {
+      "uid": "pieces/41",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/41_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/41_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/41_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/41_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/41.png",
+      "solution": "shapes/pieces/41_answer.png"
+    },
+    {
+      "uid": "pieces/42",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/42_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/42_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/42_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/42_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/42.png",
+      "solution": "shapes/pieces/42_answer.png"
+    },
+    {
+      "uid": "pieces/43",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/43_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/43_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/43_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/43_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/43.png",
+      "solution": "shapes/pieces/43_answer.png"
+    },
+    {
+      "uid": "pieces/44",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/44_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/44_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/44_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/44_4.png"
+        }
+      ],
+      "answerId": "2",
+      "image": "shapes/pieces/44.png",
+      "solution": "shapes/pieces/44_answer.png"
+    },
+    {
+      "uid": "pieces/45",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/45_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/45_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/45_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/45_4.png"
+        }
+      ],
+      "answerId": "4",
+      "image": "shapes/pieces/45.png",
+      "solution": "shapes/pieces/45_answer.png"
+    },
+    {
+      "uid": "pieces/46",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/46_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/46_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/46_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/46_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/46.png",
+      "solution": "shapes/pieces/46_answer.png"
+    },
+    {
+      "uid": "pieces/47",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/47_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/47_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/47_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/47_4.png"
+        }
+      ],
+      "answerId": "3",
+      "image": "shapes/pieces/47.png",
+      "solution": "shapes/pieces/47_answer.png"
+    },
+    {
+      "uid": "pieces/48",
+      "mode": "pieces",
+      "text": "どの くみあわせで つくれる？",
+      "choices": [
+        {
+          "id": "1",
+          "image": "shapes/pieces/48_1.png"
+        },
+        {
+          "id": "2",
+          "image": "shapes/pieces/48_2.png"
+        },
+        {
+          "id": "3",
+          "image": "shapes/pieces/48_3.png"
+        },
+        {
+          "id": "4",
+          "image": "shapes/pieces/48_4.png"
+        }
+      ],
+      "answerId": "1",
+      "image": "shapes/pieces/48.png",
+      "solution": "shapes/pieces/48_answer.png"
+    }
+  ]
+}

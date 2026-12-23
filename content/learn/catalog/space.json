@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "mode": "space",
+  "stages": [
+    {
+      "level": 1,
+      "stage": 1,
+      "questions": [
+        "space/mercury",
+        "space/venus",
+        "space/pluto",
+        "space/mars",
+        "space/saturn",
+        "space/earth",
+        "space/uranus"
+      ],
+      "extra": [
+        "space/pluto",
+        "space/mars",
+        "space/saturn",
+        "space/earth",
+        "space/uranus"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 2,
+      "questions": [
+        "space/earth",
+        "space/mars",
+        "space/uranus",
+        "space/mercury",
+        "space/venus",
+        "space/neptune",
+        "space/jupiter"
+      ],
+      "extra": [
+        "space/uranus",
+        "space/mercury",
+        "space/venus",
+        "space/neptune",
+        "space/jupiter"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 3,
+      "questions": [
+        "space/jupiter",
+        "space/saturn",
+        "space/mars",
+        "space/mercury",
+        "space/earth",
+        "space/pluto",
+        "space/uranus"
+      ],
+      "extra": [
+        "space/mars",
+        "space/mercury",
+        "space/earth",
+        "space/pluto",
+        "space/uranus"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 4,
+      "questions": [
+        "space/uranus",
+        "space/neptune",
+        "space/pluto",
+        "space/venus",
+        "space/mercury",
+        "space/jupiter",
+        "space/saturn"
+      ],
+      "extra": [
+        "space/venus",
+        "space/mercury",
+        "space/jupiter",
+        "space/saturn"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "uid": "space/mercury",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "きんせい"
+        },
+        {
+          "id": "2",
+          "text": "すいせい"
+        },
+        {
+          "id": "3",
+          "text": "もくせい"
+        },
+        {
+          "id": "4",
+          "text": "めいおうせい"
+        }
+      ],
+      "answerId": "2",
+      "image": "space/cards/mercury.png",
+      "classification": "わくせい"
+    },
+    {
+      "uid": "space/venus",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "ちきゅう"
+        },
+        {
+          "id": "2",
+          "text": "どせい"
+        },
+        {
+          "id": "3",
+          "text": "すいせい"
+        },
+        {
+          "id": "4",
+          "text": "きんせい"
+        }
+      ],
+      "answerId": "4",
+      "image": "space/cards/venus.png",
+      "classification": "わくせい"
+    },
+    {
+      "uid": "space/earth",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "ちきゅう"
+        },
+        {
+          "id": "2",
+          "text": "かせい"
+        },
+        {
+          "id": "3",
+          "text": "てんのうせい"
+        },
+        {
+          "id": "4",
+          "text": "きんせい"
+        }
+      ],
+      "answerId": "1",
+      "image": "space/cards/earth.png",
+      "classification": "わくせい"
+    },
+    {
+      "uid": "space/mars",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "もくせい"
+        },
+        {
+          "id": "2",
+          "text": "かいおうせい"
+        },
+        {
+          "id": "3",
+          "text": "かせい"
+        },
+        {
+          "id": "4",
+          "text": "ちきゅう"
+        }
+      ],
+      "answerId": "3",
+      "image": "space/cards/mars.png",
+      "classification": "わくせい"
+    },
+    {
+      "uid": "space/jupiter",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "どせい"
+        },
+        {
+          "id": "2",
+          "text": "めいおうせい"
+        },
+        {
+          "id": "3",
+          "text": "かせい"
+        },
+        {
+          "id": "4",
+          "text": "もくせい"
+        }
+      ],
+      "answerId": "4",
+      "image": "space/cards/jupiter.png",
+      "classification": "わくせい"
+    },
+    {
+      "uid": "space/saturn",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "てんのうせい"
+        },
+        {
+          "id": "2",
+          "text": "どせい"
+        },
+        {
+          "id": "3",
+          "text": "すいせい"
+        },
+        {
+          "id": "4",
+          "text": "もくせい"
+        }
+      ],
+      "answerId": "2",
+      "image": "space/cards/saturn.png",
+      "classification": "わくせい"
+    },
+    {
+      "uid": "space/uranus",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "かいおうせい"
+        },
+        {
+          "id": "2",
+          "text": "きんせい"
+        },
+        {
+          "id": "3",
+          "text": "てんのうせい"
+        },
+        {
+          "id": "4",
+          "text": "どせい"
+        }
+      ],
+      "answerId": "3",
+      "image": "space/cards/uranus.png",
+      "classification": "わくせい"
+    },
+    {
+      "uid": "space/neptune",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "かいおうせい"
+        },
+        {
+          "id": "2",
+          "text": "めいおうせい"
+        },
+        {
+          "id": "3",
+          "text": "ちきゅう"
+        },
+        {
+          "id": "4",
+          "text": "てんのうせい"
+        }
+      ],
+      "answerId": "1",
+      "image": "space/cards/neptune.png",
+      "classification": "わくせい"
+    },
+    {
+      "uid": "space/pluto",
+      "mode": "space",
+      "text": "この てんたいの なまえは？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "すいせい"
+        },
+        {
+          "id": "2",
+          "text": "めいおうせい"
+        },
+        {
+          "id": "3",
+          "text": "かせい"
+        },
+        {
+          "id": "4",
+          "text": "かいおうせい"
+        }
+      ],
+      "answerId": "2",
+      "image": "space/cards/pluto.png",
+      "classification": "じゅんわくせい"
+    }
+  ]
+}

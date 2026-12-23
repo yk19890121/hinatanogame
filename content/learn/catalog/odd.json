@@ -1,0 +1,3348 @@
+{
+  "version": 1,
+  "mode": "odd",
+  "stages": [
+    {
+      "level": 1,
+      "stage": 1,
+      "questions": [
+        "odd/odd001",
+        "odd/odd002",
+        "odd/odd003",
+        "odd/odd004",
+        "odd/odd005",
+        "odd/odd009",
+        "odd/odd020"
+      ],
+      "extra": [
+        "odd/odd009",
+        "odd/odd020"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 2,
+      "questions": [
+        "odd/odd006",
+        "odd/odd007",
+        "odd/odd008",
+        "odd/odd009",
+        "odd/odd010",
+        "odd/odd019",
+        "odd/odd015"
+      ],
+      "extra": [
+        "odd/odd019",
+        "odd/odd015"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 3,
+      "questions": [
+        "odd/odd011",
+        "odd/odd012",
+        "odd/odd013",
+        "odd/odd014",
+        "odd/odd015",
+        "odd/odd004",
+        "odd/odd020"
+      ],
+      "extra": [
+        "odd/odd004",
+        "odd/odd020"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 4,
+      "questions": [
+        "odd/odd016",
+        "odd/odd017",
+        "odd/odd018",
+        "odd/odd019",
+        "odd/odd020",
+        "odd/odd013",
+        "odd/odd003"
+      ],
+      "extra": [
+        "odd/odd013",
+        "odd/odd003"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 1,
+      "questions": [
+        "odd/odd021",
+        "odd/odd022",
+        "odd/odd023",
+        "odd/odd024",
+        "odd/odd025",
+        "odd/odd039",
+        "odd/odd031"
+      ],
+      "extra": [
+        "odd/odd039",
+        "odd/odd031"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 2,
+      "questions": [
+        "odd/odd026",
+        "odd/odd027",
+        "odd/odd028",
+        "odd/odd029",
+        "odd/odd030",
+        "odd/odd023",
+        "odd/odd038"
+      ],
+      "extra": [
+        "odd/odd023",
+        "odd/odd038"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 3,
+      "questions": [
+        "odd/odd031",
+        "odd/odd032",
+        "odd/odd033",
+        "odd/odd034",
+        "odd/odd035",
+        "odd/odd040",
+        "odd/odd021"
+      ],
+      "extra": [
+        "odd/odd040",
+        "odd/odd021"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 4,
+      "questions": [
+        "odd/odd036",
+        "odd/odd037",
+        "odd/odd038",
+        "odd/odd039",
+        "odd/odd040",
+        "odd/odd033",
+        "odd/odd024"
+      ],
+      "extra": [
+        "odd/odd033",
+        "odd/odd024"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 1,
+      "questions": [
+        "odd/odd041",
+        "odd/odd042",
+        "odd/odd043",
+        "odd/odd044",
+        "odd/odd045",
+        "odd/odd056",
+        "odd/odd059"
+      ],
+      "extra": [
+        "odd/odd056",
+        "odd/odd059"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 2,
+      "questions": [
+        "odd/odd046",
+        "odd/odd047",
+        "odd/odd048",
+        "odd/odd049",
+        "odd/odd050",
+        "odd/odd056",
+        "odd/odd043"
+      ],
+      "extra": [
+        "odd/odd056",
+        "odd/odd043"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 3,
+      "questions": [
+        "odd/odd051",
+        "odd/odd052",
+        "odd/odd053",
+        "odd/odd054",
+        "odd/odd055",
+        "odd/odd044",
+        "odd/odd059"
+      ],
+      "extra": [
+        "odd/odd044",
+        "odd/odd059"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 4,
+      "questions": [
+        "odd/odd056",
+        "odd/odd057",
+        "odd/odd058",
+        "odd/odd059",
+        "odd/odd060",
+        "odd/odd042",
+        "odd/odd045"
+      ],
+      "extra": [
+        "odd/odd042",
+        "odd/odd045"
+      ]
+    },
+    {
+      "level": 4,
+      "stage": 1,
+      "questions": [
+        "odd/odd061",
+        "odd/odd062",
+        "odd/odd063",
+        "odd/odd064",
+        "odd/odd065",
+        "odd/odd070",
+        "odd/odd077"
+      ],
+      "extra": [
+        "odd/odd070",
+        "odd/odd077"
+      ]
+    },
+    {
+      "level": 4,
+      "stage": 2,
+      "questions": [
+        "odd/odd066",
+        "odd/odd067",
+        "odd/odd068",
+        "odd/odd069",
+        "odd/odd070",
+        "odd/odd071",
+        "odd/odd075"
+      ],
+      "extra": [
+        "odd/odd071",
+        "odd/odd075"
+      ]
+    },
+    {
+      "level": 4,
+      "stage": 3,
+      "questions": [
+        "odd/odd071",
+        "odd/odd072",
+        "odd/odd073",
+        "odd/odd074",
+        "odd/odd075",
+        "odd/odd069",
+        "odd/odd077"
+      ],
+      "extra": [
+        "odd/odd069",
+        "odd/odd077"
+      ]
+    },
+    {
+      "level": 4,
+      "stage": 4,
+      "questions": [
+        "odd/odd076",
+        "odd/odd077",
+        "odd/odd078",
+        "odd/odd079",
+        "odd/odd080",
+        "odd/odd072",
+        "odd/odd070"
+      ],
+      "extra": [
+        "odd/odd072",
+        "odd/odd070"
+      ]
+    },
+    {
+      "level": 5,
+      "stage": 1,
+      "questions": [
+        "odd/odd081",
+        "odd/odd082",
+        "odd/odd083",
+        "odd/odd084",
+        "odd/odd085",
+        "odd/odd098",
+        "odd/odd092"
+      ],
+      "extra": [
+        "odd/odd098",
+        "odd/odd092"
+      ]
+    },
+    {
+      "level": 5,
+      "stage": 2,
+      "questions": [
+        "odd/odd086",
+        "odd/odd087",
+        "odd/odd088",
+        "odd/odd089",
+        "odd/odd090",
+        "odd/odd085",
+        "odd/odd093"
+      ],
+      "extra": [
+        "odd/odd085",
+        "odd/odd093"
+      ]
+    },
+    {
+      "level": 5,
+      "stage": 3,
+      "questions": [
+        "odd/odd091",
+        "odd/odd092",
+        "odd/odd093",
+        "odd/odd094",
+        "odd/odd095",
+        "odd/odd087",
+        "odd/odd082"
+      ],
+      "extra": [
+        "odd/odd087",
+        "odd/odd082"
+      ]
+    },
+    {
+      "level": 5,
+      "stage": 4,
+      "questions": [
+        "odd/odd096",
+        "odd/odd097",
+        "odd/odd098",
+        "odd/odd099",
+        "odd/odd100",
+        "odd/odd085",
+        "odd/odd095"
+      ],
+      "extra": [
+        "odd/odd085",
+        "odd/odd095"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "uid": "odd/odd001",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "みかん"
+        },
+        {
+          "id": "b",
+          "text": "ぶどう"
+        },
+        {
+          "id": "c",
+          "text": "にんじん"
+        },
+        {
+          "id": "d",
+          "text": "バナナ"
+        },
+        {
+          "id": "e",
+          "text": "りんご"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「くだもの」が よっつ あるよ。",
+      "explanation": "「にんじん」が なかまはずれ。ほかの よっつは くだものだよ。"
+    },
+    {
+      "uid": "odd/odd002",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "たまねぎ"
+        },
+        {
+          "id": "b",
+          "text": "キャベツ"
+        },
+        {
+          "id": "c",
+          "text": "きゅうり"
+        },
+        {
+          "id": "d",
+          "text": "だいこん"
+        },
+        {
+          "id": "e",
+          "text": "もも"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「やさい」が よっつ あるよ。",
+      "explanation": "「もも」が なかまはずれ。ほかの よっつは やさいだよ。"
+    },
+    {
+      "uid": "odd/odd003",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ベッド"
+        },
+        {
+          "id": "b",
+          "text": "ふね"
+        },
+        {
+          "id": "c",
+          "text": "でんしゃ"
+        },
+        {
+          "id": "d",
+          "text": "バス"
+        },
+        {
+          "id": "e",
+          "text": "ひこうき"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「のりもの」が よっつ あるよ。",
+      "explanation": "「ベッド」が なかまはずれ。ほかの よっつは のりものだよ。"
+    },
+    {
+      "uid": "odd/odd004",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "うさぎ"
+        },
+        {
+          "id": "b",
+          "text": "ぞう"
+        },
+        {
+          "id": "c",
+          "text": "いぬ"
+        },
+        {
+          "id": "d",
+          "text": "ひまわり"
+        },
+        {
+          "id": "e",
+          "text": "ねこ"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「どうぶつ」が よっつ あるよ。",
+      "explanation": "「ひまわり」が なかまはずれ。ほかの よっつは どうぶつだよ。"
+    },
+    {
+      "uid": "odd/odd005",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "きいろ"
+        },
+        {
+          "id": "b",
+          "text": "みどり"
+        },
+        {
+          "id": "c",
+          "text": "あお"
+        },
+        {
+          "id": "d",
+          "text": "まる"
+        },
+        {
+          "id": "e",
+          "text": "あか"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「いろのなまえ」が よっつ あるよ。",
+      "explanation": "「まる」が なかまはずれ。ほかの よっつは いろのなまえだよ。"
+    },
+    {
+      "uid": "odd/odd006",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ほしがた"
+        },
+        {
+          "id": "b",
+          "text": "むらさき"
+        },
+        {
+          "id": "c",
+          "text": "さんかく"
+        },
+        {
+          "id": "d",
+          "text": "しかく"
+        },
+        {
+          "id": "e",
+          "text": "まる"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「かたちのなまえ」が よっつ あるよ。",
+      "explanation": "「むらさき」が なかまはずれ。ほかの よっつは かたちのなまえだよ。"
+    },
+    {
+      "uid": "odd/odd007",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "すずめ"
+        },
+        {
+          "id": "b",
+          "text": "バラ"
+        },
+        {
+          "id": "c",
+          "text": "チューリップ"
+        },
+        {
+          "id": "d",
+          "text": "さくら"
+        },
+        {
+          "id": "e",
+          "text": "たんぽぽ"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「はなのなまえ」が よっつ あるよ。",
+      "explanation": "「すずめ」が なかまはずれ。ほかの よっつは はなのなまえだよ。"
+    },
+    {
+      "uid": "odd/odd008",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "くつ"
+        },
+        {
+          "id": "b",
+          "text": "ひざ"
+        },
+        {
+          "id": "c",
+          "text": "ひじ"
+        },
+        {
+          "id": "d",
+          "text": "かた"
+        },
+        {
+          "id": "e",
+          "text": "あたま"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「からだのぶぶん」が よっつ あるよ。",
+      "explanation": "「くつ」が なかまはずれ。ほかの よっつは からだのぶぶんだよ。"
+    },
+    {
+      "uid": "odd/odd009",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ズボン"
+        },
+        {
+          "id": "b",
+          "text": "シャツ"
+        },
+        {
+          "id": "c",
+          "text": "スカート"
+        },
+        {
+          "id": "d",
+          "text": "コート"
+        },
+        {
+          "id": "e",
+          "text": "フォーク"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「きるもの」が よっつ あるよ。",
+      "explanation": "「フォーク」が なかまはずれ。ほかの よっつは きるものだよ。"
+    },
+    {
+      "uid": "odd/odd010",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "みず"
+        },
+        {
+          "id": "b",
+          "text": "おにぎり"
+        },
+        {
+          "id": "c",
+          "text": "おちゃ"
+        },
+        {
+          "id": "d",
+          "text": "ぎゅうにゅう"
+        },
+        {
+          "id": "e",
+          "text": "ジュース"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「のむもの」が よっつ あるよ。",
+      "explanation": "「おにぎり」が なかまはずれ。ほかの よっつは のむものだよ。"
+    },
+    {
+      "uid": "odd/odd011",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "メロン"
+        },
+        {
+          "id": "b",
+          "text": "なし"
+        },
+        {
+          "id": "c",
+          "text": "すいか"
+        },
+        {
+          "id": "d",
+          "text": "スリッパ"
+        },
+        {
+          "id": "e",
+          "text": "いちご"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「くだもの」が よっつ あるよ。",
+      "explanation": "「スリッパ」が なかまはずれ。ほかの よっつは くだものだよ。"
+    },
+    {
+      "uid": "odd/odd012",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ギター"
+        },
+        {
+          "id": "b",
+          "text": "ラッパ"
+        },
+        {
+          "id": "c",
+          "text": "たいこ"
+        },
+        {
+          "id": "d",
+          "text": "ピアノ"
+        },
+        {
+          "id": "e",
+          "text": "カメラ"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「がっき」が よっつ あるよ。",
+      "explanation": "「カメラ」が なかまはずれ。ほかの よっつは がっきだよ。"
+    },
+    {
+      "uid": "odd/odd013",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "にわとり"
+        },
+        {
+          "id": "b",
+          "text": "からす"
+        },
+        {
+          "id": "c",
+          "text": "はと"
+        },
+        {
+          "id": "d",
+          "text": "きつね"
+        },
+        {
+          "id": "e",
+          "text": "すずめ"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「とり」が よっつ あるよ。",
+      "explanation": "「きつね」が なかまはずれ。ほかの よっつは とりだよ。"
+    },
+    {
+      "uid": "odd/odd014",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "あじ"
+        },
+        {
+          "id": "b",
+          "text": "らいおん"
+        },
+        {
+          "id": "c",
+          "text": "さんま"
+        },
+        {
+          "id": "d",
+          "text": "まぐろ"
+        },
+        {
+          "id": "e",
+          "text": "さけ"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「さかな」が よっつ あるよ。",
+      "explanation": "「らいおん」が なかまはずれ。ほかの よっつは さかなだよ。"
+    },
+    {
+      "uid": "odd/odd015",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "あめだま"
+        },
+        {
+          "id": "b",
+          "text": "クッキー"
+        },
+        {
+          "id": "c",
+          "text": "みそしる"
+        },
+        {
+          "id": "d",
+          "text": "グミ"
+        },
+        {
+          "id": "e",
+          "text": "チョコレート"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「おかし」が よっつ あるよ。",
+      "explanation": "「みそしる」が なかまはずれ。ほかの よっつは おかしだよ。"
+    },
+    {
+      "uid": "odd/odd016",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "はれ"
+        },
+        {
+          "id": "b",
+          "text": "くもり"
+        },
+        {
+          "id": "c",
+          "text": "すなば"
+        },
+        {
+          "id": "d",
+          "text": "あめ"
+        },
+        {
+          "id": "e",
+          "text": "ゆき"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「そらのようす」が よっつ あるよ。",
+      "explanation": "「すなば」が なかまはずれ。ほかの よっつは そらのようすだよ。"
+    },
+    {
+      "uid": "odd/odd017",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "いち"
+        },
+        {
+          "id": "b",
+          "text": "さん"
+        },
+        {
+          "id": "c",
+          "text": "あさ"
+        },
+        {
+          "id": "d",
+          "text": "に"
+        },
+        {
+          "id": "e",
+          "text": "よん"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「すうじのよみかた」が よっつ あるよ。",
+      "explanation": "「あさ」が なかまはずれ。ほかの よっつは すうじのよみかただよ。"
+    },
+    {
+      "uid": "odd/odd018",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ねしつ"
+        },
+        {
+          "id": "b",
+          "text": "きっちん"
+        },
+        {
+          "id": "c",
+          "text": "いま"
+        },
+        {
+          "id": "d",
+          "text": "こどもべや"
+        },
+        {
+          "id": "e",
+          "text": "こうえん"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「いえのなかのへや」が よっつ あるよ。",
+      "explanation": "「こうえん」が なかまはずれ。ほかの よっつは いえのなかのへやだよ。"
+    },
+    {
+      "uid": "odd/odd019",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "たこ"
+        },
+        {
+          "id": "b",
+          "text": "きりん"
+        },
+        {
+          "id": "c",
+          "text": "くらげ"
+        },
+        {
+          "id": "d",
+          "text": "いるか"
+        },
+        {
+          "id": "e",
+          "text": "いか"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「うみのいきもの」が よっつ あるよ。",
+      "explanation": "「きりん」が なかまはずれ。ほかの よっつは うみのいきものだよ。"
+    },
+    {
+      "uid": "odd/odd020",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "はみがき"
+        },
+        {
+          "id": "b",
+          "text": "なわとび"
+        },
+        {
+          "id": "c",
+          "text": "ままごと"
+        },
+        {
+          "id": "d",
+          "text": "おにごっこ"
+        },
+        {
+          "id": "e",
+          "text": "かくれんぼ"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「あそびのなまえ」が よっつ あるよ。",
+      "explanation": "「はみがき」が なかまはずれ。ほかの よっつは あそびのなまえだよ。"
+    },
+    {
+      "uid": "odd/odd021",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ちかてつ"
+        },
+        {
+          "id": "b",
+          "text": "トラック"
+        },
+        {
+          "id": "c",
+          "text": "しんかんせん"
+        },
+        {
+          "id": "d",
+          "text": "きかんしゃ"
+        },
+        {
+          "id": "e",
+          "text": "でんしゃ"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「せんろをはしるのりもの」が よっつ あるよ。",
+      "explanation": "「トラック」が なかまはずれ。ほかの よっつは せんろをはしるのりものだよ。"
+    },
+    {
+      "uid": "odd/odd022",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ひこうき"
+        },
+        {
+          "id": "b",
+          "text": "グライダー"
+        },
+        {
+          "id": "c",
+          "text": "ききゅう"
+        },
+        {
+          "id": "d",
+          "text": "じてんしゃ"
+        },
+        {
+          "id": "e",
+          "text": "ヘリコプター"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「そらをとぶのりもの」が よっつ あるよ。",
+      "explanation": "「じてんしゃ」が なかまはずれ。ほかの よっつは そらをとぶのりものだよ。"
+    },
+    {
+      "uid": "odd/odd023",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "いかだ"
+        },
+        {
+          "id": "b",
+          "text": "バイク"
+        },
+        {
+          "id": "c",
+          "text": "カヌー"
+        },
+        {
+          "id": "d",
+          "text": "フェリー"
+        },
+        {
+          "id": "e",
+          "text": "ヨット"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「みずにうかぶのりもの」が よっつ あるよ。",
+      "explanation": "「バイク」が なかまはずれ。ほかの よっつは みずにうかぶのりものだよ。"
+    },
+    {
+      "uid": "odd/odd024",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "サンダル"
+        },
+        {
+          "id": "b",
+          "text": "くつした"
+        },
+        {
+          "id": "c",
+          "text": "うわばき"
+        },
+        {
+          "id": "d",
+          "text": "ながぐつ"
+        },
+        {
+          "id": "e",
+          "text": "てぶくろ"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「あしにはくもの」が よっつ あるよ。",
+      "explanation": "「てぶくろ」が なかまはずれ。ほかの よっつは あしにはくものだよ。"
+    },
+    {
+      "uid": "odd/odd025",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "むぎわらぼうし"
+        },
+        {
+          "id": "b",
+          "text": "スイムキャップ"
+        },
+        {
+          "id": "c",
+          "text": "ヘルメット"
+        },
+        {
+          "id": "d",
+          "text": "マフラー"
+        },
+        {
+          "id": "e",
+          "text": "ニットぼう"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「あたまにかぶるもの」が よっつ あるよ。",
+      "explanation": "「マフラー」が なかまはずれ。ほかの よっつは あたまにかぶるものだよ。"
+    },
+    {
+      "uid": "odd/odd026",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "くし"
+        },
+        {
+          "id": "b",
+          "text": "フォーク"
+        },
+        {
+          "id": "c",
+          "text": "はし"
+        },
+        {
+          "id": "d",
+          "text": "れんげ"
+        },
+        {
+          "id": "e",
+          "text": "スプーン"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「たべるときにつかうどうぐ」が よっつ あるよ。",
+      "explanation": "「くし」が なかまはずれ。ほかの よっつは たべるときにつかうどうぐだよ。"
+    },
+    {
+      "uid": "odd/odd027",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "はさみ"
+        },
+        {
+          "id": "b",
+          "text": "ペン"
+        },
+        {
+          "id": "c",
+          "text": "クレヨン"
+        },
+        {
+          "id": "d",
+          "text": "ふで"
+        },
+        {
+          "id": "e",
+          "text": "えんぴつ"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「かいたりぬったりするどうぐ」が よっつ あるよ。",
+      "explanation": "「はさみ」が なかまはずれ。ほかの よっつは かいたりぬったりするどうぐだよ。"
+    },
+    {
+      "uid": "odd/odd028",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "かっぱ"
+        },
+        {
+          "id": "b",
+          "text": "かさ"
+        },
+        {
+          "id": "c",
+          "text": "うちわ"
+        },
+        {
+          "id": "d",
+          "text": "ながぐつ"
+        },
+        {
+          "id": "e",
+          "text": "レインハット"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「あめのひにぬれないためのもの」が よっつ あるよ。",
+      "explanation": "「うちわ」が なかまはずれ。ほかの よっつは あめのひにぬれないためのものだよ。"
+    },
+    {
+      "uid": "odd/odd029",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "もうふ"
+        },
+        {
+          "id": "b",
+          "text": "つくえ"
+        },
+        {
+          "id": "c",
+          "text": "シーツ"
+        },
+        {
+          "id": "d",
+          "text": "ふとん"
+        },
+        {
+          "id": "e",
+          "text": "まくら"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「しんぐ」が よっつ あるよ。",
+      "explanation": "「つくえ」が なかまはずれ。ほかの よっつは しんぐだよ。"
+    },
+    {
+      "uid": "odd/odd030",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ぶらんこ"
+        },
+        {
+          "id": "b",
+          "text": "てつぼう"
+        },
+        {
+          "id": "c",
+          "text": "せんたくき"
+        },
+        {
+          "id": "d",
+          "text": "シーソー"
+        },
+        {
+          "id": "e",
+          "text": "すべりだい"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「こうえんのゆうぐ」が よっつ あるよ。",
+      "explanation": "「せんたくき」が なかまはずれ。ほかの よっつは こうえんのゆうぐだよ。"
+    },
+    {
+      "uid": "odd/odd031",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "サッカー"
+        },
+        {
+          "id": "b",
+          "text": "テニス"
+        },
+        {
+          "id": "c",
+          "text": "バスケ"
+        },
+        {
+          "id": "d",
+          "text": "やきゅう"
+        },
+        {
+          "id": "e",
+          "text": "すいえい"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「ボールをつかうスポーツ」が よっつ あるよ。",
+      "explanation": "「すいえい」が なかまはずれ。ほかの よっつは ボールをつかうスポーツだよ。"
+    },
+    {
+      "uid": "odd/odd032",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "パスタ"
+        },
+        {
+          "id": "b",
+          "text": "うどん"
+        },
+        {
+          "id": "c",
+          "text": "カレーライス"
+        },
+        {
+          "id": "d",
+          "text": "そば"
+        },
+        {
+          "id": "e",
+          "text": "ラーメン"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「めんのりょうり」が よっつ あるよ。",
+      "explanation": "「カレーライス」が なかまはずれ。ほかの よっつは めんのりょうりだよ。"
+    },
+    {
+      "uid": "odd/odd033",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "おにぎり"
+        },
+        {
+          "id": "b",
+          "text": "チャーハン"
+        },
+        {
+          "id": "c",
+          "text": "ゆでたまご"
+        },
+        {
+          "id": "d",
+          "text": "おすし"
+        },
+        {
+          "id": "e",
+          "text": "おかゆ"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「おこめをつかうたべもの」が よっつ あるよ。",
+      "explanation": "「ゆでたまご」が なかまはずれ。ほかの よっつは おこめをつかうたべものだよ。"
+    },
+    {
+      "uid": "odd/odd034",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "とうふ"
+        },
+        {
+          "id": "b",
+          "text": "なまクリーム"
+        },
+        {
+          "id": "c",
+          "text": "ヨーグルト"
+        },
+        {
+          "id": "d",
+          "text": "バター"
+        },
+        {
+          "id": "e",
+          "text": "チーズ"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「ぎゅうにゅうからつくれるもの」が よっつ あるよ。",
+      "explanation": "「とうふ」が なかまはずれ。ほかの よっつは ぎゅうにゅうからつくれるものだよ。"
+    },
+    {
+      "uid": "odd/odd035",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "いりたまご"
+        },
+        {
+          "id": "b",
+          "text": "たまごやき"
+        },
+        {
+          "id": "c",
+          "text": "オムレツ"
+        },
+        {
+          "id": "d",
+          "text": "めだまやき"
+        },
+        {
+          "id": "e",
+          "text": "やきいも"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「たまごのりょうり」が よっつ あるよ。",
+      "explanation": "「やきいも」が なかまはずれ。ほかの よっつは たまごのりょうりだよ。"
+    },
+    {
+      "uid": "odd/odd036",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "どじょう"
+        },
+        {
+          "id": "b",
+          "text": "りす"
+        },
+        {
+          "id": "c",
+          "text": "めだか"
+        },
+        {
+          "id": "d",
+          "text": "こい"
+        },
+        {
+          "id": "e",
+          "text": "きんぎょ"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「みずのなかでくらすいきもの」が よっつ あるよ。",
+      "explanation": "「りす」が なかまはずれ。ほかの よっつは みずのなかでくらすいきものだよ。"
+    },
+    {
+      "uid": "odd/odd037",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ちょう"
+        },
+        {
+          "id": "b",
+          "text": "とんぼ"
+        },
+        {
+          "id": "c",
+          "text": "あり"
+        },
+        {
+          "id": "d",
+          "text": "かぶとむし"
+        },
+        {
+          "id": "e",
+          "text": "くも"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「こんちゅう」が よっつ あるよ。",
+      "explanation": "「くも」が なかまはずれ。ほかの よっつは こんちゅうだよ。"
+    },
+    {
+      "uid": "odd/odd038",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "しっぽ"
+        },
+        {
+          "id": "b",
+          "text": "くき"
+        },
+        {
+          "id": "c",
+          "text": "はな"
+        },
+        {
+          "id": "d",
+          "text": "はっぱ"
+        },
+        {
+          "id": "e",
+          "text": "ね"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「しょくぶつのぶぶん」が よっつ あるよ。",
+      "explanation": "「しっぽ」が なかまはずれ。ほかの よっつは しょくぶつのぶぶんだよ。"
+    },
+    {
+      "uid": "odd/odd039",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ぶた"
+        },
+        {
+          "id": "b",
+          "text": "ひつじ"
+        },
+        {
+          "id": "c",
+          "text": "うし"
+        },
+        {
+          "id": "d",
+          "text": "あひる"
+        },
+        {
+          "id": "e",
+          "text": "うま"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「あしがよんほんのどうぶつ」が よっつ あるよ。",
+      "explanation": "「あひる」が なかまはずれ。ほかの よっつは あしがよんほんのどうぶつだよ。"
+    },
+    {
+      "uid": "odd/odd040",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "つばめ"
+        },
+        {
+          "id": "b",
+          "text": "はくちょう"
+        },
+        {
+          "id": "c",
+          "text": "ペンギン"
+        },
+        {
+          "id": "d",
+          "text": "たぬき"
+        },
+        {
+          "id": "e",
+          "text": "ふくろう"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「くちばしのあるいきもの」が よっつ あるよ。",
+      "explanation": "「たぬき」が なかまはずれ。ほかの よっつは くちばしのあるいきものだよ。"
+    },
+    {
+      "uid": "odd/odd041",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "おはなみ"
+        },
+        {
+          "id": "b",
+          "text": "ひなまつり"
+        },
+        {
+          "id": "c",
+          "text": "こいのぼり"
+        },
+        {
+          "id": "d",
+          "text": "クリスマス"
+        },
+        {
+          "id": "e",
+          "text": "にゅうがくしき"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「はるにちなんだもの」が よっつ あるよ。",
+      "explanation": "「クリスマス」が なかまはずれ。ほかの よっつは はるにちなんだものだよ。"
+    },
+    {
+      "uid": "odd/odd042",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ゆきだるま"
+        },
+        {
+          "id": "b",
+          "text": "かきごおり"
+        },
+        {
+          "id": "c",
+          "text": "たなばた"
+        },
+        {
+          "id": "d",
+          "text": "うみびらき"
+        },
+        {
+          "id": "e",
+          "text": "ふうりん"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「なつにちなんだもの」が よっつ あるよ。",
+      "explanation": "「ゆきだるま」が なかまはずれ。ほかの よっつは なつにちなんだものだよ。"
+    },
+    {
+      "uid": "odd/odd043",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "おつきみ"
+        },
+        {
+          "id": "b",
+          "text": "ひなまつり"
+        },
+        {
+          "id": "c",
+          "text": "くりひろい"
+        },
+        {
+          "id": "d",
+          "text": "いねかり"
+        },
+        {
+          "id": "e",
+          "text": "もみじがり"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「あきにちなんだもの」が よっつ あるよ。",
+      "explanation": "「ひなまつり」が なかまはずれ。ほかの よっつは あきにちなんだものだよ。"
+    },
+    {
+      "uid": "odd/odd044",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "おとしだま"
+        },
+        {
+          "id": "b",
+          "text": "たんざく"
+        },
+        {
+          "id": "c",
+          "text": "かどまつ"
+        },
+        {
+          "id": "d",
+          "text": "かがみもち"
+        },
+        {
+          "id": "e",
+          "text": "おせち"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「おしょうがつにちなんだもの」が よっつ あるよ。",
+      "explanation": "「たんざく」が なかまはずれ。ほかの よっつは おしょうがつにちなんだものだよ。"
+    },
+    {
+      "uid": "odd/odd045",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "さつまいも"
+        },
+        {
+          "id": "b",
+          "text": "なす"
+        },
+        {
+          "id": "c",
+          "text": "にんじん"
+        },
+        {
+          "id": "d",
+          "text": "ごぼう"
+        },
+        {
+          "id": "e",
+          "text": "じゃがいも"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「つちのなかのぶぶんをたべるやさい」が よっつ あるよ。",
+      "explanation": "「なす」が なかまはずれ。ほかの よっつは つちのなかのぶぶんをたべるやさいだよ。"
+    },
+    {
+      "uid": "odd/odd046",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "すいか"
+        },
+        {
+          "id": "b",
+          "text": "りんご"
+        },
+        {
+          "id": "c",
+          "text": "かき"
+        },
+        {
+          "id": "d",
+          "text": "もも"
+        },
+        {
+          "id": "e",
+          "text": "みかん"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「きになるくだもの」が よっつ あるよ。",
+      "explanation": "「すいか」が なかまはずれ。ほかの よっつは きになるくだものだよ。"
+    },
+    {
+      "uid": "odd/odd047",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "こんにゃく"
+        },
+        {
+          "id": "b",
+          "text": "きなこ"
+        },
+        {
+          "id": "c",
+          "text": "なっとう"
+        },
+        {
+          "id": "d",
+          "text": "とうふ"
+        },
+        {
+          "id": "e",
+          "text": "とうにゅう"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「だいずからつくるもの」が よっつ あるよ。",
+      "explanation": "「こんにゃく」が なかまはずれ。ほかの よっつは だいずからつくるものだよ。"
+    },
+    {
+      "uid": "odd/odd048",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "こんぶ"
+        },
+        {
+          "id": "b",
+          "text": "たい"
+        },
+        {
+          "id": "c",
+          "text": "たけのこ"
+        },
+        {
+          "id": "d",
+          "text": "うに"
+        },
+        {
+          "id": "e",
+          "text": "わかめ"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「うみでとれるもの」が よっつ あるよ。",
+      "explanation": "「たけのこ」が なかまはずれ。ほかの よっつは うみでとれるものだよ。"
+    },
+    {
+      "uid": "odd/odd049",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "にわとり"
+        },
+        {
+          "id": "b",
+          "text": "かえる"
+        },
+        {
+          "id": "c",
+          "text": "ぺんぎん"
+        },
+        {
+          "id": "d",
+          "text": "かめ"
+        },
+        {
+          "id": "e",
+          "text": "ぞう"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「たまごからうまれるいきもの」が よっつ あるよ。",
+      "explanation": "「ぞう」が なかまはずれ。ほかの よっつは たまごからうまれるいきものだよ。"
+    },
+    {
+      "uid": "odd/odd050",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ねこ"
+        },
+        {
+          "id": "b",
+          "text": "こうもり"
+        },
+        {
+          "id": "c",
+          "text": "ペンギン"
+        },
+        {
+          "id": "d",
+          "text": "くじら"
+        },
+        {
+          "id": "e",
+          "text": "いるか"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「おっぱいでこそだてをするどうぶつ」が よっつ あるよ。",
+      "explanation": "「ペンギン」が なかまはずれ。ほかの よっつは おっぱいでこそだてをするどうぶつだよ。"
+    },
+    {
+      "uid": "odd/odd051",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "きんようび"
+        },
+        {
+          "id": "b",
+          "text": "げつようび"
+        },
+        {
+          "id": "c",
+          "text": "にちようび"
+        },
+        {
+          "id": "d",
+          "text": "たんじょうび"
+        },
+        {
+          "id": "e",
+          "text": "すいようび"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「ようびのなまえ」が よっつ あるよ。",
+      "explanation": "「たんじょうび」が なかまはずれ。ほかの よっつは ようびのなまえだよ。"
+    },
+    {
+      "uid": "odd/odd052",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "あした"
+        },
+        {
+          "id": "b",
+          "text": "あさ"
+        },
+        {
+          "id": "c",
+          "text": "ひる"
+        },
+        {
+          "id": "d",
+          "text": "ゆうがた"
+        },
+        {
+          "id": "e",
+          "text": "よる"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「いちにちのじかんたい」が よっつ あるよ。",
+      "explanation": "「あした」が なかまはずれ。ほかの よっつは いちにちのじかんたいだよ。"
+    },
+    {
+      "uid": "odd/odd053",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ひがし"
+        },
+        {
+          "id": "b",
+          "text": "みなみ"
+        },
+        {
+          "id": "c",
+          "text": "まんなか"
+        },
+        {
+          "id": "d",
+          "text": "にし"
+        },
+        {
+          "id": "e",
+          "text": "きた"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「ほうがく」が よっつ あるよ。",
+      "explanation": "「まんなか」が なかまはずれ。ほかの よっつは ほうがくだよ。"
+    },
+    {
+      "uid": "odd/odd054",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ほっかいどう"
+        },
+        {
+          "id": "b",
+          "text": "きゅうしゅう"
+        },
+        {
+          "id": "c",
+          "text": "しこく"
+        },
+        {
+          "id": "d",
+          "text": "ほんしゅう"
+        },
+        {
+          "id": "e",
+          "text": "ふじさん"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「にほんのしまのなまえ」が よっつ あるよ。",
+      "explanation": "「ふじさん」が なかまはずれ。ほかの よっつは にほんのしまのなまえだよ。"
+    },
+    {
+      "uid": "odd/odd055",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "にほん"
+        },
+        {
+          "id": "b",
+          "text": "カナダ"
+        },
+        {
+          "id": "c",
+          "text": "とうきょう"
+        },
+        {
+          "id": "d",
+          "text": "イタリア"
+        },
+        {
+          "id": "e",
+          "text": "インド"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「くにのなまえ」が よっつ あるよ。",
+      "explanation": "「とうきょう」が なかまはずれ。ほかの よっつは くにのなまえだよ。"
+    },
+    {
+      "uid": "odd/odd056",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "どせい"
+        },
+        {
+          "id": "b",
+          "text": "かせい"
+        },
+        {
+          "id": "c",
+          "text": "ちきゅう"
+        },
+        {
+          "id": "d",
+          "text": "たいよう"
+        },
+        {
+          "id": "e",
+          "text": "きんせい"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「たいようのまわりをまわるわくせい」が よっつ あるよ。",
+      "explanation": "「たいよう」が なかまはずれ。ほかの よっつは たいようのまわりをまわるわくせいだよ。"
+    },
+    {
+      "uid": "odd/odd057",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ふん"
+        },
+        {
+          "id": "b",
+          "text": "びょう"
+        },
+        {
+          "id": "c",
+          "text": "じかん"
+        },
+        {
+          "id": "d",
+          "text": "キログラム"
+        },
+        {
+          "id": "e",
+          "text": "にち"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「じかんのながさのたんい」が よっつ あるよ。",
+      "explanation": "「キログラム」が なかまはずれ。ほかの よっつは じかんのながさのたんいだよ。"
+    },
+    {
+      "uid": "odd/odd058",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "キロメートル"
+        },
+        {
+          "id": "b",
+          "text": "メートル"
+        },
+        {
+          "id": "c",
+          "text": "ミリメートル"
+        },
+        {
+          "id": "d",
+          "text": "センチメートル"
+        },
+        {
+          "id": "e",
+          "text": "リットル"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「ながさのたんい」が よっつ あるよ。",
+      "explanation": "「リットル」が なかまはずれ。ほかの よっつは ながさのたんいだよ。"
+    },
+    {
+      "uid": "odd/odd059",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ひとり"
+        },
+        {
+          "id": "b",
+          "text": "いっこ"
+        },
+        {
+          "id": "c",
+          "text": "いっぽん"
+        },
+        {
+          "id": "d",
+          "text": "ひとつ"
+        },
+        {
+          "id": "e",
+          "text": "ふたつ"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「ひとつをあらわすことば」が よっつ あるよ。",
+      "explanation": "「ふたつ」が なかまはずれ。ほかの よっつは ひとつをあらわすことばだよ。"
+    },
+    {
+      "uid": "odd/odd060",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "バイオリン"
+        },
+        {
+          "id": "b",
+          "text": "オーケストラ"
+        },
+        {
+          "id": "c",
+          "text": "カスタネット"
+        },
+        {
+          "id": "d",
+          "text": "すず"
+        },
+        {
+          "id": "e",
+          "text": "フルート"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「ひとりでえんそうできるがっき」が よっつ あるよ。",
+      "explanation": "「オーケストラ」が なかまはずれ。ほかの よっつは ひとりでえんそうできるがっきだよ。"
+    },
+    {
+      "uid": "odd/odd061",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "あおぞら"
+        },
+        {
+          "id": "b",
+          "text": "こあら"
+        },
+        {
+          "id": "c",
+          "text": "あひる"
+        },
+        {
+          "id": "d",
+          "text": "あんぱん"
+        },
+        {
+          "id": "e",
+          "text": "あさり"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「「あ」ではじまることば」が よっつ あるよ。",
+      "explanation": "「こあら」が なかまはずれ。ほかの よっつは 「あ」ではじまることばだよ。"
+    },
+    {
+      "uid": "odd/odd062",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "かに"
+        },
+        {
+          "id": "b",
+          "text": "かさ"
+        },
+        {
+          "id": "c",
+          "text": "いるか"
+        },
+        {
+          "id": "d",
+          "text": "かがみ"
+        },
+        {
+          "id": "e",
+          "text": "かばん"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「「か」ではじまることば」が よっつ あるよ。",
+      "explanation": "「いるか」が なかまはずれ。ほかの よっつは 「か」ではじまることばだよ。"
+    },
+    {
+      "uid": "odd/odd063",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "さかな"
+        },
+        {
+          "id": "b",
+          "text": "さとう"
+        },
+        {
+          "id": "c",
+          "text": "さいふ"
+        },
+        {
+          "id": "d",
+          "text": "うさぎ"
+        },
+        {
+          "id": "e",
+          "text": "さくら"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「「さ」ではじまることば」が よっつ あるよ。",
+      "explanation": "「うさぎ」が なかまはずれ。ほかの よっつは 「さ」ではじまることばだよ。"
+    },
+    {
+      "uid": "odd/odd064",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "たぬき"
+        },
+        {
+          "id": "b",
+          "text": "たこ"
+        },
+        {
+          "id": "c",
+          "text": "たまご"
+        },
+        {
+          "id": "d",
+          "text": "ぶた"
+        },
+        {
+          "id": "e",
+          "text": "たいこ"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「「た」ではじまることば」が よっつ あるよ。",
+      "explanation": "「ぶた」が なかまはずれ。ほかの よっつは 「た」ではじまることばだよ。"
+    },
+    {
+      "uid": "odd/odd065",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "はな"
+        },
+        {
+          "id": "b",
+          "text": "はさみ"
+        },
+        {
+          "id": "c",
+          "text": "はしご"
+        },
+        {
+          "id": "d",
+          "text": "はくさい"
+        },
+        {
+          "id": "e",
+          "text": "ごはん"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「「は」ではじまることば」が よっつ あるよ。",
+      "explanation": "「ごはん」が なかまはずれ。ほかの よっつは 「は」ではじまることばだよ。"
+    },
+    {
+      "uid": "odd/odd066",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "きりん"
+        },
+        {
+          "id": "b",
+          "text": "ふとん"
+        },
+        {
+          "id": "c",
+          "text": "りんご"
+        },
+        {
+          "id": "d",
+          "text": "ぱん"
+        },
+        {
+          "id": "e",
+          "text": "みかん"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「「ん」でおわることば」が よっつ あるよ。",
+      "explanation": "「りんご」が なかまはずれ。ほかの よっつは 「ん」でおわることばだよ。"
+    },
+    {
+      "uid": "odd/odd067",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "おにぎり"
+        },
+        {
+          "id": "b",
+          "text": "りす"
+        },
+        {
+          "id": "c",
+          "text": "とり"
+        },
+        {
+          "id": "d",
+          "text": "くすり"
+        },
+        {
+          "id": "e",
+          "text": "ひまわり"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「「り」でおわることば」が よっつ あるよ。",
+      "explanation": "「りす」が なかまはずれ。ほかの よっつは 「り」でおわることばだよ。"
+    },
+    {
+      "uid": "odd/odd068",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "むし"
+        },
+        {
+          "id": "b",
+          "text": "しか"
+        },
+        {
+          "id": "c",
+          "text": "いし"
+        },
+        {
+          "id": "d",
+          "text": "おかし"
+        },
+        {
+          "id": "e",
+          "text": "ほし"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「「し」でおわることば」が よっつ あるよ。",
+      "explanation": "「しか」が なかまはずれ。ほかの よっつは 「し」でおわることばだよ。"
+    },
+    {
+      "uid": "odd/odd069",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "くま"
+        },
+        {
+          "id": "b",
+          "text": "あたま"
+        },
+        {
+          "id": "c",
+          "text": "くるま"
+        },
+        {
+          "id": "d",
+          "text": "しま"
+        },
+        {
+          "id": "e",
+          "text": "まくら"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「「ま」でおわることば」が よっつ あるよ。",
+      "explanation": "「まくら」が なかまはずれ。ほかの よっつは 「ま」でおわることばだよ。"
+    },
+    {
+      "uid": "odd/odd070",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "きのこ"
+        },
+        {
+          "id": "b",
+          "text": "ほうき"
+        },
+        {
+          "id": "c",
+          "text": "たぬき"
+        },
+        {
+          "id": "d",
+          "text": "ひこうき"
+        },
+        {
+          "id": "e",
+          "text": "ゆき"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「「き」でおわることば」が よっつ あるよ。",
+      "explanation": "「きのこ」が なかまはずれ。ほかの よっつは 「き」でおわることばだよ。"
+    },
+    {
+      "uid": "odd/odd071",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "そら"
+        },
+        {
+          "id": "b",
+          "text": "さくら"
+        },
+        {
+          "id": "c",
+          "text": "らくだ"
+        },
+        {
+          "id": "d",
+          "text": "まくら"
+        },
+        {
+          "id": "e",
+          "text": "いるか"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「「ら」がはいっていることば」が よっつ あるよ。",
+      "explanation": "「いるか」が なかまはずれ。ほかの よっつは 「ら」がはいっていることばだよ。"
+    },
+    {
+      "uid": "odd/odd072",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "たね"
+        },
+        {
+          "id": "b",
+          "text": "いぬ"
+        },
+        {
+          "id": "c",
+          "text": "きつね"
+        },
+        {
+          "id": "d",
+          "text": "めがね"
+        },
+        {
+          "id": "e",
+          "text": "ねこ"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「「ね」がはいっていることば」が よっつ あるよ。",
+      "explanation": "「いぬ」が なかまはずれ。ほかの よっつは 「ね」がはいっていることばだよ。"
+    },
+    {
+      "uid": "odd/odd073",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ゆっくり"
+        },
+        {
+          "id": "b",
+          "text": "ぴかぴか"
+        },
+        {
+          "id": "c",
+          "text": "ふわふわ"
+        },
+        {
+          "id": "d",
+          "text": "わくわく"
+        },
+        {
+          "id": "e",
+          "text": "きらきら"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「おなじおとをくりかえすことば」が よっつ あるよ。",
+      "explanation": "「ゆっくり」が なかまはずれ。ほかの よっつは おなじおとをくりかえすことばだよ。"
+    },
+    {
+      "uid": "odd/odd074",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "さかな"
+        },
+        {
+          "id": "b",
+          "text": "かめ"
+        },
+        {
+          "id": "c",
+          "text": "いす"
+        },
+        {
+          "id": "d",
+          "text": "みみ"
+        },
+        {
+          "id": "e",
+          "text": "つき"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「ひらがなでもじがふたつのことば」が よっつ あるよ。",
+      "explanation": "「さかな」が なかまはずれ。ほかの よっつは ひらがなでもじがふたつのことばだよ。"
+    },
+    {
+      "uid": "odd/odd075",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "さくら"
+        },
+        {
+          "id": "b",
+          "text": "とけい"
+        },
+        {
+          "id": "c",
+          "text": "たまご"
+        },
+        {
+          "id": "d",
+          "text": "やま"
+        },
+        {
+          "id": "e",
+          "text": "こあら"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「ひらがなでもじがみっつのことば」が よっつ あるよ。",
+      "explanation": "「やま」が なかまはずれ。ほかの よっつは ひらがなでもじがみっつのことばだよ。"
+    },
+    {
+      "uid": "odd/odd076",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "おにぎり"
+        },
+        {
+          "id": "b",
+          "text": "たんぽぽ"
+        },
+        {
+          "id": "c",
+          "text": "ひまわり"
+        },
+        {
+          "id": "d",
+          "text": "あさがお"
+        },
+        {
+          "id": "e",
+          "text": "みかん"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「ひらがなでもじがよっつのことば」が よっつ あるよ。",
+      "explanation": "「みかん」が なかまはずれ。ほかの よっつは ひらがなでもじがよっつのことばだよ。"
+    },
+    {
+      "uid": "odd/odd077",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "いっぽん"
+        },
+        {
+          "id": "b",
+          "text": "こっぷ"
+        },
+        {
+          "id": "c",
+          "text": "つくえ"
+        },
+        {
+          "id": "d",
+          "text": "らっぱ"
+        },
+        {
+          "id": "e",
+          "text": "きって"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「ちいさい「っ」があることば」が よっつ あるよ。",
+      "explanation": "「つくえ」が なかまはずれ。ほかの よっつは ちいさい「っ」があることばだよ。"
+    },
+    {
+      "uid": "odd/odd078",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "きゃべつ"
+        },
+        {
+          "id": "b",
+          "text": "おちゃ"
+        },
+        {
+          "id": "c",
+          "text": "ちょう"
+        },
+        {
+          "id": "d",
+          "text": "しゃしん"
+        },
+        {
+          "id": "e",
+          "text": "おもちゃ"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「ちいさい「ゃ」があることば」が よっつ あるよ。",
+      "explanation": "「ちょう」が なかまはずれ。ほかの よっつは ちいさい「ゃ」があることばだよ。"
+    },
+    {
+      "uid": "odd/odd079",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "バス"
+        },
+        {
+          "id": "b",
+          "text": "タクシー"
+        },
+        {
+          "id": "c",
+          "text": "ボール"
+        },
+        {
+          "id": "d",
+          "text": "スープ"
+        },
+        {
+          "id": "e",
+          "text": "ケーキ"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「のばすぼう「ー」があることば」が よっつ あるよ。",
+      "explanation": "「バス」が なかまはずれ。ほかの よっつは のばすぼう「ー」があることばだよ。"
+    },
+    {
+      "uid": "odd/odd080",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "だるま"
+        },
+        {
+          "id": "b",
+          "text": "かぎ"
+        },
+        {
+          "id": "c",
+          "text": "ぞう"
+        },
+        {
+          "id": "d",
+          "text": "ぱん"
+        },
+        {
+          "id": "e",
+          "text": "ぶどう"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「てんてんのあるもじをつかうことば」が よっつ あるよ。",
+      "explanation": "「ぱん」が なかまはずれ。ほかの よっつは てんてんのあるもじをつかうことばだよ。"
+    },
+    {
+      "uid": "odd/odd081",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "はしる"
+        },
+        {
+          "id": "b",
+          "text": "あかい"
+        },
+        {
+          "id": "c",
+          "text": "あるく"
+        },
+        {
+          "id": "d",
+          "text": "とぶ"
+        },
+        {
+          "id": "e",
+          "text": "およぐ"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「からだのうごきをあらわすことば」が よっつ あるよ。",
+      "explanation": "「あかい」が なかまはずれ。ほかの よっつは からだのうごきをあらわすことばだよ。"
+    },
+    {
+      "uid": "odd/odd082",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "わんわん"
+        },
+        {
+          "id": "b",
+          "text": "もうもう"
+        },
+        {
+          "id": "c",
+          "text": "きらきら"
+        },
+        {
+          "id": "d",
+          "text": "めえめえ"
+        },
+        {
+          "id": "e",
+          "text": "にゃあにゃあ"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「どうぶつのなきごえ」が よっつ あるよ。",
+      "explanation": "「きらきら」が なかまはずれ。ほかの よっつは どうぶつのなきごえだよ。"
+    },
+    {
+      "uid": "odd/odd083",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "すっぱい"
+        },
+        {
+          "id": "b",
+          "text": "しょっぱい"
+        },
+        {
+          "id": "c",
+          "text": "まぶしい"
+        },
+        {
+          "id": "d",
+          "text": "にがい"
+        },
+        {
+          "id": "e",
+          "text": "あまい"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「あじをあらわすことば」が よっつ あるよ。",
+      "explanation": "「まぶしい」が なかまはずれ。ほかの よっつは あじをあらわすことばだよ。"
+    },
+    {
+      "uid": "odd/odd084",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "つるつる"
+        },
+        {
+          "id": "b",
+          "text": "ふわふわ"
+        },
+        {
+          "id": "c",
+          "text": "ざらざら"
+        },
+        {
+          "id": "d",
+          "text": "ぷにぷに"
+        },
+        {
+          "id": "e",
+          "text": "きらきら"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「さわったかんじをあらわすことば」が よっつ あるよ。",
+      "explanation": "「きらきら」が なかまはずれ。ほかの よっつは さわったかんじをあらわすことばだよ。"
+    },
+    {
+      "uid": "odd/odd085",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "さびしい"
+        },
+        {
+          "id": "b",
+          "text": "くやしい"
+        },
+        {
+          "id": "c",
+          "text": "うれしい"
+        },
+        {
+          "id": "d",
+          "text": "しかくい"
+        },
+        {
+          "id": "e",
+          "text": "かなしい"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「きもちをあらわすことば」が よっつ あるよ。",
+      "explanation": "「しかくい」が なかまはずれ。ほかの よっつは きもちをあらわすことばだよ。"
+    },
+    {
+      "uid": "odd/odd086",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ちっちゃい"
+        },
+        {
+          "id": "b",
+          "text": "こがら"
+        },
+        {
+          "id": "c",
+          "text": "ミニ"
+        },
+        {
+          "id": "d",
+          "text": "おおきめ"
+        },
+        {
+          "id": "e",
+          "text": "ちいさい"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「ちいさいことをあらわすことば」が よっつ あるよ。",
+      "explanation": "「おおきめ」が なかまはずれ。ほかの よっつは ちいさいことをあらわすことばだよ。"
+    },
+    {
+      "uid": "odd/odd087",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "パパ"
+        },
+        {
+          "id": "b",
+          "text": "おじいさん"
+        },
+        {
+          "id": "c",
+          "text": "ちち"
+        },
+        {
+          "id": "d",
+          "text": "おとうさん"
+        },
+        {
+          "id": "e",
+          "text": "とうちゃん"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「おなじものをさすことば」が よっつ あるよ。",
+      "explanation": "「おじいさん」が なかまはずれ。ほかの よっつは おなじものをさすことばだよ。"
+    },
+    {
+      "uid": "odd/odd088",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "にわとり"
+        },
+        {
+          "id": "b",
+          "text": "ひよこ"
+        },
+        {
+          "id": "c",
+          "text": "こぐま"
+        },
+        {
+          "id": "d",
+          "text": "こねこ"
+        },
+        {
+          "id": "e",
+          "text": "こいぬ"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「どうぶつのこどものよびかた」が よっつ あるよ。",
+      "explanation": "「にわとり」が なかまはずれ。ほかの よっつは どうぶつのこどものよびかただよ。"
+    },
+    {
+      "uid": "odd/odd089",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "いちだい"
+        },
+        {
+          "id": "b",
+          "text": "いっさつ"
+        },
+        {
+          "id": "c",
+          "text": "いちまい"
+        },
+        {
+          "id": "d",
+          "text": "いちばん"
+        },
+        {
+          "id": "e",
+          "text": "いっぴき"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「もののかぞえかた」が よっつ あるよ。",
+      "explanation": "「いちばん」が なかまはずれ。ほかの よっつは もののかぞえかただよ。"
+    },
+    {
+      "uid": "odd/odd090",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ごほん"
+        },
+        {
+          "id": "b",
+          "text": "さんまい"
+        },
+        {
+          "id": "c",
+          "text": "いちまい"
+        },
+        {
+          "id": "d",
+          "text": "にまい"
+        },
+        {
+          "id": "e",
+          "text": "よんまい"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「かみをかぞえるときのいいかた」が よっつ あるよ。",
+      "explanation": "「ごほん」が なかまはずれ。ほかの よっつは かみをかぞえるときのいいかただよ。"
+    },
+    {
+      "uid": "odd/odd091",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "よん"
+        },
+        {
+          "id": "b",
+          "text": "ろく"
+        },
+        {
+          "id": "c",
+          "text": "なな"
+        },
+        {
+          "id": "d",
+          "text": "に"
+        },
+        {
+          "id": "e",
+          "text": "はち"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「ふたりにおなじかずずつわけきれるかず」が よっつ あるよ。",
+      "explanation": "「なな」が なかまはずれ。ほかの よっつは ふたりにおなじかずずつわけきれるかずだよ。"
+    },
+    {
+      "uid": "odd/odd092",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "にじゅう"
+        },
+        {
+          "id": "b",
+          "text": "じゅうに"
+        },
+        {
+          "id": "c",
+          "text": "じゅうご"
+        },
+        {
+          "id": "d",
+          "text": "じゅういち"
+        },
+        {
+          "id": "e",
+          "text": "きゅう"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「じゅうよりおおきいかず」が よっつ あるよ。",
+      "explanation": "「きゅう」が なかまはずれ。ほかの よっつは じゅうよりおおきいかずだよ。"
+    },
+    {
+      "uid": "odd/odd093",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "たけやぶやけた"
+        },
+        {
+          "id": "b",
+          "text": "とまと"
+        },
+        {
+          "id": "c",
+          "text": "たぬき"
+        },
+        {
+          "id": "d",
+          "text": "きつつき"
+        },
+        {
+          "id": "e",
+          "text": "しんぶんし"
+        }
+      ],
+      "answerId": "c",
+      "hint": "「まえからよんでもうしろからよんでもおなじことば」が よっつ あるよ。",
+      "explanation": "「たぬき」が なかまはずれ。ほかの よっつは まえからよんでもうしろからよんでもおなじことばだよ。"
+    },
+    {
+      "uid": "odd/odd094",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "せいほうけい"
+        },
+        {
+          "id": "b",
+          "text": "ひしがた"
+        },
+        {
+          "id": "c",
+          "text": "だいけい"
+        },
+        {
+          "id": "d",
+          "text": "さんかくけい"
+        },
+        {
+          "id": "e",
+          "text": "ちょうほうけい"
+        }
+      ],
+      "answerId": "d",
+      "hint": "「かどがよっつあるかたち」が よっつ あるよ。",
+      "explanation": "「さんかくけい」が なかまはずれ。ほかの よっつは かどがよっつあるかたちだよ。"
+    },
+    {
+      "uid": "odd/odd095",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "つらら"
+        },
+        {
+          "id": "b",
+          "text": "ゆげ"
+        },
+        {
+          "id": "c",
+          "text": "あられ"
+        },
+        {
+          "id": "d",
+          "text": "こおり"
+        },
+        {
+          "id": "e",
+          "text": "ひょう"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「みずがこおってできるもの」が よっつ あるよ。",
+      "explanation": "「ゆげ」が なかまはずれ。ほかの よっつは みずがこおってできるものだよ。"
+    },
+    {
+      "uid": "odd/odd096",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ハープ"
+        },
+        {
+          "id": "b",
+          "text": "ギター"
+        },
+        {
+          "id": "c",
+          "text": "バイオリン"
+        },
+        {
+          "id": "d",
+          "text": "こと"
+        },
+        {
+          "id": "e",
+          "text": "トランペット"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「いとをふるわせておとをだすがっき」が よっつ あるよ。",
+      "explanation": "「トランペット」が なかまはずれ。ほかの よっつは いとをふるわせておとをだすがっきだよ。"
+    },
+    {
+      "uid": "odd/odd097",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ふえ"
+        },
+        {
+          "id": "b",
+          "text": "たいこ"
+        },
+        {
+          "id": "c",
+          "text": "ハーモニカ"
+        },
+        {
+          "id": "d",
+          "text": "トランペット"
+        },
+        {
+          "id": "e",
+          "text": "リコーダー"
+        }
+      ],
+      "answerId": "b",
+      "hint": "「いきをふきこんでならすがっき」が よっつ あるよ。",
+      "explanation": "「たいこ」が なかまはずれ。ほかの よっつは いきをふきこんでならすがっきだよ。"
+    },
+    {
+      "uid": "odd/odd098",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "すずめ"
+        },
+        {
+          "id": "b",
+          "text": "とんぼ"
+        },
+        {
+          "id": "c",
+          "text": "はち"
+        },
+        {
+          "id": "d",
+          "text": "せみ"
+        },
+        {
+          "id": "e",
+          "text": "ちょう"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「はねがあってもとりではないいきもの」が よっつ あるよ。",
+      "explanation": "「すずめ」が なかまはずれ。ほかの よっつは はねがあってもとりではないいきものだよ。"
+    },
+    {
+      "uid": "odd/odd099",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "かぶとむし"
+        },
+        {
+          "id": "b",
+          "text": "ちょう"
+        },
+        {
+          "id": "c",
+          "text": "くわがた"
+        },
+        {
+          "id": "d",
+          "text": "てんとうむし"
+        },
+        {
+          "id": "e",
+          "text": "とんぼ"
+        }
+      ],
+      "answerId": "e",
+      "hint": "「そだつときにさなぎになるむし」が よっつ あるよ。",
+      "explanation": "「とんぼ」が なかまはずれ。ほかの よっつは そだつときにさなぎになるむしだよ。"
+    },
+    {
+      "uid": "odd/odd100",
+      "mode": "odd",
+      "text": "なかまはずれは どれ？",
+      "choices": [
+        {
+          "id": "a",
+          "text": "いちご"
+        },
+        {
+          "id": "b",
+          "text": "ごま"
+        },
+        {
+          "id": "c",
+          "text": "ごりら"
+        },
+        {
+          "id": "d",
+          "text": "ごむ"
+        },
+        {
+          "id": "e",
+          "text": "ごぼう"
+        }
+      ],
+      "answerId": "a",
+      "hint": "「しりとりで「りんご」のつぎにいえることば」が よっつ あるよ。",
+      "explanation": "「いちご」が なかまはずれ。ほかの よっつは しりとりで「りんご」のつぎにいえることばだよ。"
+    }
+  ]
+}

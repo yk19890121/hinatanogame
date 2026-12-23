@@ -1,0 +1,5480 @@
+{
+  "version": 1,
+  "mode": "heritage",
+  "stages": [
+    {
+      "level": 1,
+      "stage": 1,
+      "questions": [
+        "heritage/026",
+        "heritage/123",
+        "heritage/013",
+        "heritage/129",
+        "heritage/137",
+        "heritage/042",
+        "heritage/048"
+      ],
+      "extra": [
+        "heritage/048"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 2,
+      "questions": [
+        "heritage/127",
+        "heritage/146",
+        "heritage/019",
+        "heritage/045",
+        "heritage/111",
+        "heritage/087",
+        "heritage/103"
+      ],
+      "extra": []
+    },
+    {
+      "level": 1,
+      "stage": 3,
+      "questions": [
+        "heritage/024",
+        "heritage/079",
+        "heritage/032",
+        "heritage/063",
+        "heritage/005",
+        "heritage/093",
+        "heritage/095"
+      ],
+      "extra": [
+        "heritage/095"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 4,
+      "questions": [
+        "heritage/034",
+        "heritage/027",
+        "heritage/152",
+        "heritage/014",
+        "heritage/031",
+        "heritage/145",
+        "heritage/052"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 1,
+      "questions": [
+        "heritage/061",
+        "heritage/006",
+        "heritage/130",
+        "heritage/028",
+        "heritage/065",
+        "heritage/114",
+        "heritage/060"
+      ],
+      "extra": [
+        "heritage/060"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 2,
+      "questions": [
+        "heritage/104",
+        "heritage/070",
+        "heritage/098",
+        "heritage/033",
+        "heritage/043",
+        "heritage/035",
+        "heritage/160"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 3,
+      "questions": [
+        "heritage/117",
+        "heritage/101",
+        "heritage/077",
+        "heritage/107",
+        "heritage/009",
+        "heritage/056",
+        "heritage/023"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 4,
+      "questions": [
+        "heritage/050",
+        "heritage/135",
+        "heritage/030",
+        "heritage/119",
+        "heritage/057",
+        "heritage/131",
+        "heritage/048"
+      ],
+      "extra": []
+    },
+    {
+      "level": 3,
+      "stage": 1,
+      "questions": [
+        "heritage/128",
+        "heritage/132",
+        "heritage/155",
+        "heritage/064",
+        "heritage/012",
+        "heritage/147",
+        "heritage/055"
+      ],
+      "extra": [
+        "heritage/055"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 2,
+      "questions": [
+        "heritage/122",
+        "heritage/080",
+        "heritage/072",
+        "heritage/003",
+        "heritage/085",
+        "heritage/158",
+        "heritage/089"
+      ],
+      "extra": []
+    },
+    {
+      "level": 3,
+      "stage": 3,
+      "questions": [
+        "heritage/055",
+        "heritage/102",
+        "heritage/092",
+        "heritage/094",
+        "heritage/068",
+        "heritage/049",
+        "heritage/142"
+      ],
+      "extra": []
+    },
+    {
+      "level": 3,
+      "stage": 4,
+      "questions": [
+        "heritage/002",
+        "heritage/071",
+        "heritage/095",
+        "heritage/036",
+        "heritage/139",
+        "heritage/151",
+        "heritage/008"
+      ],
+      "extra": []
+    },
+    {
+      "level": 4,
+      "stage": 1,
+      "questions": [
+        "heritage/015",
+        "heritage/069",
+        "heritage/004",
+        "heritage/086",
+        "heritage/053",
+        "heritage/150",
+        "heritage/026"
+      ],
+      "extra": [
+        "heritage/026"
+      ]
+    },
+    {
+      "level": 4,
+      "stage": 2,
+      "questions": [
+        "heritage/097",
+        "heritage/084",
+        "heritage/108",
+        "heritage/157",
+        "heritage/096",
+        "heritage/076",
+        "heritage/016"
+      ],
+      "extra": []
+    },
+    {
+      "level": 4,
+      "stage": 3,
+      "questions": [
+        "heritage/062",
+        "heritage/141",
+        "heritage/018",
+        "heritage/073",
+        "heritage/078",
+        "heritage/110",
+        "heritage/114"
+      ],
+      "extra": [
+        "heritage/114"
+      ]
+    },
+    {
+      "level": 4,
+      "stage": 4,
+      "questions": [
+        "heritage/154",
+        "heritage/007",
+        "heritage/115",
+        "heritage/022",
+        "heritage/120",
+        "heritage/029",
+        "heritage/075"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 1,
+      "questions": [
+        "heritage/025",
+        "heritage/059",
+        "heritage/083",
+        "heritage/109",
+        "heritage/121",
+        "heritage/153",
+        "heritage/068"
+      ],
+      "extra": [
+        "heritage/068"
+      ]
+    },
+    {
+      "level": 5,
+      "stage": 2,
+      "questions": [
+        "heritage/105",
+        "heritage/134",
+        "heritage/021",
+        "heritage/118",
+        "heritage/082",
+        "heritage/067",
+        "heritage/046"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 3,
+      "questions": [
+        "heritage/047",
+        "heritage/020",
+        "heritage/074",
+        "heritage/099",
+        "heritage/140",
+        "heritage/090",
+        "heritage/010"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 4,
+      "questions": [
+        "heritage/091",
+        "heritage/038",
+        "heritage/149",
+        "heritage/066",
+        "heritage/125",
+        "heritage/081",
+        "heritage/116"
+      ],
+      "extra": []
+    },
+    {
+      "level": 6,
+      "stage": 1,
+      "questions": [
+        "heritage/133",
+        "heritage/001",
+        "heritage/106",
+        "heritage/113",
+        "heritage/138",
+        "heritage/088",
+        "heritage/077"
+      ],
+      "extra": [
+        "heritage/077"
+      ]
+    },
+    {
+      "level": 6,
+      "stage": 2,
+      "questions": [
+        "heritage/126",
+        "heritage/058",
+        "heritage/039",
+        "heritage/054",
+        "heritage/051",
+        "heritage/060",
+        "heritage/144"
+      ],
+      "extra": []
+    },
+    {
+      "level": 6,
+      "stage": 3,
+      "questions": [
+        "heritage/136",
+        "heritage/143",
+        "heritage/156",
+        "heritage/112",
+        "heritage/037",
+        "heritage/124",
+        "heritage/040"
+      ],
+      "extra": []
+    },
+    {
+      "level": 6,
+      "stage": 4,
+      "questions": [
+        "heritage/159",
+        "heritage/100",
+        "heritage/041",
+        "heritage/148",
+        "heritage/017",
+        "heritage/044",
+        "heritage/011"
+      ],
+      "extra": []
+    }
+  ],
+  "questions": [
+    {
+      "uid": "heritage/001",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "nz",
+          "text": "ニュージーランド",
+          "image": "heritage/flags/nz.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/001.webp",
+      "name": "ふじさん",
+      "explanation": "てっぺんに ゆきを かぶる かざん。むかしから たくさんの えに えがかれたよ。",
+      "source": "https://whc.unesco.org/en/list/1418/"
+    },
+    {
+      "uid": "heritage/002",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう",
+          "image": "heritage/flags/ae.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "bd",
+          "text": "バングラデシュ",
+          "image": "heritage/flags/bd.png"
+        }
+      ],
+      "answerId": "eg",
+      "image": "heritage/cards/002.webp",
+      "name": "ギザのピラミッド",
+      "explanation": "おうさまの おはかだよ。そばには ライオンの からだを した スフィンクスが いるよ。",
+      "source": "https://whc.unesco.org/en/list/86/"
+    },
+    {
+      "uid": "heritage/003",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        }
+      ],
+      "answerId": "us",
+      "image": "heritage/cards/003.webp",
+      "name": "じゆうのめがみ",
+      "explanation": "みぎてに たいまつを かかげて みなとに たつ おおきな ぞうだよ。",
+      "source": "https://whc.unesco.org/en/list/307/"
+    },
+    {
+      "uid": "heritage/004",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "uz",
+          "text": "ウズベキスタン",
+          "image": "heritage/flags/uz.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/004.webp",
+      "name": "ばんりのちょうじょう",
+      "explanation": "てきから くにを まもるために やまを こえて ながく つづく かべを きずいたよ。",
+      "source": "https://whc.unesco.org/en/list/438/"
+    },
+    {
+      "uid": "heritage/005",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "sg",
+          "text": "シンガポール",
+          "image": "heritage/flags/sg.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "be",
+          "text": "ベルギー",
+          "image": "heritage/flags/be.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/005.webp",
+      "name": "タージマハル",
+      "explanation": "おうさまが なくなった おきさきさまの ために たてた しろい おはかだよ。",
+      "source": "https://whc.unesco.org/en/list/252/"
+    },
+    {
+      "uid": "heritage/006",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ch",
+          "text": "スイス",
+          "image": "heritage/flags/ch.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        },
+        {
+          "id": "be",
+          "text": "ベルギー",
+          "image": "heritage/flags/be.png"
+        }
+      ],
+      "answerId": "fr",
+      "image": "heritage/cards/006.webp",
+      "name": "エッフェルとう",
+      "explanation": "かわの そばに たつ てつの とう。はくらんかいの ために つくられたよ。",
+      "source": "https://whc.unesco.org/en/list/600/"
+    },
+    {
+      "uid": "heritage/007",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cl",
+          "text": "チリ",
+          "image": "heritage/flags/cl.png"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ",
+          "image": "heritage/flags/mx.png"
+        },
+        {
+          "id": "sg",
+          "text": "シンガポール",
+          "image": "heritage/flags/sg.png"
+        }
+      ],
+      "answerId": "pe",
+      "image": "heritage/cards/007.webp",
+      "name": "マチュピチュ",
+      "explanation": "たかい やまの うえに いしを つんで つくった まち。だんだんばたけも あるよ。",
+      "source": "https://whc.unesco.org/en/list/274/"
+    },
+    {
+      "uid": "heritage/008",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        }
+      ],
+      "answerId": "au",
+      "image": "heritage/cards/008.webp",
+      "name": "オペラハウス",
+      "explanation": "ふねの ほのような やねが ならぶよ。うたや おんがくを たのしむ たてものだよ。",
+      "source": "https://whc.unesco.org/en/list/166/"
+    },
+    {
+      "uid": "heritage/009",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア",
+          "image": "heritage/flags/kh.png"
+        },
+        {
+          "id": "mn",
+          "text": "モンゴル",
+          "image": "heritage/flags/mn.png"
+        }
+      ],
+      "answerId": "kh",
+      "image": "heritage/cards/009.webp",
+      "name": "アンコールワット",
+      "explanation": "まわりを おおきな おほりが かこむ おてら。かべに ものがたりが ほってあるよ。",
+      "source": "https://whc.unesco.org/en/list/668/"
+    },
+    {
+      "uid": "heritage/010",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "ch",
+          "text": "スイス",
+          "image": "heritage/flags/ch.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        },
+        {
+          "id": "sg",
+          "text": "シンガポール",
+          "image": "heritage/flags/sg.png"
+        }
+      ],
+      "answerId": "it",
+      "image": "heritage/cards/010.webp",
+      "name": "ピサのしゃとう",
+      "explanation": "じめんが やわらかくて つくっている とちゅうから かたむいた かねの とうだよ。",
+      "source": "https://whc.unesco.org/en/list/395/"
+    },
+    {
+      "uid": "heritage/011",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cl",
+          "text": "チリ",
+          "image": "heritage/flags/cl.png"
+        },
+        {
+          "id": "ec",
+          "text": "エクアドル",
+          "image": "heritage/flags/ec.png"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン",
+          "image": "heritage/flags/ar.png"
+        },
+        {
+          "id": "dk",
+          "text": "デンマーク",
+          "image": "heritage/flags/dk.png"
+        }
+      ],
+      "answerId": "cl",
+      "image": "heritage/cards/011.webp",
+      "name": "モアイ",
+      "explanation": "ラパヌイの ひとたちが いしを けずって つくった おおきな ひとの ぞうだよ。",
+      "source": "https://whc.unesco.org/en/list/715/"
+    },
+    {
+      "uid": "heritage/012",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン",
+          "image": "heritage/flags/pk.png"
+        }
+      ],
+      "answerId": "gb",
+      "image": "heritage/cards/012.webp",
+      "name": "ストーンヘンジ",
+      "explanation": "おおきな いしを わのように ならべたよ。たいようの うごきと かかわりが あるんだ。",
+      "source": "https://whc.unesco.org/en/list/373/"
+    },
+    {
+      "uid": "heritage/013",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "pl",
+          "text": "ポーランド",
+          "image": "heritage/flags/pl.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        }
+      ],
+      "answerId": "us",
+      "image": "heritage/cards/013.webp",
+      "name": "グランドキャニオン",
+      "explanation": "かわが ながい あいだに だいちを けずった たに。しましまの がけが みえるよ。",
+      "source": "https://whc.unesco.org/en/list/75/"
+    },
+    {
+      "uid": "heritage/014",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "jo",
+          "text": "ヨルダン",
+          "image": "heritage/flags/jo.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        }
+      ],
+      "answerId": "jo",
+      "image": "heritage/cards/014.webp",
+      "name": "ペトラ",
+      "explanation": "あかい がけを ほって つくった まち。ほそい みちの さきに おおきな はしらが みえるよ。",
+      "source": "https://whc.unesco.org/en/list/326/"
+    },
+    {
+      "uid": "heritage/015",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "fi",
+          "text": "フィンランド",
+          "image": "heritage/flags/fi.png"
+        }
+      ],
+      "answerId": "es",
+      "image": "heritage/cards/015.webp",
+      "name": "サグラダファミリア",
+      "explanation": "ガウディが てがけた きょうかい。たくさんの ほそながい とうが のびているよ。",
+      "source": "https://whc.unesco.org/en/list/320/"
+    },
+    {
+      "uid": "heritage/016",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "fi",
+          "text": "フィンランド",
+          "image": "heritage/flags/fi.png"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        }
+      ],
+      "answerId": "gr",
+      "image": "heritage/cards/016.webp",
+      "name": "パルテノンしんでん",
+      "explanation": "おかの うえに たつ めがみの ための しんでん。ふとい はしらが ならぶよ。",
+      "source": "https://whc.unesco.org/en/list/404/"
+    },
+    {
+      "uid": "heritage/017",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "bw",
+          "text": "ボツワナ",
+          "image": "heritage/flags/bw.png"
+        },
+        {
+          "id": "be",
+          "text": "ベルギー",
+          "image": "heritage/flags/be.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/017.webp",
+      "name": "ひめじじょう",
+      "explanation": "しろい とりが はねを ひろげたように みえるので しらさぎじょうとも よばれるよ。",
+      "source": "https://whc.unesco.org/en/list/661/"
+    },
+    {
+      "uid": "heritage/018",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/018.webp",
+      "name": "いつくしまじんじゃ",
+      "explanation": "しおが みちると おおきな とりいが うみに うかんで みえるよ。",
+      "source": "https://whc.unesco.org/en/list/776/"
+    },
+    {
+      "uid": "heritage/019",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        },
+        {
+          "id": "kz",
+          "text": "カザフスタン",
+          "image": "heritage/flags/kz.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "mn",
+          "text": "モンゴル",
+          "image": "heritage/flags/mn.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/019.webp",
+      "name": "しらかわごう",
+      "explanation": "ゆきが すべりおちやすいように やねが きゅうな さんかくに なっているよ。",
+      "source": "https://whc.unesco.org/en/list/734/"
+    },
+    {
+      "uid": "heritage/020",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "nz",
+          "text": "ニュージーランド",
+          "image": "heritage/flags/nz.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/020.webp",
+      "name": "きんかくじ",
+      "explanation": "きんいろに かがやく たてものだよ。いけの みずにも すがたが うつるよ。",
+      "source": "https://whc.unesco.org/en/list/688/"
+    },
+    {
+      "uid": "heritage/021",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/021.webp",
+      "name": "とうだいじ",
+      "explanation": "おおきな きの おどうの なかに とても おおきな だいぶつさまが すわっているよ。",
+      "source": "https://whc.unesco.org/en/list/870/"
+    },
+    {
+      "uid": "heritage/022",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "la",
+          "text": "ラオス",
+          "image": "heritage/flags/la.png"
+        },
+        {
+          "id": "ec",
+          "text": "エクアドル",
+          "image": "heritage/flags/ec.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/022.webp",
+      "name": "ほうりゅうじ",
+      "explanation": "とても ふるい きの おてら。やねが いつつ かさなった とうが あるよ。",
+      "source": "https://whc.unesco.org/en/list/660/"
+    },
+    {
+      "uid": "heritage/023",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ",
+          "image": "heritage/flags/ca.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/023.webp",
+      "name": "にっこうとうしょうぐう",
+      "explanation": "ようめいもんには ひとや どうぶつの こまかい ほりものが いっぱい あるよ。",
+      "source": "https://whc.unesco.org/en/list/913/"
+    },
+    {
+      "uid": "heritage/024",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/024.webp",
+      "name": "やくしま",
+      "explanation": "あめが たくさん ふる しま。ふとい みきの すぎが ながい あいだ いきているよ。",
+      "source": "https://whc.unesco.org/en/list/662/"
+    },
+    {
+      "uid": "heritage/025",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/025.webp",
+      "name": "げんばくドーム",
+      "explanation": "げんしばくだんの こわさと へいわの たいせつさを つたえる たてものだよ。",
+      "source": "https://whc.unesco.org/en/list/775/"
+    },
+    {
+      "uid": "heritage/026",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "mn",
+          "text": "モンゴル",
+          "image": "heritage/flags/mn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/026.webp",
+      "name": "ちゅうそんじのこんじきどう",
+      "explanation": "はしらも かべも きんいろに かがやく おどう。かいがらの かざりも あるよ。",
+      "source": "https://whc.unesco.org/en/list/1277/"
+    },
+    {
+      "uid": "heritage/027",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/027.webp",
+      "name": "しゅりじょうあと",
+      "explanation": "むかし おうさまが くらしていた おしろの あと。いしの かべが つづいているよ。",
+      "source": "https://whc.unesco.org/en/list/972/"
+    },
+    {
+      "uid": "heritage/028",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "kz",
+          "text": "カザフスタン",
+          "image": "heritage/flags/kz.png"
+        },
+        {
+          "id": "cu",
+          "text": "キューバ",
+          "image": "heritage/flags/cu.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/028.webp",
+      "name": "とみおかせいしじょう",
+      "explanation": "かいこの まゆから きかいで きぬいとを とりだしていた こうじょうだよ。",
+      "source": "https://whc.unesco.org/en/list/1449/"
+    },
+    {
+      "uid": "heritage/029",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "th",
+          "text": "タイ",
+          "image": "heritage/flags/th.png"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー",
+          "image": "heritage/flags/mm.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/029.webp",
+      "name": "しれとこ",
+      "explanation": "ふゆに うみから こおりが ながれてくるよ。もりには ヒグマが すんでいるよ。",
+      "source": "https://whc.unesco.org/en/list/1193/"
+    },
+    {
+      "uid": "heritage/030",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/030.webp",
+      "name": "なちのたき",
+      "explanation": "やまの なかの がけから みずが いっきに おちるよ。むかしから いのりの ばしょなんだ。",
+      "source": "https://whc.unesco.org/en/list/1142/"
+    },
+    {
+      "uid": "heritage/031",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル",
+          "image": "heritage/flags/br.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/031.webp",
+      "name": "おがさわらしょとう",
+      "explanation": "うみに かこまれた しまじま。ここにしか いない いきものが たくさん いるよ。",
+      "source": "https://whc.unesco.org/en/list/1362/"
+    },
+    {
+      "uid": "heritage/032",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        }
+      ],
+      "answerId": "jp",
+      "image": "heritage/cards/032.webp",
+      "name": "さどのきんざん",
+      "explanation": "きんを ほりつづけたら やまが ふたつに われたような かたちに なったよ。",
+      "source": "https://whc.unesco.org/en/list/1698/"
+    },
+    {
+      "uid": "heritage/033",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン",
+          "image": "heritage/flags/se.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/033.webp",
+      "name": "しきんじょう",
+      "explanation": "あかい かべと きいろい やねが めじるし。むかし こうていが くらした きゅうでんだよ。",
+      "source": "https://whc.unesco.org/en/list/439/"
+    },
+    {
+      "uid": "heritage/034",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "nz",
+          "text": "ニュージーランド",
+          "image": "heritage/flags/nz.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル",
+          "image": "heritage/flags/br.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/034.webp",
+      "name": "へいばよう",
+      "explanation": "こうていの おはかの ちかくに つちで つくった へいしや うまが ならんでいるよ。",
+      "source": "https://whc.unesco.org/en/list/441/"
+    },
+    {
+      "uid": "heritage/035",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/035.webp",
+      "name": "てんだん",
+      "explanation": "こうていが さくもつの みのりを いのった ところ。まるい あおい やねが かさなるよ。",
+      "source": "https://whc.unesco.org/en/list/881/"
+    },
+    {
+      "uid": "heritage/036",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "bd",
+          "text": "バングラデシュ",
+          "image": "heritage/flags/bd.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/036.webp",
+      "name": "こうざん",
+      "explanation": "とがった いわや まつが くもの うえに かおを だす やまだよ。",
+      "source": "https://whc.unesco.org/en/list/547/"
+    },
+    {
+      "uid": "heritage/037",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "lk",
+          "text": "スリランカ",
+          "image": "heritage/flags/lk.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー",
+          "image": "heritage/flags/mm.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/037.webp",
+      "name": "パンダのほごく",
+      "explanation": "たけの はえる やまの もりで やせいの パンダが くらしているよ。",
+      "source": "https://whc.unesco.org/en/list/1213/"
+    },
+    {
+      "uid": "heritage/038",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "kz",
+          "text": "カザフスタン",
+          "image": "heritage/flags/kz.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/038.webp",
+      "name": "ポタラきゅう",
+      "explanation": "おかの うえに しろと あかの たてものが そびえるよ。たくさんの へやが あるよ。",
+      "source": "https://whc.unesco.org/en/list/707/"
+    },
+    {
+      "uid": "heritage/039",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "cu",
+          "text": "キューバ",
+          "image": "heritage/flags/cu.png"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン",
+          "image": "heritage/flags/ar.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/039.webp",
+      "name": "ふっけんのどろう",
+      "explanation": "つちを かためた あつい かべの なかに おおぜいの かぞくが くらすよ。",
+      "source": "https://whc.unesco.org/en/list/1113/"
+    },
+    {
+      "uid": "heritage/040",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/040.webp",
+      "name": "れいこうのふるいまち",
+      "explanation": "いしだたみの みちに そって みずが ながれ あちこちに はしが あるよ。",
+      "source": "https://whc.unesco.org/en/list/811/"
+    },
+    {
+      "uid": "heritage/041",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/041.webp",
+      "name": "ばっこうく",
+      "explanation": "がけに ほった ほらあなの なかに ほとけさまの えや ぞうが のこっているよ。",
+      "source": "https://whc.unesco.org/en/list/440/"
+    },
+    {
+      "uid": "heritage/042",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "ir",
+          "text": "イラン",
+          "image": "heritage/flags/ir.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        }
+      ],
+      "answerId": "cn",
+      "image": "heritage/cards/042.webp",
+      "name": "らくさんだいぶつ",
+      "explanation": "かわの そばの がけを けずって つくった やまのように おおきな ほとけさまだよ。",
+      "source": "https://whc.unesco.org/en/list/779/"
+    },
+    {
+      "uid": "heritage/043",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        },
+        {
+          "id": "ch",
+          "text": "スイス",
+          "image": "heritage/flags/ch.png"
+        }
+      ],
+      "answerId": "kr",
+      "image": "heritage/cards/043.webp",
+      "name": "スウォンのかせい",
+      "explanation": "まちを ぐるりと かこむ じょうへきだよ。てきを みはる ばしょも あるよ。",
+      "source": "https://whc.unesco.org/en/list/817/"
+    },
+    {
+      "uid": "heritage/044",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        }
+      ],
+      "answerId": "kr",
+      "image": "heritage/cards/044.webp",
+      "name": "チェジュとう",
+      "explanation": "かざんが つくった しま。うみの そばに おわんのような ふんかこうが あるよ。",
+      "source": "https://whc.unesco.org/en/list/1264/"
+    },
+    {
+      "uid": "heritage/045",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "nz",
+          "text": "ニュージーランド",
+          "image": "heritage/flags/nz.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう",
+          "image": "heritage/flags/ae.png"
+        }
+      ],
+      "answerId": "kr",
+      "image": "heritage/cards/045.webp",
+      "name": "チャンドックン",
+      "explanation": "おうさまの きゅうでん。うしろの おおきな にわには いけや もりが あるよ。",
+      "source": "https://whc.unesco.org/en/list/816/"
+    },
+    {
+      "uid": "heritage/046",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン",
+          "image": "heritage/flags/pk.png"
+        }
+      ],
+      "answerId": "kr",
+      "image": "heritage/cards/046.webp",
+      "name": "プルグクサ",
+      "explanation": "いしの かいだんを のぼると いろあざやかな もんが ある おてらだよ。",
+      "source": "https://whc.unesco.org/en/list/736/"
+    },
+    {
+      "uid": "heritage/047",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "kz",
+          "text": "カザフスタン",
+          "image": "heritage/flags/kz.png"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー",
+          "image": "heritage/flags/mm.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        }
+      ],
+      "answerId": "kz",
+      "image": "heritage/cards/047.webp",
+      "name": "ヤサウィーびょう",
+      "explanation": "ゆうめいな おしえの せんせいを まつる おはか。あおい タイルが きれいだよ。",
+      "source": "https://whc.unesco.org/en/list/1103/"
+    },
+    {
+      "uid": "heritage/048",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "mn",
+          "text": "モンゴル",
+          "image": "heritage/flags/mn.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        },
+        {
+          "id": "hu",
+          "text": "ハンガリー",
+          "image": "heritage/flags/hu.png"
+        }
+      ],
+      "answerId": "mn",
+      "image": "heritage/cards/048.webp",
+      "name": "オルホンけいこく",
+      "explanation": "かわの まわりに くさはらが ひろがるよ。ひとびとは うまや ひつじを そだてるよ。",
+      "source": "https://whc.unesco.org/en/list/1081/"
+    },
+    {
+      "uid": "heritage/049",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "gt",
+          "text": "グアテマラ",
+          "image": "heritage/flags/gt.png"
+        }
+      ],
+      "answerId": "vn",
+      "image": "heritage/cards/049.webp",
+      "name": "ハロンわん",
+      "explanation": "みどりの うみから そそりたつ いわの しまが いくつも みえるよ。",
+      "source": "https://whc.unesco.org/en/list/672/"
+    },
+    {
+      "uid": "heritage/050",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "th",
+          "text": "タイ",
+          "image": "heritage/flags/th.png"
+        }
+      ],
+      "answerId": "vn",
+      "image": "heritage/cards/050.webp",
+      "name": "ホイアン",
+      "explanation": "せかいの ふねが あつまった みなとまち。やねの ついた はしが のこっているよ。",
+      "source": "https://whc.unesco.org/en/list/948/"
+    },
+    {
+      "uid": "heritage/051",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        }
+      ],
+      "answerId": "vn",
+      "image": "heritage/cards/051.webp",
+      "name": "フエのおうきゅう",
+      "explanation": "こうていが くらした まち。おおきな もんの うえに やねが ならんでいるよ。",
+      "source": "https://whc.unesco.org/en/list/678/"
+    },
+    {
+      "uid": "heritage/052",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "dk",
+          "text": "デンマーク",
+          "image": "heritage/flags/dk.png"
+        },
+        {
+          "id": "la",
+          "text": "ラオス",
+          "image": "heritage/flags/la.png"
+        }
+      ],
+      "answerId": "la",
+      "image": "heritage/cards/052.webp",
+      "name": "ルアンパバーン",
+      "explanation": "かわに はさまれた まち。やねが ひくく のびた おてらが あるよ。",
+      "source": "https://whc.unesco.org/en/list/479/"
+    },
+    {
+      "uid": "heritage/053",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー",
+          "image": "heritage/flags/mm.png"
+        }
+      ],
+      "answerId": "mm",
+      "image": "heritage/cards/053.webp",
+      "name": "バガン",
+      "explanation": "ひろい へいやに たくさんの おてらや とがった とうが たっているよ。",
+      "source": "https://whc.unesco.org/en/list/1588/"
+    },
+    {
+      "uid": "heritage/054",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "th",
+          "text": "タイ",
+          "image": "heritage/flags/th.png"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        }
+      ],
+      "answerId": "th",
+      "image": "heritage/cards/054.webp",
+      "name": "アユタヤ",
+      "explanation": "ふるい みやこだよ。きの ねが ほとけさまの おかおを つつんでいるよ。",
+      "source": "https://whc.unesco.org/en/list/576/"
+    },
+    {
+      "uid": "heritage/055",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "th",
+          "text": "タイ",
+          "image": "heritage/flags/th.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "et",
+          "text": "エチオピア",
+          "image": "heritage/flags/et.png"
+        }
+      ],
+      "answerId": "th",
+      "image": "heritage/cards/055.webp",
+      "name": "スコータイ",
+      "explanation": "むかしの おうこくの みやこ。いけの そばに おおきな ほとけさまが いるよ。",
+      "source": "https://whc.unesco.org/en/list/574/"
+    },
+    {
+      "uid": "heritage/056",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "kz",
+          "text": "カザフスタン",
+          "image": "heritage/flags/kz.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "la",
+          "text": "ラオス",
+          "image": "heritage/flags/la.png"
+        }
+      ],
+      "answerId": "id",
+      "image": "heritage/cards/056.webp",
+      "name": "ボロブドゥール",
+      "explanation": "いしの だんを のぼると つりがねの かたちを した とうが たくさん ならぶよ。",
+      "source": "https://whc.unesco.org/en/list/592/"
+    },
+    {
+      "uid": "heritage/057",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        }
+      ],
+      "answerId": "id",
+      "image": "heritage/cards/057.webp",
+      "name": "プランバナン",
+      "explanation": "かみさまを まつる いしの おてら。たかく とがった とうが あつまっているよ。",
+      "source": "https://whc.unesco.org/en/list/642/"
+    },
+    {
+      "uid": "heritage/058",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "mn",
+          "text": "モンゴル",
+          "image": "heritage/flags/mn.png"
+        }
+      ],
+      "answerId": "id",
+      "image": "heritage/cards/058.webp",
+      "name": "コモドこくりつこうえん",
+      "explanation": "せかいで いちばん おおきな トカゲの なかまが すむ しまが あるよ。",
+      "source": "https://whc.unesco.org/en/list/609/"
+    },
+    {
+      "uid": "heritage/059",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル",
+          "image": "heritage/flags/br.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        }
+      ],
+      "answerId": "id",
+      "image": "heritage/cards/059.webp",
+      "name": "バリとうのたなだ",
+      "explanation": "やまの しゃめんに かいだんのような たんぼが あるよ。みんなで みずを わけあうよ。",
+      "source": "https://whc.unesco.org/en/list/1194/"
+    },
+    {
+      "uid": "heritage/060",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        }
+      ],
+      "answerId": "ph",
+      "image": "heritage/cards/060.webp",
+      "name": "ビガン",
+      "explanation": "ふるい いえが ならぶ いしだたみの みちを うまが ひく くるまが はしるよ。",
+      "source": "https://whc.unesco.org/en/list/502/"
+    },
+    {
+      "uid": "heritage/061",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        }
+      ],
+      "answerId": "ph",
+      "image": "heritage/cards/061.webp",
+      "name": "プエルトプリンセサのちかがわ",
+      "explanation": "どうくつの なかを かわが ながれて そのまま うみに そそぐよ。",
+      "source": "https://whc.unesco.org/en/list/652/"
+    },
+    {
+      "uid": "heritage/062",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "sg",
+          "text": "シンガポール",
+          "image": "heritage/flags/sg.png"
+        },
+        {
+          "id": "jo",
+          "text": "ヨルダン",
+          "image": "heritage/flags/jo.png"
+        }
+      ],
+      "answerId": "sg",
+      "image": "heritage/cards/062.webp",
+      "name": "ランのしょくぶつえん",
+      "explanation": "あたたかい ところで そだつ きや いろとりどりの ランに あえる にわだよ。",
+      "source": "https://whc.unesco.org/en/list/1483/"
+    },
+    {
+      "uid": "heritage/063",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "mn",
+          "text": "モンゴル",
+          "image": "heritage/flags/mn.png"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア",
+          "image": "heritage/flags/hr.png"
+        }
+      ],
+      "answerId": "my",
+      "image": "heritage/cards/063.webp",
+      "name": "キナバルこうえん",
+      "explanation": "たかい やまの ふもとから てっぺんまで いろいろな しょくぶつが そだつよ。",
+      "source": "https://whc.unesco.org/en/list/1012/"
+    },
+    {
+      "uid": "heritage/064",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "mn",
+          "text": "モンゴル",
+          "image": "heritage/flags/mn.png"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン",
+          "image": "heritage/flags/se.png"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        }
+      ],
+      "answerId": "my",
+      "image": "heritage/cards/064.webp",
+      "name": "マラッカ",
+      "explanation": "ふねで ものを はこぶ ひとが あつまった まち。あかい きょうかいが めじるしだよ。",
+      "source": "https://whc.unesco.org/en/list/1223/"
+    },
+    {
+      "uid": "heritage/065",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン",
+          "image": "heritage/flags/ar.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/065.webp",
+      "name": "デリーのあかいしろ",
+      "explanation": "あかい いしで きずいた かべの なかに こうていの きゅうでんが あるよ。",
+      "source": "https://whc.unesco.org/en/list/231/"
+    },
+    {
+      "uid": "heritage/066",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "uz",
+          "text": "ウズベキスタン",
+          "image": "heritage/flags/uz.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア",
+          "image": "heritage/flags/kh.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/066.webp",
+      "name": "クトゥブミナール",
+      "explanation": "あかい いしに もようや もじを ほった とう。うえに いくほど ほそくなるよ。",
+      "source": "https://whc.unesco.org/en/list/233/"
+    },
+    {
+      "uid": "heritage/067",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "id",
+          "text": "インドネシア",
+          "image": "heritage/flags/id.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル",
+          "image": "heritage/flags/br.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/067.webp",
+      "name": "かぜのきゅうでん",
+      "explanation": "まちの ようすを なかから みられるように ちいさな まどが たくさん あるよ。",
+      "source": "https://whc.unesco.org/en/list/1605/"
+    },
+    {
+      "uid": "heritage/068",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "lk",
+          "text": "スリランカ",
+          "image": "heritage/flags/lk.png"
+        },
+        {
+          "id": "la",
+          "text": "ラオス",
+          "image": "heritage/flags/la.png"
+        },
+        {
+          "id": "gt",
+          "text": "グアテマラ",
+          "image": "heritage/flags/gt.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/068.webp",
+      "name": "サーンチーのだいとう",
+      "explanation": "おわんを ふせたような とうだよ。いりぐちの もんに ものがたりが ほってあるよ。",
+      "source": "https://whc.unesco.org/en/list/524/"
+    },
+    {
+      "uid": "heritage/069",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ",
+          "image": "heritage/flags/mx.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/069.webp",
+      "name": "コナーラクのたいようしんでん",
+      "explanation": "たいようの かみさまの くるまを かたどったよ。いしの しゃりんが みえるよ。",
+      "source": "https://whc.unesco.org/en/list/246/"
+    },
+    {
+      "uid": "heritage/070",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pk",
+          "text": "パキスタン",
+          "image": "heritage/flags/pk.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/070.webp",
+      "name": "アジャンターせっくつ",
+      "explanation": "かわが まがる ところの がけに おてらを ほったよ。なかには むかしの えが あるよ。",
+      "source": "https://whc.unesco.org/en/list/242/"
+    },
+    {
+      "uid": "heritage/071",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう",
+          "image": "heritage/flags/ae.png"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア",
+          "image": "heritage/flags/hr.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/071.webp",
+      "name": "チャトラパティシヴァージーえき",
+      "explanation": "まんなかに おおきな ドームが あるよ。いまも れっしゃが とまる えきだよ。",
+      "source": "https://whc.unesco.org/en/list/945/"
+    },
+    {
+      "uid": "heritage/072",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "bd",
+          "text": "バングラデシュ",
+          "image": "heritage/flags/bd.png"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン",
+          "image": "heritage/flags/pk.png"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        }
+      ],
+      "answerId": "in",
+      "image": "heritage/cards/072.webp",
+      "name": "ハンピ",
+      "explanation": "かつて おうこくの みやこだった ところ。いしで つくった くるまが のこっているよ。",
+      "source": "https://whc.unesco.org/en/list/241/"
+    },
+    {
+      "uid": "heritage/073",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "lk",
+          "text": "スリランカ",
+          "image": "heritage/flags/lk.png"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        }
+      ],
+      "answerId": "lk",
+      "image": "heritage/cards/073.webp",
+      "name": "シギリヤロック",
+      "explanation": "もりから とびだした おおきな いわ。てっぺんに おうさまの きゅうでんが あったよ。",
+      "source": "https://whc.unesco.org/en/list/202/"
+    },
+    {
+      "uid": "heritage/074",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "nz",
+          "text": "ニュージーランド",
+          "image": "heritage/flags/nz.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        },
+        {
+          "id": "lk",
+          "text": "スリランカ",
+          "image": "heritage/flags/lk.png"
+        }
+      ],
+      "answerId": "lk",
+      "image": "heritage/cards/074.webp",
+      "name": "ゴールのきゅうしがい",
+      "explanation": "うみべを あつい かべで まもった みなとまち。しろい とうだいが たつよ。",
+      "source": "https://whc.unesco.org/en/list/451/"
+    },
+    {
+      "uid": "heritage/075",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        },
+        {
+          "id": "mn",
+          "text": "モンゴル",
+          "image": "heritage/flags/mn.png"
+        }
+      ],
+      "answerId": "np",
+      "image": "heritage/cards/075.webp",
+      "name": "ボダナート",
+      "explanation": "しろい まるい とうの うえに おおきな めが かいてあるよ。ひとびとは まわりを あるいて いのるよ。",
+      "source": "https://whc.unesco.org/en/list/121/"
+    },
+    {
+      "uid": "heritage/076",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "la",
+          "text": "ラオス",
+          "image": "heritage/flags/la.png"
+        },
+        {
+          "id": "lk",
+          "text": "スリランカ",
+          "image": "heritage/flags/lk.png"
+        },
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        }
+      ],
+      "answerId": "np",
+      "image": "heritage/cards/076.webp",
+      "name": "サガルマータ",
+      "explanation": "せかいで いちばん たかい やまの エベレストが ある こうえんだよ。",
+      "source": "https://whc.unesco.org/en/list/120/"
+    },
+    {
+      "uid": "heritage/077",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "pl",
+          "text": "ポーランド",
+          "image": "heritage/flags/pl.png"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ",
+          "image": "heritage/flags/za.png"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン",
+          "image": "heritage/flags/pk.png"
+        }
+      ],
+      "answerId": "pk",
+      "image": "heritage/cards/077.webp",
+      "name": "モヘンジョダロ",
+      "explanation": "れんがで つくった まちの あと。みずを ためる おおきな おふろのような ばしょが あるよ。",
+      "source": "https://whc.unesco.org/en/list/138/"
+    },
+    {
+      "uid": "heritage/078",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        },
+        {
+          "id": "bd",
+          "text": "バングラデシュ",
+          "image": "heritage/flags/bd.png"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー",
+          "image": "heritage/flags/mm.png"
+        }
+      ],
+      "answerId": "bd",
+      "image": "heritage/cards/078.webp",
+      "name": "シュンドルボン",
+      "explanation": "かわと うみが であう ところに ひろがる マングローブの もり。トラも すんでいるよ。",
+      "source": "https://whc.unesco.org/en/list/798/"
+    },
+    {
+      "uid": "heritage/079",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "mm",
+          "text": "ミャンマー",
+          "image": "heritage/flags/mm.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン",
+          "image": "heritage/flags/ar.png"
+        },
+        {
+          "id": "uz",
+          "text": "ウズベキスタン",
+          "image": "heritage/flags/uz.png"
+        }
+      ],
+      "answerId": "uz",
+      "image": "heritage/cards/079.webp",
+      "name": "サマルカンド",
+      "explanation": "ひがしと にしを むすぶ みちで さかえた まち。あおい タイルの ひろばが あるよ。",
+      "source": "https://whc.unesco.org/en/list/603/"
+    },
+    {
+      "uid": "heritage/080",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "uz",
+          "text": "ウズベキスタン",
+          "image": "heritage/flags/uz.png"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン",
+          "image": "heritage/flags/pk.png"
+        },
+        {
+          "id": "be",
+          "text": "ベルギー",
+          "image": "heritage/flags/be.png"
+        }
+      ],
+      "answerId": "uz",
+      "image": "heritage/cards/080.webp",
+      "name": "ヒヴァのイチャンカラ",
+      "explanation": "かべに かこまれた まち。あおい タイルを はった ふとい とうが めじるしだよ。",
+      "source": "https://whc.unesco.org/en/list/543/"
+    },
+    {
+      "uid": "heritage/081",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        }
+      ],
+      "answerId": "fr",
+      "image": "heritage/cards/081.webp",
+      "name": "モンサンミシェル",
+      "explanation": "しおが みちると うみに かこまれることが ある しま。てっぺんに しゅうどういんが あるよ。",
+      "source": "https://whc.unesco.org/en/list/80/"
+    },
+    {
+      "uid": "heritage/082",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "dk",
+          "text": "デンマーク",
+          "image": "heritage/flags/dk.png"
+        },
+        {
+          "id": "pl",
+          "text": "ポーランド",
+          "image": "heritage/flags/pl.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        }
+      ],
+      "answerId": "fr",
+      "image": "heritage/cards/082.webp",
+      "name": "ベルサイユきゅうでん",
+      "explanation": "おうさまの くらした きゅうでん。かがみが ずらりと ならぶ ながい へやが あるよ。",
+      "source": "https://whc.unesco.org/en/list/83/"
+    },
+    {
+      "uid": "heritage/083",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "fi",
+          "text": "フィンランド",
+          "image": "heritage/flags/fi.png"
+        },
+        {
+          "id": "cu",
+          "text": "キューバ",
+          "image": "heritage/flags/cu.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        }
+      ],
+      "answerId": "fr",
+      "image": "heritage/cards/083.webp",
+      "name": "シャンボールじょう",
+      "explanation": "もりに かこまれた おしろだよ。やねの うえに とうや えんとつが たくさん あるよ。",
+      "source": "https://whc.unesco.org/en/list/933/"
+    },
+    {
+      "uid": "heritage/084",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "cu",
+          "text": "キューバ",
+          "image": "heritage/flags/cu.png"
+        }
+      ],
+      "answerId": "fr",
+      "image": "heritage/cards/084.webp",
+      "name": "カルカソンヌ",
+      "explanation": "とんがりやねの とうと にじゅうの かべで まちを まもったよ。",
+      "source": "https://whc.unesco.org/en/list/345/"
+    },
+    {
+      "uid": "heritage/085",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "et",
+          "text": "エチオピア",
+          "image": "heritage/flags/et.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        }
+      ],
+      "answerId": "fr",
+      "image": "heritage/cards/085.webp",
+      "name": "ポンデュガール",
+      "explanation": "かわの うえを とおって まちに みずを はこんだ いしの はしだよ。",
+      "source": "https://whc.unesco.org/en/list/344/"
+    },
+    {
+      "uid": "heritage/086",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cz",
+          "text": "チェコ",
+          "image": "heritage/flags/cz.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        }
+      ],
+      "answerId": "es",
+      "image": "heritage/cards/086.webp",
+      "name": "アルハンブラきゅうでん",
+      "explanation": "なかにわには いしの ライオンが ささえる ふんすいが あるよ。",
+      "source": "https://whc.unesco.org/en/list/314/"
+    },
+    {
+      "uid": "heritage/087",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "pl",
+          "text": "ポーランド",
+          "image": "heritage/flags/pl.png"
+        },
+        {
+          "id": "dk",
+          "text": "デンマーク",
+          "image": "heritage/flags/dk.png"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        }
+      ],
+      "answerId": "es",
+      "image": "heritage/cards/087.webp",
+      "name": "セゴビアのすいどうきょう",
+      "explanation": "いしの アーチを かさねて たかい ところに みずの とおりみちを つくったよ。",
+      "source": "https://whc.unesco.org/en/list/311/"
+    },
+    {
+      "uid": "heritage/088",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "hu",
+          "text": "ハンガリー",
+          "image": "heritage/flags/hu.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        }
+      ],
+      "answerId": "es",
+      "image": "heritage/cards/088.webp",
+      "name": "コルドバのメスキータ",
+      "explanation": "あかと しろの アーチが もりのように ならぶ いのりの ばしょだよ。",
+      "source": "https://whc.unesco.org/en/list/313/"
+    },
+    {
+      "uid": "heritage/089",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "ec",
+          "text": "エクアドル",
+          "image": "heritage/flags/ec.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        }
+      ],
+      "answerId": "es",
+      "image": "heritage/cards/089.webp",
+      "name": "ビスカヤばし",
+      "explanation": "はしから つりさげた ゴンドラに ひとや くるまを のせて きしから きしへ はこぶよ。",
+      "source": "https://whc.unesco.org/en/list/1217/"
+    },
+    {
+      "uid": "heritage/090",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン",
+          "image": "heritage/flags/se.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        }
+      ],
+      "answerId": "es",
+      "image": "heritage/cards/090.webp",
+      "name": "サンティアゴのだいせいどう",
+      "explanation": "とおい まちから ながい みちを あるいて おいのりに くる ひとが いるよ。",
+      "source": "https://whc.unesco.org/en/list/347/"
+    },
+    {
+      "uid": "heritage/091",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        }
+      ],
+      "answerId": "pt",
+      "image": "heritage/cards/091.webp",
+      "name": "ベレンのとう",
+      "explanation": "かわの いりぐちで まちを まもった とう。ふねの ろうぷのような かざりが あるよ。",
+      "source": "https://whc.unesco.org/en/list/263/"
+    },
+    {
+      "uid": "heritage/092",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "cz",
+          "text": "チェコ",
+          "image": "heritage/flags/cz.png"
+        },
+        {
+          "id": "dk",
+          "text": "デンマーク",
+          "image": "heritage/flags/dk.png"
+        }
+      ],
+      "answerId": "pt",
+      "image": "heritage/cards/092.webp",
+      "name": "ペーナきゅうでん",
+      "explanation": "やまの うえに たつ あかや きいろの きゅうでん。いろいろな かたちの とうが あるよ。",
+      "source": "https://whc.unesco.org/en/list/723/"
+    },
+    {
+      "uid": "heritage/093",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル",
+          "image": "heritage/flags/br.png"
+        }
+      ],
+      "answerId": "pt",
+      "image": "heritage/cards/093.webp",
+      "name": "ポルト",
+      "explanation": "さかみちに いえが ならぶ まち。かわには おおきな てつの アーチの はしが かかるよ。",
+      "source": "https://whc.unesco.org/en/list/755/"
+    },
+    {
+      "uid": "heritage/094",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ca",
+          "text": "カナダ",
+          "image": "heritage/flags/ca.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        }
+      ],
+      "answerId": "gb",
+      "image": "heritage/cards/094.webp",
+      "name": "ビッグベン",
+      "explanation": "かわの そばの とけいとう。ビッグベンは もともと なかの おおきな かねの なまえだよ。",
+      "source": "https://whc.unesco.org/en/list/426/"
+    },
+    {
+      "uid": "heritage/095",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "is",
+          "text": "アイスランド",
+          "image": "heritage/flags/is.png"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ",
+          "image": "heritage/flags/ca.png"
+        },
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう",
+          "image": "heritage/flags/ae.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        }
+      ],
+      "answerId": "gb",
+      "image": "heritage/cards/095.webp",
+      "name": "ロンドンとう",
+      "explanation": "おしろや ろうやとして つかわれたよ。いまは おうかんなどの たからものが あるよ。",
+      "source": "https://whc.unesco.org/en/list/488/"
+    },
+    {
+      "uid": "heritage/096",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ",
+          "image": "heritage/flags/ca.png"
+        },
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        }
+      ],
+      "answerId": "gb",
+      "image": "heritage/cards/096.webp",
+      "name": "エディンバラじょう",
+      "explanation": "むかしの かざんが つくった いわの うえから まちを みおろす おしろだよ。",
+      "source": "https://whc.unesco.org/en/list/728/"
+    },
+    {
+      "uid": "heritage/097",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "lk",
+          "text": "スリランカ",
+          "image": "heritage/flags/lk.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        }
+      ],
+      "answerId": "it",
+      "image": "heritage/cards/097.webp",
+      "name": "ベネチア",
+      "explanation": "まちの なかを すいろが はしるよ。ゴンドラという ほそながい ふねが とおるよ。",
+      "source": "https://whc.unesco.org/en/list/394/"
+    },
+    {
+      "uid": "heritage/098",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "hu",
+          "text": "ハンガリー",
+          "image": "heritage/flags/hu.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        }
+      ],
+      "answerId": "it",
+      "image": "heritage/cards/098.webp",
+      "name": "フィレンツェ",
+      "explanation": "あかい やねの おおきな ドームが めじるし。たくさんの げいじゅつかが かつやくした まちだよ。",
+      "source": "https://whc.unesco.org/en/list/174/"
+    },
+    {
+      "uid": "heritage/099",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "cz",
+          "text": "チェコ",
+          "image": "heritage/flags/cz.png"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー",
+          "image": "heritage/flags/mm.png"
+        }
+      ],
+      "answerId": "it",
+      "image": "heritage/cards/099.webp",
+      "name": "ポンペイ",
+      "explanation": "かざんの ふんかで うまった まち。ほりだすと いえや みちが のこっていたよ。",
+      "source": "https://whc.unesco.org/en/list/829/"
+    },
+    {
+      "uid": "heritage/100",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        },
+        {
+          "id": "th",
+          "text": "タイ",
+          "image": "heritage/flags/th.png"
+        }
+      ],
+      "answerId": "it",
+      "image": "heritage/cards/100.webp",
+      "name": "アルベロベッロ",
+      "explanation": "うすい いしを かさねて つくった とんがりぼうしのような やねの いえが ならぶよ。",
+      "source": "https://whc.unesco.org/en/list/787/"
+    },
+    {
+      "uid": "heritage/101",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cz",
+          "text": "チェコ",
+          "image": "heritage/flags/cz.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン",
+          "image": "heritage/flags/se.png"
+        }
+      ],
+      "answerId": "it",
+      "image": "heritage/cards/101.webp",
+      "name": "アマルフィかいがん",
+      "explanation": "うみの そばの きゅうな しゃめんに いえや レモンばたけが あるよ。",
+      "source": "https://whc.unesco.org/en/list/830/"
+    },
+    {
+      "uid": "heritage/102",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "jp",
+          "text": "にほん",
+          "image": "heritage/flags/jp.png"
+        }
+      ],
+      "answerId": "it",
+      "image": "heritage/cards/102.webp",
+      "name": "マテーラ",
+      "explanation": "いわを ほって つくった ほらあなを いえや きょうかいに つかった まちだよ。",
+      "source": "https://whc.unesco.org/en/list/670/"
+    },
+    {
+      "uid": "heritage/103",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア",
+          "image": "heritage/flags/hr.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア",
+          "image": "heritage/flags/kh.png"
+        }
+      ],
+      "answerId": "it",
+      "image": "heritage/cards/103.webp",
+      "name": "グラツィエきょうかい",
+      "explanation": "となりの しゅうどういんの しょくどうに ダビンチが さいごのばんさんを えがいたよ。",
+      "source": "https://whc.unesco.org/en/list/93/"
+    },
+    {
+      "uid": "heritage/104",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        }
+      ],
+      "answerId": "va",
+      "image": "heritage/cards/104.webp",
+      "name": "サンピエトロだいせいどう",
+      "explanation": "おおきな ドームの まえに ひろばが あるよ。はしらが りょううでのように ひろばを かこむよ。",
+      "source": "https://whc.unesco.org/en/list/286/"
+    },
+    {
+      "uid": "heritage/105",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        }
+      ],
+      "answerId": "de",
+      "image": "heritage/cards/105.webp",
+      "name": "ケルンだいせいどう",
+      "explanation": "そらに のびる ふたつの とがった とうが めじるし。ながい としつきを かけて つくったよ。",
+      "source": "https://whc.unesco.org/en/list/292/"
+    },
+    {
+      "uid": "heritage/106",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        }
+      ],
+      "answerId": "de",
+      "image": "heritage/cards/106.webp",
+      "name": "ベルリンのはくぶつかんじま",
+      "explanation": "かわの なかの しまに いくつもの はくぶつかんが あつまっているよ。",
+      "source": "https://whc.unesco.org/en/list/896/"
+    },
+    {
+      "uid": "heritage/107",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        }
+      ],
+      "answerId": "de",
+      "image": "heritage/cards/107.webp",
+      "name": "サンスーシきゅうでん",
+      "explanation": "おうさまが やすむために つくったよ。まえには かいだんのような ぶどうばたけが あるよ。",
+      "source": "https://whc.unesco.org/en/list/532/"
+    },
+    {
+      "uid": "heritage/108",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン",
+          "image": "heritage/flags/ar.png"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        }
+      ],
+      "answerId": "at",
+      "image": "heritage/cards/108.webp",
+      "name": "シェーンブルンきゅうでん",
+      "explanation": "こうていの かぞくが なつを すごした きゅうでん。にわには どうぶつえんも あるよ。",
+      "source": "https://whc.unesco.org/en/list/786/"
+    },
+    {
+      "uid": "heritage/109",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        },
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        }
+      ],
+      "answerId": "at",
+      "image": "heritage/cards/109.webp",
+      "name": "ハルシュタット",
+      "explanation": "みずうみと やまの あいだに ある まち。むかしから やまで しおを とってきたよ。",
+      "source": "https://whc.unesco.org/en/list/806/"
+    },
+    {
+      "uid": "heritage/110",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "ch",
+          "text": "スイス",
+          "image": "heritage/flags/ch.png"
+        }
+      ],
+      "answerId": "ch",
+      "image": "heritage/cards/110.webp",
+      "name": "ベルン",
+      "explanation": "ふるい とけいとうが ある まち。とけいの しかけで にんぎょうが うごくよ。",
+      "source": "https://whc.unesco.org/en/list/267/"
+    },
+    {
+      "uid": "heritage/111",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "be",
+          "text": "ベルギー",
+          "image": "heritage/flags/be.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "cz",
+          "text": "チェコ",
+          "image": "heritage/flags/cz.png"
+        }
+      ],
+      "answerId": "be",
+      "image": "heritage/cards/111.webp",
+      "name": "グランプラス",
+      "explanation": "まちの まんなかの ひろば。しょうにんや しょくにんの なかまが つくった たてものが ならぶよ。",
+      "source": "https://whc.unesco.org/en/list/857/"
+    },
+    {
+      "uid": "heritage/112",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        },
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        }
+      ],
+      "answerId": "nl",
+      "image": "heritage/cards/112.webp",
+      "name": "キンデルダイクのふうしゃ",
+      "explanation": "かぜの ちからで ひくい とちから みずを くみだすために ふうしゃを ならべたよ。",
+      "source": "https://whc.unesco.org/en/list/818/"
+    },
+    {
+      "uid": "heritage/113",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ",
+          "image": "heritage/flags/nl.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        }
+      ],
+      "answerId": "nl",
+      "image": "heritage/cards/113.webp",
+      "name": "アムステルダムのうんが",
+      "explanation": "まちの なかに はんえんを えがくように すいろが のびるよ。ほそい いえが ならぶよ。",
+      "source": "https://whc.unesco.org/en/list/1349/"
+    },
+    {
+      "uid": "heritage/114",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン",
+          "image": "heritage/flags/ph.png"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        }
+      ],
+      "answerId": "no",
+      "image": "heritage/cards/114.webp",
+      "name": "ガイランゲルフィヨルド",
+      "explanation": "こおりの かわが やまを けずった あとに うみの みずが はいって できた いりえだよ。",
+      "source": "https://whc.unesco.org/en/list/1195/"
+    },
+    {
+      "uid": "heritage/115",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン",
+          "image": "heritage/flags/se.png"
+        }
+      ],
+      "answerId": "no",
+      "image": "heritage/cards/115.webp",
+      "name": "ブリッゲン",
+      "explanation": "みなとに ならぶ いろとりどりの きの たてもの。さかななどを うりかいしていたよ。",
+      "source": "https://whc.unesco.org/en/list/59/"
+    },
+    {
+      "uid": "heritage/116",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン",
+          "image": "heritage/flags/se.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        }
+      ],
+      "answerId": "se",
+      "image": "heritage/cards/116.webp",
+      "name": "ドロットニングホルムきゅうでん",
+      "explanation": "みずうみの しまに ある きゅうでん。むかしの しかけが うごく げきじょうも あるよ。",
+      "source": "https://whc.unesco.org/en/list/559/"
+    },
+    {
+      "uid": "heritage/117",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "fi",
+          "text": "フィンランド",
+          "image": "heritage/flags/fi.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "th",
+          "text": "タイ",
+          "image": "heritage/flags/th.png"
+        }
+      ],
+      "answerId": "fi",
+      "image": "heritage/cards/117.webp",
+      "name": "スオメンリンナ",
+      "explanation": "うえから みると いくつもの しまに わかれているよ。いしの かべで みなとを まもったんだ。",
+      "source": "https://whc.unesco.org/en/list/583/"
+    },
+    {
+      "uid": "heritage/118",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cz",
+          "text": "チェコ",
+          "image": "heritage/flags/cz.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "dk",
+          "text": "デンマーク",
+          "image": "heritage/flags/dk.png"
+        }
+      ],
+      "answerId": "dk",
+      "image": "heritage/cards/118.webp",
+      "name": "クロンボーじょう",
+      "explanation": "うみの せまい とおりみちに たつ おしろ。むかしは ふねから とおりみちの おかねを あつめたよ。",
+      "source": "https://whc.unesco.org/en/list/696/"
+    },
+    {
+      "uid": "heritage/119",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "is",
+          "text": "アイスランド",
+          "image": "heritage/flags/is.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        }
+      ],
+      "answerId": "is",
+      "image": "heritage/cards/119.webp",
+      "name": "シンクヴェトリル",
+      "explanation": "だいちが ひっぱられて できた おおきな われめが あるよ。むかし ここで くにの はなしあいを したよ。",
+      "source": "https://whc.unesco.org/en/list/1152/"
+    },
+    {
+      "uid": "heritage/120",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "hu",
+          "text": "ハンガリー",
+          "image": "heritage/flags/hu.png"
+        },
+        {
+          "id": "cz",
+          "text": "チェコ",
+          "image": "heritage/flags/cz.png"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー",
+          "image": "heritage/flags/no.png"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく",
+          "image": "heritage/flags/cn.png"
+        }
+      ],
+      "answerId": "cz",
+      "image": "heritage/cards/120.webp",
+      "name": "プラハのカレルばし",
+      "explanation": "かわに かかる いしの はし。みちの りょうがわに たくさんの ぞうが ならぶよ。",
+      "source": "https://whc.unesco.org/en/list/616/"
+    },
+    {
+      "uid": "heritage/121",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "fi",
+          "text": "フィンランド",
+          "image": "heritage/flags/fi.png"
+        },
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "hu",
+          "text": "ハンガリー",
+          "image": "heritage/flags/hu.png"
+        }
+      ],
+      "answerId": "hu",
+      "image": "heritage/cards/121.webp",
+      "name": "ブダペストのこっかいぎじどう",
+      "explanation": "ドナウがわの そばに たつよ。くにの きまりを はなしあう ばしょだよ。",
+      "source": "https://whc.unesco.org/en/list/400/"
+    },
+    {
+      "uid": "heritage/122",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "pl",
+          "text": "ポーランド",
+          "image": "heritage/flags/pl.png"
+        },
+        {
+          "id": "be",
+          "text": "ベルギー",
+          "image": "heritage/flags/be.png"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        }
+      ],
+      "answerId": "pl",
+      "image": "heritage/cards/122.webp",
+      "name": "クラクフのおりものかいかん",
+      "explanation": "ひろばの まんなかに ある ながい たてもの。むかし ぬのを うりかいしたよ。",
+      "source": "https://whc.unesco.org/en/list/29/"
+    },
+    {
+      "uid": "heritage/123",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "la",
+          "text": "ラオス",
+          "image": "heritage/flags/la.png"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア",
+          "image": "heritage/flags/hr.png"
+        }
+      ],
+      "answerId": "hr",
+      "image": "heritage/cards/123.webp",
+      "name": "ドブロブニク",
+      "explanation": "うみべを ぐるりと かこむ いしの かべの なかに オレンジいろの やねが ならぶよ。",
+      "source": "https://whc.unesco.org/en/list/95/"
+    },
+    {
+      "uid": "heritage/124",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "be",
+          "text": "ベルギー",
+          "image": "heritage/flags/be.png"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア",
+          "image": "heritage/flags/hr.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        }
+      ],
+      "answerId": "hr",
+      "image": "heritage/cards/124.webp",
+      "name": "プリトビツェ",
+      "explanation": "いくつもの みずうみが たきで つながっているよ。みずの なかで いしの しきりが そだっていくよ。",
+      "source": "https://whc.unesco.org/en/list/98/"
+    },
+    {
+      "uid": "heritage/125",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス",
+          "image": "heritage/flags/gb.png"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        },
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        }
+      ],
+      "answerId": "gr",
+      "image": "heritage/cards/125.webp",
+      "name": "メテオラ",
+      "explanation": "そそりたつ いわの てっぺんに いのりながら くらす しゅうどういんを たてたよ。",
+      "source": "https://whc.unesco.org/en/list/455/"
+    },
+    {
+      "uid": "heritage/126",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "pl",
+          "text": "ポーランド",
+          "image": "heritage/flags/pl.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        }
+      ],
+      "answerId": "tr",
+      "image": "heritage/cards/126.webp",
+      "name": "カッパドキア",
+      "explanation": "かざんの はいが かたまった いわを あめや かぜが けずって ふしぎな かたちに したよ。",
+      "source": "https://whc.unesco.org/en/list/357/"
+    },
+    {
+      "uid": "heritage/127",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "tn",
+          "text": "チュニジア",
+          "image": "heritage/flags/tn.png"
+        }
+      ],
+      "answerId": "tr",
+      "image": "heritage/cards/127.webp",
+      "name": "パムッカレ",
+      "explanation": "おんせんの みずに とけていた ものが かたまって しろい だんだんの いけが できたよ。",
+      "source": "https://whc.unesco.org/en/list/485/"
+    },
+    {
+      "uid": "heritage/128",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "gr",
+          "text": "ギリシャ",
+          "image": "heritage/flags/gr.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう",
+          "image": "heritage/flags/ae.png"
+        }
+      ],
+      "answerId": "tr",
+      "image": "heritage/cards/128.webp",
+      "name": "アヤソフィア",
+      "explanation": "おおきな ドームが のった いのりの ばしょ。きょうかいとして たてられ モスクにも なったよ。",
+      "source": "https://whc.unesco.org/en/list/356/"
+    },
+    {
+      "uid": "heritage/129",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        }
+      ],
+      "answerId": "eg",
+      "image": "heritage/cards/129.webp",
+      "name": "アブシンベルしんでん",
+      "explanation": "おうさまの おおきな ぞうが よっつ ならぶよ。ダムの みずに しずまないように ひっこしたんだ。",
+      "source": "https://whc.unesco.org/en/list/88/"
+    },
+    {
+      "uid": "heritage/130",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア",
+          "image": "heritage/flags/hr.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        }
+      ],
+      "answerId": "eg",
+      "image": "heritage/cards/130.webp",
+      "name": "カルナックしんでん",
+      "explanation": "もりのように ふとい はしらが ならぶよ。はしらには むかしの もじや えが ほってあるよ。",
+      "source": "https://whc.unesco.org/en/list/87/"
+    },
+    {
+      "uid": "heritage/131",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア",
+          "image": "heritage/flags/hr.png"
+        }
+      ],
+      "answerId": "eg",
+      "image": "heritage/cards/131.webp",
+      "name": "カイロのモスク",
+      "explanation": "まちを みおろす とりでの なかに たつよ。たかい とうと まるい やねが めじるしだよ。",
+      "source": "https://whc.unesco.org/en/list/89/"
+    },
+    {
+      "uid": "heritage/132",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        },
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう",
+          "image": "heritage/flags/ae.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ",
+          "image": "heritage/flags/ca.png"
+        }
+      ],
+      "answerId": "ma",
+      "image": "heritage/cards/132.webp",
+      "name": "アイトベンハッドゥ",
+      "explanation": "つちで できた いえが あつまる むら。さばくを わたる しょうにんが とおったよ。",
+      "source": "https://whc.unesco.org/en/list/444/"
+    },
+    {
+      "uid": "heritage/133",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう",
+          "image": "heritage/flags/ae.png"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        }
+      ],
+      "answerId": "ma",
+      "image": "heritage/cards/133.webp",
+      "name": "マラケシュ",
+      "explanation": "まちには おおきな ひろばが あるよ。しかくい たかい とうが めじるしだよ。",
+      "source": "https://whc.unesco.org/en/list/331/"
+    },
+    {
+      "uid": "heritage/134",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tn",
+          "text": "チュニジア",
+          "image": "heritage/flags/tn.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "np",
+          "text": "ネパール",
+          "image": "heritage/flags/np.png"
+        }
+      ],
+      "answerId": "ma",
+      "image": "heritage/cards/134.webp",
+      "name": "フェズ",
+      "explanation": "ほそい みちが めいろのような まち。まるい おけで どうぶつの かわに いろを つけるよ。",
+      "source": "https://whc.unesco.org/en/list/170/"
+    },
+    {
+      "uid": "heritage/135",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "tn",
+          "text": "チュニジア",
+          "image": "heritage/flags/tn.png"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        }
+      ],
+      "answerId": "tn",
+      "image": "heritage/cards/135.webp",
+      "name": "エルジェムのとうぎじょう",
+      "explanation": "たたかいを みるために おおぜいの ひとが あつまった だえんけいの たてものだよ。",
+      "source": "https://whc.unesco.org/en/list/38/"
+    },
+    {
+      "uid": "heritage/136",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tz",
+          "text": "タンザニア",
+          "image": "heritage/flags/tz.png"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ",
+          "image": "heritage/flags/za.png"
+        },
+        {
+          "id": "la",
+          "text": "ラオス",
+          "image": "heritage/flags/la.png"
+        },
+        {
+          "id": "et",
+          "text": "エチオピア",
+          "image": "heritage/flags/et.png"
+        }
+      ],
+      "answerId": "et",
+      "image": "heritage/cards/136.webp",
+      "name": "ラリベラ",
+      "explanation": "おおきな いわを うえから ほりさげて じゅうじの かたちの きょうかいを つくったよ。",
+      "source": "https://whc.unesco.org/en/list/18/"
+    },
+    {
+      "uid": "heritage/137",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tz",
+          "text": "タンザニア",
+          "image": "heritage/flags/tz.png"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ",
+          "image": "heritage/flags/za.png"
+        },
+        {
+          "id": "na",
+          "text": "ナミビア",
+          "image": "heritage/flags/na.png"
+        },
+        {
+          "id": "ir",
+          "text": "イラン",
+          "image": "heritage/flags/ir.png"
+        }
+      ],
+      "answerId": "tz",
+      "image": "heritage/cards/137.webp",
+      "name": "セレンゲティ",
+      "explanation": "ひろい くさはらを シマウマや ヌーの むれが くさと みずを さがして いどうするよ。",
+      "source": "https://whc.unesco.org/en/list/156/"
+    },
+    {
+      "uid": "heritage/138",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "bw",
+          "text": "ボツワナ",
+          "image": "heritage/flags/bw.png"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ",
+          "image": "heritage/flags/za.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア",
+          "image": "heritage/flags/tz.png"
+        }
+      ],
+      "answerId": "tz",
+      "image": "heritage/cards/138.webp",
+      "name": "キリマンジャロ",
+      "explanation": "アフリカで いちばん たかい やま。あつい くさはらから ゆきの ある てっぺんが みえるよ。",
+      "source": "https://whc.unesco.org/en/list/403/"
+    },
+    {
+      "uid": "heritage/139",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tz",
+          "text": "タンザニア",
+          "image": "heritage/flags/tz.png"
+        },
+        {
+          "id": "bw",
+          "text": "ボツワナ",
+          "image": "heritage/flags/bw.png"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        },
+        {
+          "id": "na",
+          "text": "ナミビア",
+          "image": "heritage/flags/na.png"
+        }
+      ],
+      "answerId": "na",
+      "image": "heritage/cards/139.webp",
+      "name": "ナミブのすなのうみ",
+      "explanation": "かぜが すなを はこんで できた おおきな すなの おかが うみの そばまで つづくよ。",
+      "source": "https://whc.unesco.org/en/list/1430/"
+    },
+    {
+      "uid": "heritage/140",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tz",
+          "text": "タンザニア",
+          "image": "heritage/flags/tz.png"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア",
+          "image": "heritage/flags/hr.png"
+        },
+        {
+          "id": "bw",
+          "text": "ボツワナ",
+          "image": "heritage/flags/bw.png"
+        },
+        {
+          "id": "ir",
+          "text": "イラン",
+          "image": "heritage/flags/ir.png"
+        }
+      ],
+      "answerId": "bw",
+      "image": "heritage/cards/140.webp",
+      "name": "オカバンゴデルタ",
+      "explanation": "かわが うみに とどかず かわいた だいちに ひろがるよ。ゾウたちが みずを のみに くるよ。",
+      "source": "https://whc.unesco.org/en/list/1432/"
+    },
+    {
+      "uid": "heritage/141",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "et",
+          "text": "エチオピア",
+          "image": "heritage/flags/et.png"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア",
+          "image": "heritage/flags/tz.png"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ",
+          "image": "heritage/flags/za.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        }
+      ],
+      "answerId": "za",
+      "image": "heritage/cards/141.webp",
+      "name": "ケープのしょくぶつほごく",
+      "explanation": "てっぺんが たいらな やまの まわりで めずらしい プロテアの はなが さくよ。",
+      "source": "https://whc.unesco.org/en/list/1007/"
+    },
+    {
+      "uid": "heritage/142",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ir",
+          "text": "イラン",
+          "image": "heritage/flags/ir.png"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム",
+          "image": "heritage/flags/vn.png"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア",
+          "image": "heritage/flags/kh.png"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        }
+      ],
+      "answerId": "ir",
+      "image": "heritage/cards/142.webp",
+      "name": "ペルセポリス",
+      "explanation": "むかしの おうさまの みやこ。おおきな もんでは はねの ある うしの ぞうが むかえるよ。",
+      "source": "https://whc.unesco.org/en/list/114/"
+    },
+    {
+      "uid": "heritage/143",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "eg",
+          "text": "エジプト",
+          "image": "heritage/flags/eg.png"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア",
+          "image": "heritage/flags/sa.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー",
+          "image": "heritage/flags/mm.png"
+        }
+      ],
+      "answerId": "sa",
+      "image": "heritage/cards/143.webp",
+      "name": "ヘグラ",
+      "explanation": "さばくに たつ おおきな いわを ほって おはかの いりぐちを つくったよ。",
+      "source": "https://whc.unesco.org/en/list/1293/"
+    },
+    {
+      "uid": "heritage/144",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "tn",
+          "text": "チュニジア",
+          "image": "heritage/flags/tn.png"
+        },
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう",
+          "image": "heritage/flags/ae.png"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ",
+          "image": "heritage/flags/ma.png"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン",
+          "image": "heritage/flags/pk.png"
+        }
+      ],
+      "answerId": "ae",
+      "image": "heritage/cards/144.webp",
+      "name": "アルアイン",
+      "explanation": "かわいた とちで すいろに みずを ひいて ナツメヤシを そだてる オアシスだよ。",
+      "source": "https://whc.unesco.org/en/list/1343/"
+    },
+    {
+      "uid": "heritage/145",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "dk",
+          "text": "デンマーク",
+          "image": "heritage/flags/dk.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン",
+          "image": "heritage/flags/se.png"
+        },
+        {
+          "id": "et",
+          "text": "エチオピア",
+          "image": "heritage/flags/et.png"
+        }
+      ],
+      "answerId": "us",
+      "image": "heritage/cards/145.webp",
+      "name": "イエローストーン",
+      "explanation": "だいちから あつい おゆが わきでるよ。ちいさな いきものが いろあざやかな もようを つくるよ。",
+      "source": "https://whc.unesco.org/en/list/28/"
+    },
+    {
+      "uid": "heritage/146",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル",
+          "image": "heritage/flags/pt.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ",
+          "image": "heritage/flags/de.png"
+        }
+      ],
+      "answerId": "us",
+      "image": "heritage/cards/146.webp",
+      "name": "ヨセミテ",
+      "explanation": "こおりの かわが けずった たにに まるい ドームを はんぶんに したような いわが あるよ。",
+      "source": "https://whc.unesco.org/en/list/308/"
+    },
+    {
+      "uid": "heritage/147",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "it",
+          "text": "イタリア",
+          "image": "heritage/flags/it.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        }
+      ],
+      "answerId": "us",
+      "image": "heritage/cards/147.webp",
+      "name": "ハワイのかざん",
+      "explanation": "ちかから でた あつい ようがんが ひえて かたまり あたらしい だいちが できるよ。",
+      "source": "https://whc.unesco.org/en/list/409/"
+    },
+    {
+      "uid": "heritage/148",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ca",
+          "text": "カナダ",
+          "image": "heritage/flags/ca.png"
+        },
+        {
+          "id": "va",
+          "text": "バチカン",
+          "image": "heritage/flags/va.png"
+        },
+        {
+          "id": "ch",
+          "text": "スイス",
+          "image": "heritage/flags/ch.png"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア",
+          "image": "heritage/flags/at.png"
+        }
+      ],
+      "answerId": "ca",
+      "image": "heritage/cards/148.webp",
+      "name": "ロッキーさんみゃく",
+      "explanation": "とがった やまや こおりの かわが あるよ。いわの こなが まざった みずうみは あおく みえるよ。",
+      "source": "https://whc.unesco.org/en/list/304/"
+    },
+    {
+      "uid": "heritage/149",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ca",
+          "text": "カナダ",
+          "image": "heritage/flags/ca.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "es",
+          "text": "スペイン",
+          "image": "heritage/flags/es.png"
+        },
+        {
+          "id": "fr",
+          "text": "フランス",
+          "image": "heritage/flags/fr.png"
+        }
+      ],
+      "answerId": "ca",
+      "image": "heritage/cards/149.webp",
+      "name": "ケベックのきゅうしがい",
+      "explanation": "まちを まもった かべが のこっているよ。おしろのように みえる たてものは ホテルなんだ。",
+      "source": "https://whc.unesco.org/en/list/300/"
+    },
+    {
+      "uid": "heritage/150",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ec",
+          "text": "エクアドル",
+          "image": "heritage/flags/ec.png"
+        },
+        {
+          "id": "cl",
+          "text": "チリ",
+          "image": "heritage/flags/cl.png"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ",
+          "image": "heritage/flags/mx.png"
+        },
+        {
+          "id": "tn",
+          "text": "チュニジア",
+          "image": "heritage/flags/tn.png"
+        }
+      ],
+      "answerId": "mx",
+      "image": "heritage/cards/150.webp",
+      "name": "チチェンイツァ",
+      "explanation": "マヤの ひとたちが つくった まち。ピラミッドの かいだんに へびのような かげが できるよ。",
+      "source": "https://whc.unesco.org/en/list/483/"
+    },
+    {
+      "uid": "heritage/151",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "mx",
+          "text": "メキシコ",
+          "image": "heritage/flags/mx.png"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル",
+          "image": "heritage/flags/br.png"
+        },
+        {
+          "id": "cl",
+          "text": "チリ",
+          "image": "heritage/flags/cl.png"
+        },
+        {
+          "id": "pl",
+          "text": "ポーランド",
+          "image": "heritage/flags/pl.png"
+        }
+      ],
+      "answerId": "mx",
+      "image": "heritage/cards/151.webp",
+      "name": "テオティワカン",
+      "explanation": "おおきな ピラミッドが いくつも ある まちの あと。まっすぐな ひろい みちが のびているよ。",
+      "source": "https://whc.unesco.org/en/list/414/"
+    },
+    {
+      "uid": "heritage/152",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cu",
+          "text": "キューバ",
+          "image": "heritage/flags/cu.png"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン",
+          "image": "heritage/flags/ar.png"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        },
+        {
+          "id": "nz",
+          "text": "ニュージーランド",
+          "image": "heritage/flags/nz.png"
+        }
+      ],
+      "answerId": "cu",
+      "image": "heritage/cards/152.webp",
+      "name": "ハバナのきゅうしがい",
+      "explanation": "みなとを まもる とりでが あるよ。いろあざやかな まちなみを ふるい くるまが はしるよ。",
+      "source": "https://whc.unesco.org/en/list/204/"
+    },
+    {
+      "uid": "heritage/153",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "ec",
+          "text": "エクアドル",
+          "image": "heritage/flags/ec.png"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ",
+          "image": "heritage/flags/tr.png"
+        },
+        {
+          "id": "gt",
+          "text": "グアテマラ",
+          "image": "heritage/flags/gt.png"
+        }
+      ],
+      "answerId": "gt",
+      "image": "heritage/cards/153.webp",
+      "name": "ティカル",
+      "explanation": "ジャングルの なかの マヤの まち。きの うえに たかい しんでんが かおを だすよ。",
+      "source": "https://whc.unesco.org/en/list/64/"
+    },
+    {
+      "uid": "heritage/154",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ",
+          "image": "heritage/flags/mx.png"
+        },
+        {
+          "id": "ec",
+          "text": "エクアドル",
+          "image": "heritage/flags/ec.png"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン",
+          "image": "heritage/flags/se.png"
+        }
+      ],
+      "answerId": "ec",
+      "image": "heritage/cards/154.webp",
+      "name": "ガラパゴスしょとう",
+      "explanation": "おおきな ゾウガメや うみに もぐる イグアナが くらす しまじまだよ。",
+      "source": "https://whc.unesco.org/en/list/1/"
+    },
+    {
+      "uid": "heritage/155",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ",
+          "image": "heritage/flags/mx.png"
+        },
+        {
+          "id": "cu",
+          "text": "キューバ",
+          "image": "heritage/flags/cu.png"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア",
+          "image": "heritage/flags/tz.png"
+        }
+      ],
+      "answerId": "pe",
+      "image": "heritage/cards/155.webp",
+      "name": "ナスカのちじょうえ",
+      "explanation": "じめんの いしを どけて えがいた おおきな え。そらから みると とりの かたちが わかるよ。",
+      "source": "https://whc.unesco.org/en/list/700/"
+    },
+    {
+      "uid": "heritage/156",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "pe",
+          "text": "ペルー",
+          "image": "heritage/flags/pe.png"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ",
+          "image": "heritage/flags/mx.png"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル",
+          "image": "heritage/flags/br.png"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        }
+      ],
+      "answerId": "br",
+      "image": "heritage/cards/156.webp",
+      "name": "リオデジャネイロ",
+      "explanation": "やまと うみの あいだに ひろがる まち。やまの うえで キリストの ぞうが りょうてを ひろげているよ。",
+      "source": "https://whc.unesco.org/en/list/1100/"
+    },
+    {
+      "uid": "heritage/157",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "cu",
+          "text": "キューバ",
+          "image": "heritage/flags/cu.png"
+        },
+        {
+          "id": "cl",
+          "text": "チリ",
+          "image": "heritage/flags/cl.png"
+        },
+        {
+          "id": "gt",
+          "text": "グアテマラ",
+          "image": "heritage/flags/gt.png"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン",
+          "image": "heritage/flags/ar.png"
+        }
+      ],
+      "answerId": "ar",
+      "image": "heritage/cards/157.webp",
+      "name": "ロスグラシアレス",
+      "explanation": "やまから ゆっくり ながれてきた こおりが みずうみの そばで あおい かべのように みえるよ。",
+      "source": "https://whc.unesco.org/en/list/145/"
+    },
+    {
+      "uid": "heritage/158",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "in",
+          "text": "インド",
+          "image": "heritage/flags/in.png"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "bw",
+          "text": "ボツワナ",
+          "image": "heritage/flags/bw.png"
+        }
+      ],
+      "answerId": "au",
+      "image": "heritage/cards/158.webp",
+      "name": "ウルル",
+      "explanation": "ひろい だいちに そびえる あかい いわ。むかしから ここで くらす ひとたちが たいせつに しているよ。",
+      "source": "https://whc.unesco.org/en/list/447/"
+    },
+    {
+      "uid": "heritage/159",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "au",
+          "text": "オーストラリア",
+          "image": "heritage/flags/au.png"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        },
+        {
+          "id": "uz",
+          "text": "ウズベキスタン",
+          "image": "heritage/flags/uz.png"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ",
+          "image": "heritage/flags/us.png"
+        }
+      ],
+      "answerId": "au",
+      "image": "heritage/cards/159.webp",
+      "name": "グレートバリアリーフ",
+      "explanation": "たくさんの サンゴしょうが つらなる うみ。カラフルな さかなや ウミガメが くらすよ。",
+      "source": "https://whc.unesco.org/en/list/154/"
+    },
+    {
+      "uid": "heritage/160",
+      "mode": "heritage",
+      "text": "どこの くにに あるかな？",
+      "choices": [
+        {
+          "id": "my",
+          "text": "マレーシア",
+          "image": "heritage/flags/my.png"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア",
+          "image": "heritage/flags/kh.png"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく",
+          "image": "heritage/flags/kr.png"
+        },
+        {
+          "id": "nz",
+          "text": "ニュージーランド",
+          "image": "heritage/flags/nz.png"
+        }
+      ],
+      "answerId": "nz",
+      "image": "heritage/cards/160.webp",
+      "name": "ミルフォードサウンド",
+      "explanation": "こおりの かわが けずった ふかい いりえ。たかい がけから たきが うみに おちるよ。",
+      "source": "https://whc.unesco.org/en/list/551/"
+    }
+  ]
+}

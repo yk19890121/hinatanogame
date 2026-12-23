@@ -24,7 +24,7 @@ const Game = {
   enemySolids: [],
   acc: 0,
   dprCap: 2,
-  playMode: 'normal', // 'normal'（さんすうモード）| 'kokugo'（こくごモード）| 'adult'（おとなモード）。ひらく たびに さんすうから
+  playMode: 'normal', // normal / kokugo / adult / Learn.modes のキー
   enemyShots: [],     // ボスの 弾（オトナモード）
   ally: null,         // レア仲間（1体 まで）
   bossAtk: null,      // ボスの こうげきの タイマー（オトナモード）
@@ -32,6 +32,8 @@ const Game = {
   jumpGuided: false,  // 「ボスの攻撃は、ジャンプでよけろ！」は さいしょの ボス戦で 1かい
 
   get adult() { return this.playMode === 'adult'; },
+  get lesson() { return Learn.modes[this.playMode]; },
+  lessonRecords: new Map(),
   get kokugo() { return this.playMode === 'kokugo'; }, // こくごモード（物語を よんで 3択。ルールは さんすうモードと おなじ）
 
   init() {
@@ -70,6 +72,15 @@ const Game = {
     });
     // こくごモード: 1〜3キー（テンキーも）で こたえる。ながおしの くりかえしは うけない
     window.addEventListener('keydown', (e) => {
+      if (this.lesson && this.mode === 'play' && this.lessonStep) {
+        const key = /^(?:Digit|Numpad)([1-5])$/.exec(e.code);
+        if (key && !e.repeat) this.pickLesson(this.activeGate, Number(key[1]) - 1);
+        if (e.code === 'Enter' && !e.repeat && this.lessonStep === 'feedback') {
+          e.preventDefault();
+          this.advanceLesson(this.activeGate);
+        }
+        return;
+      }
       const m = /^(?:Digit|Numpad)([1-3])$/.exec(e.code);
       if (!m || !this.kokugo || this.mode !== 'play') return;
       e.preventDefault();
@@ -107,8 +118,16 @@ const Game = {
   // モードごとの せいせき。オトナモードは べつに ほぞん（通常モードの きろく progress2 は そのまま）
   // こくごモードも べつに ほぞん（progressKokugo）
   // 開発用の 仮データ（?kokugo=sample）で あそんだ きろくは べつ（正式の ★に まざらない）
-  recordKey() { return this.adult ? 'progressAdult' : this.kokugo ? (Kokugo.sample ? 'progressKokugoSample' : 'progressKokugo') : 'progress2'; },
+  recordKey() { return this.lesson ? 'progressLearn_v1_' + this.playMode : this.adult ? 'progressAdult' : this.kokugo ? (Kokugo.sample ? 'progressKokugoSample' : 'progressKokugo') : 'progress2'; },
   record() {
+    if (this.lesson) {
+      const key = this.recordKey();
+      if (!this.lessonRecords.has(key)) {
+        const r = Store.get(key, null);
+        this.lessonRecords.set(key, r && r.stars && typeof r.stars === 'object' && !Array.isArray(r.stars) ? r : { v: 1, stars: {} });
+      }
+      return this.lessonRecords.get(key);
+    }
     if (!this.adult && !this.kokugo) return this.progress;
     const k = this.recordKey(), slot = this.adult ? 'progressAdult' : 'progressKokugo';
     if (!this[slot]) {
@@ -120,16 +139,16 @@ const Game = {
   starsFor(lv, stage) { return this.record().stars[this.starKey(lv, stage)] || 0; },
 
   // さんすう（通常）: レベル1〜5（けいさん）＋ 6〜8（ぶんしょうもんだい）、おとな・こくご: 1〜5
-  maxLevel() { return this.adult ? ADULT_LEVELS.length : this.kokugo ? KOKUGO_LEVELS.length : LEVELS.length + WORD_LEVELS.length; },
+  maxLevel() { return this.lesson ? this.lesson.levels : this.adult ? ADULT_LEVELS.length : this.kokugo ? KOKUGO_LEVELS.length : LEVELS.length + WORD_LEVELS.length; },
   setPlayMode(m) {
-    this.playMode = ['adult', 'kokugo'].includes(m) ? m : 'normal';
+    this.playMode = Object.hasOwn(Learn.modes, m) || ['adult', 'kokugo'].includes(m) ? m : 'normal';
     // オトナに レベル6〜8は ない（おぼえている 通常の レベルは そのまま）
-    this.levelNo = clamp(Number(Store.get('level', this.levelNo)) || 1, 1, this.maxLevel());
+    this.levelNo = clamp(Number(Store.get(this.lesson ? 'levelLearn_' + m : 'level', 1)) || 1, 1, this.maxLevel());
   },
 
   setLevel(n) {
     this.levelNo = clamp(n, 1, this.maxLevel());
-    Store.set('level', this.levelNo);
+    Store.set(this.lesson ? 'levelLearn_' + this.playMode : 'level', this.levelNo);
   },
 
   setSetting(k, v) {
@@ -165,6 +184,9 @@ const Game = {
   after(t, fn) { this.timers.push({ t, fn }); },
 
   resetScene() {
+    this.cancelLesson();
+    this.lessonStage = this.lessonStep = null;
+    LearnUI.hide();
     // まえの ステージの えんしゅつ・こえ・よやくを ぜんぶ とめる（あとから ならない ように）
     if (this.cutin) this.cutin.cancel();
     this.cutin = null;
@@ -202,7 +224,7 @@ const Game = {
     this.setTheme('meadow');
     this.hero = new Hero(8 * T, GROUND_Y);
     this.hero.auto = { left: false, right: true, jump: false, jumpPressed: false };
-    this.camX = 0;
+    this.camX = Math.max(0, this.hero.x - this.viewW * 0.14);
     this.solids = [];
     this.enemySolids = [];
     this.demoT = 2;
@@ -272,10 +294,14 @@ const Game = {
   /* ---------------- ステージ ---------------- */
   // ステージに はいる（えらぶ・もういちど・つぎへ・さいしょから）: こくごモードは かならず 物語を よむ 画面から
   enterStage(i) {
+    if (this.lesson) {
+      MediaAudio.unlock();
+      return this.loadLesson(i);
+    }
     if (!this.kokugo) return this.startStage(i);
     const lv = this.levelNo, r = Kokugo.get(lv, i + 1);
     if (!r) { // まだ よみこみ中: おわったら もういちど（ステージえらびに いる とき だけ）
-      Kokugo.load(lv, i + 1).then(() => setTimeout(() => { if (this.mode === 'demo' && this.levelNo === lv && UI.onScreen('select')) this.enterStage(i); }, 0));
+      Kokugo.load(lv, i + 1).then(() => setTimeout(() => { if (this.mode === 'demo' && this.kokugo && this.levelNo === lv && UI.onScreen('select')) this.enterStage(i); }, 0));
       return;
     }
     if (r.status !== 'ok') { // じゅんびちゅう・データ エラー
@@ -293,12 +319,46 @@ const Game = {
     UI.showReading(r.data, this.levelNo, i);
   },
 
-  startStage(i) {
+  cancelLesson() {
+    if (this.lessonRequest) this.lessonRequest.abort();
+    this.lessonRequest = null;
+  },
+
+  async loadLesson(i) {
+    if (this.mode !== 'demo') this.toSelect();
+    this.cancelLesson();
+    const request = this.lessonRequest = new AbortController();
+    this.lessonIndex = i;
+    UI.show('load');
+    LearnUI.loading(false);
+    const timer = setTimeout(() => {
+      if (request !== this.lessonRequest) return;
+      this.cancelLesson();
+      LearnUI.loading(true);
+    }, 30000);
+    let stage;
+    try {
+      stage = await Learn.load(this.playMode, this.levelNo, i, request.signal);
+      if (request.signal.aborted) return;
+    } catch (error) {
+      if (request === this.lessonRequest) {
+        console.warn(error);
+        LearnUI.loading(true);
+      }
+      return;
+    } finally {
+      clearTimeout(timer);
+    }
+    if (request === this.lessonRequest && UI.onScreen('load')) this.startStage(i, stage);
+  },
+
+  startStage(i, lessonStage) {
     Sound.init();
     MediaAudio.unlock();
     Sound.suspend(false);
     if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
     this.resetScene();
+    this.lessonStage = lessonStage;
     this.stageIdx = i;
     const st = STAGES[i];
     const lv = this.levelNo;
@@ -326,6 +386,8 @@ const Game = {
     if (this.kokugo) {
       const r = Kokugo.get(lv, i + 1);
       this.story = r && r.status === 'ok' ? r.data : null;
+    }
+    if (this.kokugo || this.lesson) {
       L.gates.forEach((g) => { g.hint = false; });
       L.blocks.forEach((b) => { b.hidden = true; });
       this.solids = this.solids.filter((s) => !(s instanceof AnswerBlock));
@@ -338,7 +400,7 @@ const Game = {
     UI.setDb(0);
     UI.setModeTag(this.playMode, ADULT.TIME);
     UI.hideQuiz();
-    UI.banner(`レベル${lv}・ステージ ${i + 1}`, this.adult ? `おとなモード　${st.name}` : this.story ? this.story.title : st.name);
+    UI.banner(`レベル${lv}・ステージ ${i + 1}`, this.adult ? `おとなモード　${st.name}` : this.lesson ? this.lesson.name : this.story ? this.story.title : st.name);
     // BGM候補から あたらしく ランダムに（やりなおし・つぎの ステージ でも）
     MediaAudio.BGM.shuffle();
     Cheers.preload(3);
@@ -433,7 +495,7 @@ const Game = {
   },
 
   update(dt) {
-    if (this.mode === 'paused' || this.mode === 'boot') return;
+    if (this.mode === 'paused' || this.mode === 'boot' || this.lessonStep) return;
     this.time += dt;
     // せいかいの カットイン中は せかいを とめる（てき・ボス・タイマー・パワーの のこりじかん）
     if (this.cutin) this.cutin.update(dt);
@@ -451,6 +513,7 @@ const Game = {
         }
       }
     }
+    if (this.lessonStep) return;
     const L = this.level, h = this.hero;
     if (this.mode === 'demo') this.updateDemo(dt);
     const prevY = h.y;
@@ -463,7 +526,7 @@ const Game = {
     this.fx.update(dt);
     // カメラ
     const W = this.viewW;
-    let target = h.x - W * (this.mode === 'demo' ? 0.28 : 0.4) + h.facing * 40;
+    let target = h.x - W * (this.mode === 'demo' ? 0.14 : 0.4) + h.facing * 40;
     const g = this.activeGate;
     if (g && this.mode === 'play') target = Math.min(Math.max(target, g.x + g.w + (g.kind === 'boss' ? 170 : 90) - W), h.x - 90);
     target = clamp(target, 0, Math.max(0, L.width - W));
@@ -680,7 +743,7 @@ const Game = {
     g.active = true;
     this.activeGate = g;
     if (g.kind === 'boss') {
-      UI.banner('ボス あらわる！', 'さんすうパワーで やっつけろ！', 'boss');
+      UI.banner('ボス あらわる！', this.lesson ? 'クイズで やっつけろ！' : 'さんすうパワーで やっつけろ！', 'boss');
       g.boss.play('roar');
       // BGM は ステージの きょくの まま。とうじょうボイス → もんだいの よみあげ の じゅん
       MediaAudio.Voice.play('bossAppear', { interrupt: true });
@@ -690,6 +753,7 @@ const Game = {
 
   newQuestion(g) {
     if (g.state !== 'locked' || this.ending) return;
+    if (this.lesson) return this.showLesson(g);
     const q = this.kokugo ? this.kokugoQuestion(g) : Quiz.make(this.levelNo, this.stageIdx, Math.random, this.adult);
     if (!q) return;
     // オトナモードの ボス: さいしょの もんだいが でて 操作できる ように なってから 約10びょうで はじめての こうげき
@@ -744,7 +808,62 @@ const Game = {
     }
   },
 
+  showLesson(g) {
+    if (this.activeGate !== g || this.lessonStep || this.answering) return;
+    const boss = g.kind === 'boss';
+    const index = boss ? 4 + (g.qNo || 0) : this.level.gates.indexOf(g);
+    const q = this.lessonStage.questions[index];
+    g.quiz = { ...q, learn: true };
+    g.qNo = (g.qNo || 0) + 1;
+    g.log = { ...q, boss, picks: [], hintUsed: false };
+    this.qlog.push(g.log);
+    Input.reset();
+    this.lessonStep = 'question';
+    this.unlockAt = performance.now() + 300;
+    Sound.play('pop');
+    LearnUI.show(this, g, index);
+  },
+
+  pickLesson(g, index) {
+    if (this.mode !== 'play' || this.lessonStep !== 'question' || g !== this.activeGate ||
+        performance.now() < this.unlockAt) return;
+    const c = g.quiz.choices[index];
+    if (!c) return;
+    this.lessonStep = 'feedback';
+    this.unlockAt = performance.now() + 350;
+    g.log.picks.push(c.id);
+    g.log.solved = c.id === g.quiz.answerId;
+    g.log.miss = !g.log.solved;
+    this.stats.total++;
+    if (g.log.solved) {
+      this.stats.first++;
+      this.stats.correct++;
+    } else {
+      Sound.play('wrong');
+    }
+    LearnUI.feedback(this.lessonStage, g.log);
+  },
+
+  advanceLesson(g) {
+    if (this.mode !== 'play' || this.lessonStep !== 'feedback' || g !== this.activeGate ||
+        performance.now() < this.unlockAt) return;
+    this.lessonStep = null;
+    LearnUI.hide();
+    Input.reset();
+    this.answering = true;
+    this.hero.lock = 99;
+    this.hero.vx = 0;
+    this.hero.facing = 1;
+    if (g.log.solved) return this.celebrate(g);
+    // おたすけの一撃。正解・仲間抽選・パワーアップは付けない。
+    this.fx.text('いっしょに いこう！', this.hero.x, GROUND_Y - 180, { size: 40, life: 1.2 });
+    g.dmgAlly = 0;
+    g.allyAtk = this.ally;
+    this.heroAttack(g);
+  },
+
   repeatQuestion() {
+    if (this.lesson) return;
     const g = this.activeGate;
     if (g && g.quiz && !g.quiz.word && !g.quiz.kokugo && !this.answering && !this.cutin) MediaAudio.Voice.say(Quiz.askText(g.quiz), { interrupt: true });
   },
@@ -764,7 +883,7 @@ const Game = {
     g.hint = false;
     if (this.mode !== 'play') return;
     if (!g.active) this.activateGate(g);
-    if (this.kokugo) { // こくご: ブロックを たたいても こたえに ならない（1〜3キー・タップで こたえる）
+    if (this.kokugo || this.lesson) { // こくご: ブロックを たたいても こたえに ならない（1〜3キー・タップで こたえる）
       Sound.play('bump');
       return;
     }
@@ -786,7 +905,7 @@ const Game = {
   },
 
   correct(b) {
-    const g = b.gate, q = g.quiz, h = this.hero;
+    const g = b.gate, q = g.quiz;
     this.answering = true;
     this.stats.total++;
     this.stats.correct++;
@@ -806,6 +925,11 @@ const Game = {
       }
     });
     UI.quizSolved(q);
+    this.celebrate(g);
+  },
+
+  celebrate(g) {
+    const h = this.hero;
     this.fx.text('せいかい！', h.x, GROUND_Y - 190, { size: 56, life: 1.6 });
     h.vx = 0;
     h.forced = 'flex';
@@ -1026,7 +1150,7 @@ const Game = {
       this.fx.dust(g.x + 36, GROUND_Y, 14, 1);
       this.fx.text('ドカーン！', g.x + 36, GROUND_Y - 300, { size: 60, life: 1.2 });
       this.checkpoint = { x: g.x + g.w + 90, y: GROUND_Y };
-      this.after(0.5, () => this.finishAnswer(g, true));
+      this.after(0.5, () => this.finishAnswer(g, true, !this.lesson || g.log.solved));
       return;
     }
     const boss = g.boss;

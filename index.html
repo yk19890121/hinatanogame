@@ -13,7 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261102p">
+<link rel="stylesheet" href="css/style.css?v=learn1">
+<link rel="stylesheet" href="css/learn.css?v=learn1">
 </head>
 <body>
 <div id="app">
@@ -84,7 +85,7 @@
         <span class="logo-line l1" data-text="マッチョ"><span>マッチョ</span></span>
         <span class="logo-line l2" data-text="RUN!!"><span>RUN!!</span></span>
       </h1>
-      <p class="title-copy">さんすうと こくごで きんにくパワー ぜんかい！</p>
+      <p class="title-copy">クイズで きんにくパワー ぜんかい！</p>
       <div id="modeSel" class="mode-sel" role="radiogroup" aria-label="モード">
         <button data-mode="normal" class="on" role="radio" aria-checked="true">さんすうモード</button>
         <button data-mode="kokugo" role="radio" aria-checked="false">こくごモード</button>
@@ -92,7 +93,10 @@
       </div>
       <p class="mode-note" data-mode="kokugo">ものがたりを よんでから スタート！<br>もんだいは 1・2・3 の キーか、こたえを タッチ。</p>
       <p id="modeNote" class="mode-note" data-mode="adult">1ステージ3分、ライフは3つ！<br>計算ミスや敵への接触でライフが減るぞ。ボスの攻撃はジャンプでよけよう！</p>
-      <button id="btnPlay" class="btn big pulse">あそぶ</button>
+      <div class="play-row">
+        <button id="btnPlay" class="btn big pulse">あそぶ</button>
+        <button id="btnLearn" class="btn big">クイズで あそぶ</button>
+      </div>
       <div class="title-tools">
         <button id="btnSettings" class="round-btn" aria-label="せってい"><svg viewBox="0 0 24 24"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8.4 4.6-1.9-.3a6.7 6.7 0 0 1-.6 1.5l1.1 1.6-1.6 1.6-1.6-1.1c-.5.3-1 .5-1.5.6l-.3 1.9h-2.2l-.3-1.9a6.7 6.7 0 0 1-1.5-.6l-1.6 1.1-1.6-1.6 1.1-1.6a6.7 6.7 0 0 1-.6-1.5l-1.9-.3v-2.2l1.9-.3c.1-.5.3-1 .6-1.5L5.1 7.1l1.6-1.6 1.6 1.1c.5-.3 1-.5 1.5-.6l.3-1.9h2.2l.3 1.9c.5.1 1 .3 1.5.6l1.6-1.1 1.6 1.6-1.1 1.6c.3.5.5 1 .6 1.5l1.9.3z"/></svg></button>
         <button id="btnFull" class="round-btn" aria-label="ぜんがめん"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -100,6 +104,18 @@
       <div class="howto"><kbd>←</kbd><kbd>→</kbd> いどう　<kbd>スペース</kbd> ジャンプ</div>
     </div>
   </section>
+
+  <section id="scrLearn" class="screen dim">
+    <h2 class="screen-title">クイズを えらぼう</h2>
+    <div id="learnGrid"></div>
+    <button id="btnLearnBack" class="btn ghost">もどる</button>
+  </section>
+  <section id="scrLoad" class="screen dim">
+    <h2 id="loadText" role="status"></h2>
+    <button id="loadRetry" class="btn" hidden>もういちど</button>
+    <button id="loadBack" class="btn ghost">もどる</button>
+  </section>
+  <section id="learnPanel" aria-label="クイズ" hidden></section>
 
   <!-- ステージ えらび -->
   <section id="scrSelect" class="screen select-screen">
@@ -191,28 +207,30 @@
   <div id="rotate" class="rotate"><div class="phone"></div><p>よこむきに してね</p></div>
 </div>
 
-<script src="js/util.js?v=20261102p"></script>
-<script src="js/quiz.js?v=20261102p"></script>
-<script src="js/word.js?v=20261102p"></script>
-<script src="js/kokugo.js?v=20261102p"></script>
-<script src="js/media.js?v=20261102p"></script>
-<script src="js/audio.js?v=20261102p"></script>
-<script src="js/media-audio.js?v=20261102p"></script>
-<script src="js/input.js?v=20261102p"></script>
-<script src="js/themes.js?v=20261102p"></script>
-<script src="js/assets.js?v=20261102p"></script>
-<script src="js/sprite-meta.js?v=20261102p"></script>
-<script src="js/sprites.js?v=20261102p"></script>
-<script src="js/hero.js?v=20261102p"></script>
-<script src="js/entities.js?v=20261102p"></script>
-<script src="js/level.js?v=20261102p"></script>
-<script src="js/chara-data.js?v=20261102p"></script>
-<script src="js/boss68-data.js?v=20261102p"></script>
-<script src="js/rare10-data.js?v=20261102p"></script>
-<script src="js/chara.js?v=20261102p"></script>
-<script src="js/render.js?v=20261102p"></script>
-<script src="js/cutin.js?v=20261102p"></script>
-<script src="js/ui.js?v=20261102p"></script>
-<script src="js/game.js?v=20261102p"></script>
+<script src="js/util.js?v=learn1"></script>
+<script src="js/quiz.js?v=learn1"></script>
+<script src="js/word.js?v=learn1"></script>
+<script src="js/kokugo.js?v=learn1"></script>
+<script src="js/media.js?v=learn1"></script>
+<script src="js/audio.js?v=learn1"></script>
+<script src="js/media-audio.js?v=learn1"></script>
+<script src="js/input.js?v=learn1"></script>
+<script src="js/themes.js?v=learn1"></script>
+<script src="js/assets.js?v=learn1"></script>
+<script src="js/sprite-meta.js?v=learn1"></script>
+<script src="js/sprites.js?v=learn1"></script>
+<script src="js/hero.js?v=learn1"></script>
+<script src="js/entities.js?v=learn1"></script>
+<script src="js/level.js?v=learn1"></script>
+<script src="js/chara-data.js?v=learn1"></script>
+<script src="js/boss68-data.js?v=learn1"></script>
+<script src="js/rare10-data.js?v=learn1"></script>
+<script src="js/chara.js?v=learn1"></script>
+<script src="js/render.js?v=learn1"></script>
+<script src="js/cutin.js?v=learn1"></script>
+<script src="js/learn.js?v=learn1"></script>
+<script src="js/learn-ui.js?v=learn1"></script>
+<script src="js/ui.js?v=learn1"></script>
+<script src="js/game.js?v=learn1"></script>
 </body>
 </html>

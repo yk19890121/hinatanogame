@@ -1,0 +1,5300 @@
+{
+  "version": 1,
+  "mode": "flags",
+  "stages": [
+    {
+      "level": 1,
+      "stage": 1,
+      "questions": [
+        "flags/jp",
+        "flags/us",
+        "flags/gb",
+        "flags/fr",
+        "flags/de",
+        "flags/it",
+        "flags/ca"
+      ],
+      "extra": []
+    },
+    {
+      "level": 1,
+      "stage": 2,
+      "questions": [
+        "flags/br",
+        "flags/cn",
+        "flags/kr",
+        "flags/in",
+        "flags/au",
+        "flags/es",
+        "flags/ar"
+      ],
+      "extra": []
+    },
+    {
+      "level": 1,
+      "stage": 3,
+      "questions": [
+        "flags/mx",
+        "flags/za",
+        "flags/na",
+        "flags/xk",
+        "flags/dk",
+        "flags/ae",
+        "flags/tl"
+      ],
+      "extra": []
+    },
+    {
+      "level": 1,
+      "stage": 4,
+      "questions": [
+        "flags/ml",
+        "flags/tm",
+        "flags/ng",
+        "flags/sg",
+        "flags/si",
+        "flags/kh",
+        "flags/ck"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 1,
+      "questions": [
+        "flags/az",
+        "flags/bj",
+        "flags/sr",
+        "flags/cz",
+        "flags/md",
+        "flags/by",
+        "flags/ua"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 2,
+      "questions": [
+        "flags/ye",
+        "flags/np",
+        "flags/jm",
+        "flags/lb",
+        "flags/va",
+        "flags/nr",
+        "flags/be"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 3,
+      "questions": [
+        "flags/pk",
+        "flags/vu",
+        "flags/tr",
+        "flags/sc",
+        "flags/sy",
+        "flags/mv",
+        "flags/mr"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 4,
+      "questions": [
+        "flags/bb",
+        "flags/ci",
+        "flags/al",
+        "flags/ga",
+        "flags/bd",
+        "flags/fj",
+        "flags/ht"
+      ],
+      "extra": []
+    },
+    {
+      "level": 3,
+      "stage": 1,
+      "questions": [
+        "flags/ee",
+        "flags/dj",
+        "flags/at",
+        "flags/om",
+        "flags/ws",
+        "flags/ru",
+        "flags/mn"
+      ],
+      "extra": []
+    },
+    {
+      "level": 3,
+      "stage": 2,
+      "questions": [
+        "flags/ss",
+        "flags/kz",
+        "flags/mu",
+        "flags/bn",
+        "flags/li",
+        "flags/cv",
+        "flags/gq"
+      ],
+      "extra": []
+    },
+    {
+      "level": 3,
+      "stage": 3,
+      "questions": [
+        "flags/iq",
+        "flags/my",
+        "flags/cr",
+        "flags/id",
+        "flags/kn",
+        "flags/ir",
+        "flags/tt"
+      ],
+      "extra": []
+    },
+    {
+      "level": 3,
+      "stage": 4,
+      "questions": [
+        "flags/mw",
+        "flags/et",
+        "flags/vn",
+        "flags/bz",
+        "flags/mk",
+        "flags/gy",
+        "flags/kg"
+      ],
+      "extra": []
+    },
+    {
+      "level": 4,
+      "stage": 1,
+      "questions": [
+        "flags/uy",
+        "flags/sb",
+        "flags/lu",
+        "flags/bo",
+        "flags/do",
+        "flags/gw",
+        "flags/tg"
+      ],
+      "extra": []
+    },
+    {
+      "level": 4,
+      "stage": 2,
+      "questions": [
+        "flags/st",
+        "flags/vc",
+        "flags/fm",
+        "flags/kw",
+        "flags/gd",
+        "flags/hu",
+        "flags/sl"
+      ],
+      "extra": []
+    },
+    {
+      "level": 4,
+      "stage": 3,
+      "questions": [
+        "flags/py",
+        "flags/sv",
+        "flags/tn",
+        "flags/ug",
+        "flags/bi",
+        "flags/sd",
+        "flags/sz"
+      ],
+      "extra": []
+    },
+    {
+      "level": 4,
+      "stage": 4,
+      "questions": [
+        "flags/ad",
+        "flags/ne",
+        "flags/sk",
+        "flags/cu",
+        "flags/nu",
+        "flags/ao",
+        "flags/ge"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 1,
+      "questions": [
+        "flags/mc",
+        "flags/hn",
+        "flags/bt",
+        "flags/ch",
+        "flags/lv",
+        "flags/td",
+        "flags/ls"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 2,
+      "questions": [
+        "flags/gh",
+        "flags/cd",
+        "flags/lk",
+        "flags/ke",
+        "flags/zm",
+        "flags/ro",
+        "flags/ie"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 3,
+      "questions": [
+        "flags/bs",
+        "flags/tz",
+        "flags/lc",
+        "flags/gt",
+        "flags/gr",
+        "flags/la",
+        "flags/cm"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 4,
+      "questions": [
+        "flags/il",
+        "flags/af",
+        "flags/rs",
+        "flags/mt",
+        "flags/pe",
+        "flags/cf",
+        "flags/bh"
+      ],
+      "extra": []
+    },
+    {
+      "level": 6,
+      "stage": 1,
+      "questions": [
+        "flags/lt",
+        "flags/bf",
+        "flags/tj",
+        "flags/nl",
+        "flags/mg",
+        "flags/pw",
+        "flags/cy"
+      ],
+      "extra": []
+    },
+    {
+      "level": 6,
+      "stage": 2,
+      "questions": [
+        "flags/sm",
+        "flags/pg",
+        "flags/qa",
+        "flags/th",
+        "flags/gm",
+        "flags/is",
+        "flags/mm"
+      ],
+      "extra": []
+    },
+    {
+      "level": 6,
+      "stage": 3,
+      "questions": [
+        "flags/am",
+        "flags/fi",
+        "flags/er",
+        "flags/jo",
+        "flags/ba",
+        "flags/me",
+        "flags/hr"
+      ],
+      "extra": []
+    },
+    {
+      "level": 6,
+      "stage": 4,
+      "questions": [
+        "flags/ma",
+        "flags/co",
+        "flags/pl",
+        "flags/ni",
+        "flags/ly",
+        "flags/uz",
+        "flags/ec"
+      ],
+      "extra": []
+    },
+    {
+      "level": 7,
+      "stage": 1,
+      "questions": [
+        "flags/nz",
+        "flags/mz",
+        "flags/pa",
+        "flags/ki",
+        "flags/ve",
+        "flags/sa",
+        "flags/bw"
+      ],
+      "extra": []
+    },
+    {
+      "level": 7,
+      "stage": 2,
+      "questions": [
+        "flags/sn",
+        "flags/zw",
+        "flags/so",
+        "flags/km",
+        "flags/cl",
+        "flags/to",
+        "flags/lr"
+      ],
+      "extra": []
+    },
+    {
+      "level": 7,
+      "stage": 3,
+      "questions": [
+        "flags/gn",
+        "flags/no",
+        "flags/mh",
+        "flags/cg",
+        "flags/ag",
+        "flags/se",
+        "flags/pt"
+      ],
+      "extra": []
+    },
+    {
+      "level": 7,
+      "stage": 4,
+      "questions": [
+        "flags/dz",
+        "flags/rw",
+        "flags/dm",
+        "flags/tv",
+        "flags/eg",
+        "flags/ph",
+        "flags/bg"
+      ],
+      "extra": []
+    }
+  ],
+  "questions": [
+    {
+      "uid": "flags/jp",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "jp",
+          "text": "にほん"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ"
+        }
+      ],
+      "answerId": "jp",
+      "image": "flags/cards/jp.png"
+    },
+    {
+      "uid": "flags/us",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ca",
+          "text": "カナダ"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ"
+        },
+        {
+          "id": "it",
+          "text": "イタリア"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく"
+        }
+      ],
+      "answerId": "us",
+      "image": "flags/cards/us.png"
+    },
+    {
+      "uid": "flags/gb",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fr",
+          "text": "フランス"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス"
+        }
+      ],
+      "answerId": "gb",
+      "image": "flags/cards/gb.png"
+    },
+    {
+      "uid": "flags/fr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fr",
+          "text": "フランス"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ"
+        }
+      ],
+      "answerId": "fr",
+      "image": "flags/cards/fr.png"
+    },
+    {
+      "uid": "flags/de",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "us",
+          "text": "アメリカ"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア"
+        },
+        {
+          "id": "it",
+          "text": "イタリア"
+        }
+      ],
+      "answerId": "de",
+      "image": "flags/cards/de.png"
+    },
+    {
+      "uid": "flags/it",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "au",
+          "text": "オーストラリア"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ"
+        },
+        {
+          "id": "it",
+          "text": "イタリア"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ"
+        }
+      ],
+      "answerId": "it",
+      "image": "flags/cards/it.png"
+    },
+    {
+      "uid": "flags/ca",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ca",
+          "text": "カナダ"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        }
+      ],
+      "answerId": "ca",
+      "image": "flags/cards/ca.png"
+    },
+    {
+      "uid": "flags/br",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく"
+        },
+        {
+          "id": "in",
+          "text": "インド"
+        }
+      ],
+      "answerId": "br",
+      "image": "flags/cards/br.png"
+    },
+    {
+      "uid": "flags/cn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ"
+        },
+        {
+          "id": "in",
+          "text": "インド"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ"
+        }
+      ],
+      "answerId": "cn",
+      "image": "flags/cards/cn.png"
+    },
+    {
+      "uid": "flags/kr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ar",
+          "text": "アルゼンチン"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス"
+        }
+      ],
+      "answerId": "kr",
+      "image": "flags/cards/kr.png"
+    },
+    {
+      "uid": "flags/in",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "in",
+          "text": "インド"
+        },
+        {
+          "id": "it",
+          "text": "イタリア"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ"
+        }
+      ],
+      "answerId": "in",
+      "image": "flags/cards/in.png"
+    },
+    {
+      "uid": "flags/au",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "za",
+          "text": "みなみアフリカ"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア"
+        },
+        {
+          "id": "jp",
+          "text": "にほん"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ"
+        }
+      ],
+      "answerId": "au",
+      "image": "flags/cards/au.png"
+    },
+    {
+      "uid": "flags/es",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ar",
+          "text": "アルゼンチン"
+        },
+        {
+          "id": "in",
+          "text": "インド"
+        },
+        {
+          "id": "es",
+          "text": "スペイン"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく"
+        }
+      ],
+      "answerId": "es",
+      "image": "flags/cards/es.png"
+    },
+    {
+      "uid": "flags/ar",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fr",
+          "text": "フランス"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ"
+        }
+      ],
+      "answerId": "ar",
+      "image": "flags/cards/ar.png"
+    },
+    {
+      "uid": "flags/mx",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "au",
+          "text": "オーストラリア"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ"
+        }
+      ],
+      "answerId": "mx",
+      "image": "flags/cards/mx.png"
+    },
+    {
+      "uid": "flags/za",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "it",
+          "text": "イタリア"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ"
+        },
+        {
+          "id": "kr",
+          "text": "かんこく"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ"
+        }
+      ],
+      "answerId": "za",
+      "image": "flags/cards/za.png"
+    },
+    {
+      "uid": "flags/is",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "la",
+          "text": "ラオス"
+        },
+        {
+          "id": "gq",
+          "text": "せきどうギニア"
+        },
+        {
+          "id": "is",
+          "text": "アイスランド"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン"
+        }
+      ],
+      "answerId": "is",
+      "image": "flags/cards/is.png"
+    },
+    {
+      "uid": "flags/ie",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bj",
+          "text": "ベナン"
+        },
+        {
+          "id": "sy",
+          "text": "シリア"
+        },
+        {
+          "id": "ie",
+          "text": "アイルランド"
+        },
+        {
+          "id": "kz",
+          "text": "カザフスタン"
+        }
+      ],
+      "answerId": "ie",
+      "image": "flags/cards/ie.png"
+    },
+    {
+      "uid": "flags/az",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "kg",
+          "text": "キルギス"
+        },
+        {
+          "id": "in",
+          "text": "インド"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア"
+        },
+        {
+          "id": "az",
+          "text": "アゼルバイジャン"
+        }
+      ],
+      "answerId": "az",
+      "image": "flags/cards/az.png"
+    },
+    {
+      "uid": "flags/af",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "eg",
+          "text": "エジプト"
+        },
+        {
+          "id": "af",
+          "text": "アフガニスタン"
+        },
+        {
+          "id": "am",
+          "text": "アルメニア"
+        },
+        {
+          "id": "nu",
+          "text": "ニウエ"
+        }
+      ],
+      "answerId": "af",
+      "image": "flags/cards/af.png"
+    },
+    {
+      "uid": "flags/ae",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう"
+        },
+        {
+          "id": "ee",
+          "text": "エストニア"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ"
+        },
+        {
+          "id": "cg",
+          "text": "コンゴきょうわこく"
+        }
+      ],
+      "answerId": "ae",
+      "image": "flags/cards/ae.png"
+    },
+    {
+      "uid": "flags/dz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "et",
+          "text": "エチオピア"
+        },
+        {
+          "id": "dz",
+          "text": "アルジェリア"
+        },
+        {
+          "id": "gd",
+          "text": "グレナダ"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア"
+        }
+      ],
+      "answerId": "dz",
+      "image": "flags/cards/dz.png"
+    },
+    {
+      "uid": "flags/al",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "al",
+          "text": "アルバニア"
+        },
+        {
+          "id": "si",
+          "text": "スロベニア"
+        },
+        {
+          "id": "hu",
+          "text": "ハンガリー"
+        },
+        {
+          "id": "bo",
+          "text": "ボリビア"
+        }
+      ],
+      "answerId": "al",
+      "image": "flags/cards/al.png"
+    },
+    {
+      "uid": "flags/am",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "be",
+          "text": "ベルギー"
+        },
+        {
+          "id": "gd",
+          "text": "グレナダ"
+        },
+        {
+          "id": "am",
+          "text": "アルメニア"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム"
+        }
+      ],
+      "answerId": "am",
+      "image": "flags/cards/am.png"
+    },
+    {
+      "uid": "flags/ao",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "et",
+          "text": "エチオピア"
+        },
+        {
+          "id": "cd",
+          "text": "コンゴみんしゅきょうわこく"
+        },
+        {
+          "id": "sv",
+          "text": "エルサルバドル"
+        },
+        {
+          "id": "ao",
+          "text": "アンゴラ"
+        }
+      ],
+      "answerId": "ao",
+      "image": "flags/cards/ao.png"
+    },
+    {
+      "uid": "flags/ag",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "km",
+          "text": "コモロ"
+        },
+        {
+          "id": "st",
+          "text": "サントメ・プリンシペ"
+        },
+        {
+          "id": "sc",
+          "text": "セーシェル"
+        },
+        {
+          "id": "ag",
+          "text": "アンティグア・バーブーダ"
+        }
+      ],
+      "answerId": "ag",
+      "image": "flags/cards/ag.png"
+    },
+    {
+      "uid": "flags/ad",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mc",
+          "text": "モナコ"
+        },
+        {
+          "id": "va",
+          "text": "バチカン"
+        },
+        {
+          "id": "ua",
+          "text": "ウクライナ"
+        },
+        {
+          "id": "ad",
+          "text": "アンドラ"
+        }
+      ],
+      "answerId": "ad",
+      "image": "flags/cards/ad.png"
+    },
+    {
+      "uid": "flags/ye",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "zw",
+          "text": "ジンバブエ"
+        },
+        {
+          "id": "li",
+          "text": "リヒテンシュタイン"
+        },
+        {
+          "id": "ye",
+          "text": "イエメン"
+        },
+        {
+          "id": "tg",
+          "text": "トーゴ"
+        }
+      ],
+      "answerId": "ye",
+      "image": "flags/cards/ye.png"
+    },
+    {
+      "uid": "flags/il",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cl",
+          "text": "チリ"
+        },
+        {
+          "id": "mg",
+          "text": "マダガスカル"
+        },
+        {
+          "id": "bf",
+          "text": "ブルキナファソ"
+        },
+        {
+          "id": "il",
+          "text": "イスラエル"
+        }
+      ],
+      "answerId": "il",
+      "image": "flags/cards/il.png"
+    },
+    {
+      "uid": "flags/iq",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bo",
+          "text": "ボリビア"
+        },
+        {
+          "id": "py",
+          "text": "パラグアイ"
+        },
+        {
+          "id": "iq",
+          "text": "イラク"
+        },
+        {
+          "id": "fr",
+          "text": "フランス"
+        }
+      ],
+      "answerId": "iq",
+      "image": "flags/cards/iq.png"
+    },
+    {
+      "uid": "flags/ir",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ir",
+          "text": "イラン"
+        },
+        {
+          "id": "ml",
+          "text": "マリ"
+        },
+        {
+          "id": "rs",
+          "text": "セルビア"
+        },
+        {
+          "id": "cg",
+          "text": "コンゴきょうわこく"
+        }
+      ],
+      "answerId": "ir",
+      "image": "flags/cards/ir.png"
+    },
+    {
+      "uid": "flags/id",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "id",
+          "text": "インドネシア"
+        },
+        {
+          "id": "th",
+          "text": "タイ"
+        },
+        {
+          "id": "ga",
+          "text": "ガボン"
+        },
+        {
+          "id": "tm",
+          "text": "トルクメニスタン"
+        }
+      ],
+      "answerId": "id",
+      "image": "flags/cards/id.png"
+    },
+    {
+      "uid": "flags/ug",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "af",
+          "text": "アフガニスタン"
+        },
+        {
+          "id": "va",
+          "text": "バチカン"
+        },
+        {
+          "id": "uy",
+          "text": "ウルグアイ"
+        },
+        {
+          "id": "ug",
+          "text": "ウガンダ"
+        }
+      ],
+      "answerId": "ug",
+      "image": "flags/cards/ug.png"
+    },
+    {
+      "uid": "flags/ua",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mn",
+          "text": "モンゴル"
+        },
+        {
+          "id": "ua",
+          "text": "ウクライナ"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア"
+        },
+        {
+          "id": "et",
+          "text": "エチオピア"
+        }
+      ],
+      "answerId": "ua",
+      "image": "flags/cards/ua.png"
+    },
+    {
+      "uid": "flags/uz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cf",
+          "text": "ちゅうおうアフリカきょうわこく"
+        },
+        {
+          "id": "tl",
+          "text": "ひがしティモール"
+        },
+        {
+          "id": "uz",
+          "text": "ウズベキスタン"
+        },
+        {
+          "id": "np",
+          "text": "ネパール"
+        }
+      ],
+      "answerId": "uz",
+      "image": "flags/cards/uz.png"
+    },
+    {
+      "uid": "flags/uy",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "uy",
+          "text": "ウルグアイ"
+        },
+        {
+          "id": "af",
+          "text": "アフガニスタン"
+        },
+        {
+          "id": "bz",
+          "text": "ベリーズ"
+        },
+        {
+          "id": "ba",
+          "text": "ボスニア・ヘルツェゴビナ"
+        }
+      ],
+      "answerId": "uy",
+      "image": "flags/cards/uy.png"
+    },
+    {
+      "uid": "flags/ec",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ec",
+          "text": "エクアドル"
+        },
+        {
+          "id": "ba",
+          "text": "ボスニア・ヘルツェゴビナ"
+        },
+        {
+          "id": "iq",
+          "text": "イラク"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア"
+        }
+      ],
+      "answerId": "ec",
+      "image": "flags/cards/ec.png"
+    },
+    {
+      "uid": "flags/eg",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "hr",
+          "text": "クロアチア"
+        },
+        {
+          "id": "ch",
+          "text": "スイス"
+        },
+        {
+          "id": "lv",
+          "text": "ラトビア"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト"
+        }
+      ],
+      "answerId": "eg",
+      "image": "flags/cards/eg.png"
+    },
+    {
+      "uid": "flags/ee",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ee",
+          "text": "エストニア"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア"
+        },
+        {
+          "id": "gt",
+          "text": "グアテマラ"
+        }
+      ],
+      "answerId": "ee",
+      "image": "flags/cards/ee.png"
+    },
+    {
+      "uid": "flags/sz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mh",
+          "text": "マーシャルしょとう"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー"
+        },
+        {
+          "id": "lt",
+          "text": "リトアニア"
+        },
+        {
+          "id": "sz",
+          "text": "エスワティニ"
+        }
+      ],
+      "answerId": "sz",
+      "image": "flags/cards/sz.png"
+    },
+    {
+      "uid": "flags/et",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gy",
+          "text": "ガイアナ"
+        },
+        {
+          "id": "er",
+          "text": "エリトリア"
+        },
+        {
+          "id": "et",
+          "text": "エチオピア"
+        },
+        {
+          "id": "fi",
+          "text": "フィンランド"
+        }
+      ],
+      "answerId": "et",
+      "image": "flags/cards/et.png"
+    },
+    {
+      "uid": "flags/er",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "jo",
+          "text": "ヨルダン"
+        },
+        {
+          "id": "st",
+          "text": "サントメ・プリンシペ"
+        },
+        {
+          "id": "er",
+          "text": "エリトリア"
+        },
+        {
+          "id": "bs",
+          "text": "バハマ"
+        }
+      ],
+      "answerId": "er",
+      "image": "flags/cards/er.png"
+    },
+    {
+      "uid": "flags/sv",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ag",
+          "text": "アンティグア・バーブーダ"
+        },
+        {
+          "id": "kz",
+          "text": "カザフスタン"
+        },
+        {
+          "id": "sv",
+          "text": "エルサルバドル"
+        },
+        {
+          "id": "ki",
+          "text": "キリバス"
+        }
+      ],
+      "answerId": "sv",
+      "image": "flags/cards/sv.png"
+    },
+    {
+      "uid": "flags/at",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gy",
+          "text": "ガイアナ"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア"
+        },
+        {
+          "id": "bf",
+          "text": "ブルキナファソ"
+        },
+        {
+          "id": "vu",
+          "text": "バヌアツ"
+        }
+      ],
+      "answerId": "at",
+      "image": "flags/cards/at.png"
+    },
+    {
+      "uid": "flags/om",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "om",
+          "text": "オマーン"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル"
+        },
+        {
+          "id": "bh",
+          "text": "バーレーン"
+        },
+        {
+          "id": "jp",
+          "text": "にほん"
+        }
+      ],
+      "answerId": "om",
+      "image": "flags/cards/om.png"
+    },
+    {
+      "uid": "flags/nl",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lc",
+          "text": "セントルシア"
+        },
+        {
+          "id": "by",
+          "text": "ベラルーシ"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ"
+        }
+      ],
+      "answerId": "nl",
+      "image": "flags/cards/nl.png"
+    },
+    {
+      "uid": "flags/gh",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cf",
+          "text": "ちゅうおうアフリカきょうわこく"
+        },
+        {
+          "id": "it",
+          "text": "イタリア"
+        },
+        {
+          "id": "tl",
+          "text": "ひがしティモール"
+        },
+        {
+          "id": "gh",
+          "text": "ガーナ"
+        }
+      ],
+      "answerId": "gh",
+      "image": "flags/cards/gh.png"
+    },
+    {
+      "uid": "flags/cv",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "kr",
+          "text": "かんこく"
+        },
+        {
+          "id": "sv",
+          "text": "エルサルバドル"
+        },
+        {
+          "id": "gm",
+          "text": "ガンビア"
+        },
+        {
+          "id": "cv",
+          "text": "カーボベルデ"
+        }
+      ],
+      "answerId": "cv",
+      "image": "flags/cards/cv.png"
+    },
+    {
+      "uid": "flags/gy",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gr",
+          "text": "ギリシャ"
+        },
+        {
+          "id": "gy",
+          "text": "ガイアナ"
+        },
+        {
+          "id": "tj",
+          "text": "タジキスタン"
+        },
+        {
+          "id": "ml",
+          "text": "マリ"
+        }
+      ],
+      "answerId": "gy",
+      "image": "flags/cards/gy.png"
+    },
+    {
+      "uid": "flags/kz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "hn",
+          "text": "ホンジュラス"
+        },
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう"
+        },
+        {
+          "id": "kz",
+          "text": "カザフスタン"
+        },
+        {
+          "id": "ru",
+          "text": "ロシア"
+        }
+      ],
+      "answerId": "kz",
+      "image": "flags/cards/kz.png"
+    },
+    {
+      "uid": "flags/qa",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "qa",
+          "text": "カタール"
+        },
+        {
+          "id": "tv",
+          "text": "ツバル"
+        },
+        {
+          "id": "ru",
+          "text": "ロシア"
+        },
+        {
+          "id": "mk",
+          "text": "きたマケドニア"
+        }
+      ],
+      "answerId": "qa",
+      "image": "flags/cards/qa.png"
+    },
+    {
+      "uid": "flags/ga",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ca",
+          "text": "カナダ"
+        },
+        {
+          "id": "ga",
+          "text": "ガボン"
+        },
+        {
+          "id": "st",
+          "text": "サントメ・プリンシペ"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ"
+        }
+      ],
+      "answerId": "ga",
+      "image": "flags/cards/ga.png"
+    },
+    {
+      "uid": "flags/cm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lu",
+          "text": "ルクセンブルク"
+        },
+        {
+          "id": "cm",
+          "text": "カメルーン"
+        },
+        {
+          "id": "in",
+          "text": "インド"
+        },
+        {
+          "id": "az",
+          "text": "アゼルバイジャン"
+        }
+      ],
+      "answerId": "cm",
+      "image": "flags/cards/cm.png"
+    },
+    {
+      "uid": "flags/gm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "no",
+          "text": "ノルウェー"
+        },
+        {
+          "id": "gm",
+          "text": "ガンビア"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ"
+        },
+        {
+          "id": "py",
+          "text": "パラグアイ"
+        }
+      ],
+      "answerId": "gm",
+      "image": "flags/cards/gm.png"
+    },
+    {
+      "uid": "flags/kh",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "et",
+          "text": "エチオピア"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア"
+        },
+        {
+          "id": "cg",
+          "text": "コンゴきょうわこく"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ"
+        }
+      ],
+      "answerId": "kh",
+      "image": "flags/cards/kh.png"
+    },
+    {
+      "uid": "flags/gn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ru",
+          "text": "ロシア"
+        },
+        {
+          "id": "gn",
+          "text": "ギニア"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア"
+        },
+        {
+          "id": "ls",
+          "text": "レソト"
+        }
+      ],
+      "answerId": "gn",
+      "image": "flags/cards/gn.png"
+    },
+    {
+      "uid": "flags/gw",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gw",
+          "text": "ギニアビサウ"
+        },
+        {
+          "id": "ng",
+          "text": "ナイジェリア"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム"
+        },
+        {
+          "id": "ba",
+          "text": "ボスニア・ヘルツェゴビナ"
+        }
+      ],
+      "answerId": "gw",
+      "image": "flags/cards/gw.png"
+    },
+    {
+      "uid": "flags/cy",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ws",
+          "text": "サモア"
+        },
+        {
+          "id": "ug",
+          "text": "ウガンダ"
+        },
+        {
+          "id": "ne",
+          "text": "ニジェール"
+        },
+        {
+          "id": "cy",
+          "text": "キプロス"
+        }
+      ],
+      "answerId": "cy",
+      "image": "flags/cards/cy.png"
+    },
+    {
+      "uid": "flags/cu",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cu",
+          "text": "キューバ"
+        },
+        {
+          "id": "al",
+          "text": "アルバニア"
+        },
+        {
+          "id": "az",
+          "text": "アゼルバイジャン"
+        },
+        {
+          "id": "py",
+          "text": "パラグアイ"
+        }
+      ],
+      "answerId": "cu",
+      "image": "flags/cards/cu.png"
+    },
+    {
+      "uid": "flags/gr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gb",
+          "text": "イギリス"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ"
+        },
+        {
+          "id": "sn",
+          "text": "セネガル"
+        },
+        {
+          "id": "ck",
+          "text": "クックしょとう"
+        }
+      ],
+      "answerId": "gr",
+      "image": "flags/cards/gr.png"
+    },
+    {
+      "uid": "flags/ki",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ke",
+          "text": "ケニア"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー"
+        },
+        {
+          "id": "kz",
+          "text": "カザフスタン"
+        },
+        {
+          "id": "ki",
+          "text": "キリバス"
+        }
+      ],
+      "answerId": "ki",
+      "image": "flags/cards/ki.png"
+    },
+    {
+      "uid": "flags/kg",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "tv",
+          "text": "ツバル"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン"
+        },
+        {
+          "id": "kg",
+          "text": "キルギス"
+        },
+        {
+          "id": "lr",
+          "text": "リベリア"
+        }
+      ],
+      "answerId": "kg",
+      "image": "flags/cards/kg.png"
+    },
+    {
+      "uid": "flags/gt",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ci",
+          "text": "コートジボワール"
+        },
+        {
+          "id": "az",
+          "text": "アゼルバイジャン"
+        },
+        {
+          "id": "ao",
+          "text": "アンゴラ"
+        },
+        {
+          "id": "gt",
+          "text": "グアテマラ"
+        }
+      ],
+      "answerId": "gt",
+      "image": "flags/cards/gt.png"
+    },
+    {
+      "uid": "flags/kw",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "km",
+          "text": "コモロ"
+        },
+        {
+          "id": "kw",
+          "text": "クウェート"
+        },
+        {
+          "id": "bj",
+          "text": "ベナン"
+        },
+        {
+          "id": "jp",
+          "text": "にほん"
+        }
+      ],
+      "answerId": "kw",
+      "image": "flags/cards/kw.png"
+    },
+    {
+      "uid": "flags/ck",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lu",
+          "text": "ルクセンブルク"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア"
+        },
+        {
+          "id": "md",
+          "text": "モルドバ"
+        },
+        {
+          "id": "ck",
+          "text": "クックしょとう"
+        }
+      ],
+      "answerId": "ck",
+      "image": "flags/cards/ck.png"
+    },
+    {
+      "uid": "flags/gd",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bf",
+          "text": "ブルキナファソ"
+        },
+        {
+          "id": "gd",
+          "text": "グレナダ"
+        },
+        {
+          "id": "af",
+          "text": "アフガニスタン"
+        },
+        {
+          "id": "bi",
+          "text": "ブルンジ"
+        }
+      ],
+      "answerId": "gd",
+      "image": "flags/cards/gd.png"
+    },
+    {
+      "uid": "flags/hr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cz",
+          "text": "チェコ"
+        },
+        {
+          "id": "mz",
+          "text": "モザンビーク"
+        },
+        {
+          "id": "nr",
+          "text": "ナウル"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア"
+        }
+      ],
+      "answerId": "hr",
+      "image": "flags/cards/hr.png"
+    },
+    {
+      "uid": "flags/ke",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "va",
+          "text": "バチカン"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア"
+        },
+        {
+          "id": "ke",
+          "text": "ケニア"
+        },
+        {
+          "id": "mc",
+          "text": "モナコ"
+        }
+      ],
+      "answerId": "ke",
+      "image": "flags/cards/ke.png"
+    },
+    {
+      "uid": "flags/ci",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "id",
+          "text": "インドネシア"
+        },
+        {
+          "id": "ci",
+          "text": "コートジボワール"
+        },
+        {
+          "id": "ht",
+          "text": "ハイチ"
+        },
+        {
+          "id": "mc",
+          "text": "モナコ"
+        }
+      ],
+      "answerId": "ci",
+      "image": "flags/cards/ci.png"
+    },
+    {
+      "uid": "flags/cr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "kw",
+          "text": "クウェート"
+        },
+        {
+          "id": "uy",
+          "text": "ウルグアイ"
+        },
+        {
+          "id": "cr",
+          "text": "コスタリカ"
+        },
+        {
+          "id": "il",
+          "text": "イスラエル"
+        }
+      ],
+      "answerId": "cr",
+      "image": "flags/cards/cr.png"
+    },
+    {
+      "uid": "flags/xk",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "xk",
+          "text": "コソボ"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン"
+        },
+        {
+          "id": "th",
+          "text": "タイ"
+        }
+      ],
+      "answerId": "xk",
+      "image": "flags/cards/xk.png"
+    },
+    {
+      "uid": "flags/km",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cz",
+          "text": "チェコ"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム"
+        },
+        {
+          "id": "az",
+          "text": "アゼルバイジャン"
+        },
+        {
+          "id": "km",
+          "text": "コモロ"
+        }
+      ],
+      "answerId": "km",
+      "image": "flags/cards/km.png"
+    },
+    {
+      "uid": "flags/co",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "co",
+          "text": "コロンビア"
+        },
+        {
+          "id": "xk",
+          "text": "コソボ"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン"
+        }
+      ],
+      "answerId": "co",
+      "image": "flags/cards/co.png"
+    },
+    {
+      "uid": "flags/cg",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gq",
+          "text": "せきどうギニア"
+        },
+        {
+          "id": "rs",
+          "text": "セルビア"
+        },
+        {
+          "id": "cg",
+          "text": "コンゴきょうわこく"
+        },
+        {
+          "id": "gt",
+          "text": "グアテマラ"
+        }
+      ],
+      "answerId": "cg",
+      "image": "flags/cards/cg.png"
+    },
+    {
+      "uid": "flags/cd",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cd",
+          "text": "コンゴみんしゅきょうわこく"
+        },
+        {
+          "id": "bd",
+          "text": "バングラデシュ"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ"
+        },
+        {
+          "id": "jo",
+          "text": "ヨルダン"
+        }
+      ],
+      "answerId": "cd",
+      "image": "flags/cards/cd.png"
+    },
+    {
+      "uid": "flags/sa",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "sa",
+          "text": "サウジアラビア"
+        },
+        {
+          "id": "bf",
+          "text": "ブルキナファソ"
+        },
+        {
+          "id": "ro",
+          "text": "ルーマニア"
+        },
+        {
+          "id": "mt",
+          "text": "マルタ"
+        }
+      ],
+      "answerId": "sa",
+      "image": "flags/cards/sa.png"
+    },
+    {
+      "uid": "flags/ws",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "hu",
+          "text": "ハンガリー"
+        },
+        {
+          "id": "sb",
+          "text": "ソロモンしょとう"
+        },
+        {
+          "id": "il",
+          "text": "イスラエル"
+        },
+        {
+          "id": "ws",
+          "text": "サモア"
+        }
+      ],
+      "answerId": "ws",
+      "image": "flags/cards/ws.png"
+    },
+    {
+      "uid": "flags/st",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "az",
+          "text": "アゼルバイジャン"
+        },
+        {
+          "id": "st",
+          "text": "サントメ・プリンシペ"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー"
+        },
+        {
+          "id": "cf",
+          "text": "ちゅうおうアフリカきょうわこく"
+        }
+      ],
+      "answerId": "st",
+      "image": "flags/cards/st.png"
+    },
+    {
+      "uid": "flags/zm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "uy",
+          "text": "ウルグアイ"
+        },
+        {
+          "id": "co",
+          "text": "コロンビア"
+        },
+        {
+          "id": "zm",
+          "text": "ザンビア"
+        },
+        {
+          "id": "bj",
+          "text": "ベナン"
+        }
+      ],
+      "answerId": "zm",
+      "image": "flags/cards/zm.png"
+    },
+    {
+      "uid": "flags/sm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lv",
+          "text": "ラトビア"
+        },
+        {
+          "id": "sb",
+          "text": "ソロモンしょとう"
+        },
+        {
+          "id": "sm",
+          "text": "サンマリノ"
+        },
+        {
+          "id": "cg",
+          "text": "コンゴきょうわこく"
+        }
+      ],
+      "answerId": "sm",
+      "image": "flags/cards/sm.png"
+    },
+    {
+      "uid": "flags/sl",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "sz",
+          "text": "エスワティニ"
+        },
+        {
+          "id": "tv",
+          "text": "ツバル"
+        },
+        {
+          "id": "sl",
+          "text": "シエラレオネ"
+        },
+        {
+          "id": "ls",
+          "text": "レソト"
+        }
+      ],
+      "answerId": "sl",
+      "image": "flags/cards/sl.png"
+    },
+    {
+      "uid": "flags/dj",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "dj",
+          "text": "ジブチ"
+        },
+        {
+          "id": "hu",
+          "text": "ハンガリー"
+        },
+        {
+          "id": "bo",
+          "text": "ボリビア"
+        },
+        {
+          "id": "vu",
+          "text": "バヌアツ"
+        }
+      ],
+      "answerId": "dj",
+      "image": "flags/cards/dj.png"
+    },
+    {
+      "uid": "flags/jm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "jm",
+          "text": "ジャマイカ"
+        },
+        {
+          "id": "sz",
+          "text": "エスワティニ"
+        },
+        {
+          "id": "ad",
+          "text": "アンドラ"
+        },
+        {
+          "id": "nz",
+          "text": "ニュージーランド"
+        }
+      ],
+      "answerId": "jm",
+      "image": "flags/cards/jm.png"
+    },
+    {
+      "uid": "flags/ge",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ki",
+          "text": "キリバス"
+        },
+        {
+          "id": "ba",
+          "text": "ボスニア・ヘルツェゴビナ"
+        },
+        {
+          "id": "ge",
+          "text": "ジョージア"
+        },
+        {
+          "id": "ve",
+          "text": "ベネズエラ"
+        }
+      ],
+      "answerId": "ge",
+      "image": "flags/cards/ge.png"
+    },
+    {
+      "uid": "flags/sy",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cf",
+          "text": "ちゅうおうアフリカきょうわこく"
+        },
+        {
+          "id": "vc",
+          "text": "セントビンセント・グレナディーン"
+        },
+        {
+          "id": "co",
+          "text": "コロンビア"
+        },
+        {
+          "id": "sy",
+          "text": "シリア"
+        }
+      ],
+      "answerId": "sy",
+      "image": "flags/cards/sy.png"
+    },
+    {
+      "uid": "flags/sg",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mx",
+          "text": "メキシコ"
+        },
+        {
+          "id": "so",
+          "text": "ソマリア"
+        },
+        {
+          "id": "sg",
+          "text": "シンガポール"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ"
+        }
+      ],
+      "answerId": "sg",
+      "image": "flags/cards/sg.png"
+    },
+    {
+      "uid": "flags/zw",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lu",
+          "text": "ルクセンブルク"
+        },
+        {
+          "id": "vn",
+          "text": "ベトナム"
+        },
+        {
+          "id": "zw",
+          "text": "ジンバブエ"
+        },
+        {
+          "id": "fi",
+          "text": "フィンランド"
+        }
+      ],
+      "answerId": "zw",
+      "image": "flags/cards/zw.png"
+    },
+    {
+      "uid": "flags/ch",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ch",
+          "text": "スイス"
+        },
+        {
+          "id": "ye",
+          "text": "イエメン"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー"
+        },
+        {
+          "id": "mr",
+          "text": "モーリタニア"
+        }
+      ],
+      "answerId": "ch",
+      "image": "flags/cards/ch.png"
+    },
+    {
+      "uid": "flags/se",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "il",
+          "text": "イスラエル"
+        },
+        {
+          "id": "sn",
+          "text": "セネガル"
+        },
+        {
+          "id": "se",
+          "text": "スウェーデン"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ"
+        }
+      ],
+      "answerId": "se",
+      "image": "flags/cards/se.png"
+    },
+    {
+      "uid": "flags/sd",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ch",
+          "text": "スイス"
+        },
+        {
+          "id": "la",
+          "text": "ラオス"
+        },
+        {
+          "id": "sd",
+          "text": "スーダン"
+        },
+        {
+          "id": "am",
+          "text": "アルメニア"
+        }
+      ],
+      "answerId": "sd",
+      "image": "flags/cards/sd.png"
+    },
+    {
+      "uid": "flags/sr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "sr",
+          "text": "スリナム"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "ru",
+          "text": "ロシア"
+        },
+        {
+          "id": "ht",
+          "text": "ハイチ"
+        }
+      ],
+      "answerId": "sr",
+      "image": "flags/cards/sr.png"
+    },
+    {
+      "uid": "flags/lk",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fi",
+          "text": "フィンランド"
+        },
+        {
+          "id": "tj",
+          "text": "タジキスタン"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト"
+        },
+        {
+          "id": "lk",
+          "text": "スリランカ"
+        }
+      ],
+      "answerId": "lk",
+      "image": "flags/cards/lk.png"
+    },
+    {
+      "uid": "flags/sk",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ao",
+          "text": "アンゴラ"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "sr",
+          "text": "スリナム"
+        },
+        {
+          "id": "sk",
+          "text": "スロバキア"
+        }
+      ],
+      "answerId": "sk",
+      "image": "flags/cards/sk.png"
+    },
+    {
+      "uid": "flags/si",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "tr",
+          "text": "トルコ"
+        },
+        {
+          "id": "sl",
+          "text": "シエラレオネ"
+        },
+        {
+          "id": "nr",
+          "text": "ナウル"
+        },
+        {
+          "id": "si",
+          "text": "スロベニア"
+        }
+      ],
+      "answerId": "si",
+      "image": "flags/cards/si.png"
+    },
+    {
+      "uid": "flags/sc",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mg",
+          "text": "マダガスカル"
+        },
+        {
+          "id": "sc",
+          "text": "セーシェル"
+        },
+        {
+          "id": "hu",
+          "text": "ハンガリー"
+        },
+        {
+          "id": "bd",
+          "text": "バングラデシュ"
+        }
+      ],
+      "answerId": "sc",
+      "image": "flags/cards/sc.png"
+    },
+    {
+      "uid": "flags/sn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "sn",
+          "text": "セネガル"
+        },
+        {
+          "id": "al",
+          "text": "アルバニア"
+        },
+        {
+          "id": "ao",
+          "text": "アンゴラ"
+        },
+        {
+          "id": "sa",
+          "text": "サウジアラビア"
+        }
+      ],
+      "answerId": "sn",
+      "image": "flags/cards/sn.png"
+    },
+    {
+      "uid": "flags/rs",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lu",
+          "text": "ルクセンブルク"
+        },
+        {
+          "id": "lb",
+          "text": "レバノン"
+        },
+        {
+          "id": "za",
+          "text": "みなみアフリカ"
+        },
+        {
+          "id": "rs",
+          "text": "セルビア"
+        }
+      ],
+      "answerId": "rs",
+      "image": "flags/cards/rs.png"
+    },
+    {
+      "uid": "flags/kn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "sv",
+          "text": "エルサルバドル"
+        },
+        {
+          "id": "kn",
+          "text": "セントクリストファー・ネイビス"
+        },
+        {
+          "id": "uz",
+          "text": "ウズベキスタン"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア"
+        }
+      ],
+      "answerId": "kn",
+      "image": "flags/cards/kn.png"
+    },
+    {
+      "uid": "flags/vc",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "af",
+          "text": "アフガニスタン"
+        },
+        {
+          "id": "vc",
+          "text": "セントビンセント・グレナディーン"
+        },
+        {
+          "id": "sl",
+          "text": "シエラレオネ"
+        },
+        {
+          "id": "mk",
+          "text": "きたマケドニア"
+        }
+      ],
+      "answerId": "vc",
+      "image": "flags/cards/vc.png"
+    },
+    {
+      "uid": "flags/lc",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fm",
+          "text": "ミクロネシアれんぽう"
+        },
+        {
+          "id": "sz",
+          "text": "エスワティニ"
+        },
+        {
+          "id": "is",
+          "text": "アイスランド"
+        },
+        {
+          "id": "lc",
+          "text": "セントルシア"
+        }
+      ],
+      "answerId": "lc",
+      "image": "flags/cards/lc.png"
+    },
+    {
+      "uid": "flags/so",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "so",
+          "text": "ソマリア"
+        },
+        {
+          "id": "cr",
+          "text": "コスタリカ"
+        },
+        {
+          "id": "tg",
+          "text": "トーゴ"
+        },
+        {
+          "id": "sm",
+          "text": "サンマリノ"
+        }
+      ],
+      "answerId": "so",
+      "image": "flags/cards/so.png"
+    },
+    {
+      "uid": "flags/sb",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "la",
+          "text": "ラオス"
+        },
+        {
+          "id": "sb",
+          "text": "ソロモンしょとう"
+        },
+        {
+          "id": "lu",
+          "text": "ルクセンブルク"
+        },
+        {
+          "id": "ne",
+          "text": "ニジェール"
+        }
+      ],
+      "answerId": "sb",
+      "image": "flags/cards/sb.png"
+    },
+    {
+      "uid": "flags/th",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ch",
+          "text": "スイス"
+        },
+        {
+          "id": "th",
+          "text": "タイ"
+        },
+        {
+          "id": "lk",
+          "text": "スリランカ"
+        },
+        {
+          "id": "md",
+          "text": "モルドバ"
+        }
+      ],
+      "answerId": "th",
+      "image": "flags/cards/th.png"
+    },
+    {
+      "uid": "flags/tj",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cu",
+          "text": "キューバ"
+        },
+        {
+          "id": "tj",
+          "text": "タジキスタン"
+        },
+        {
+          "id": "cv",
+          "text": "カーボベルデ"
+        },
+        {
+          "id": "zm",
+          "text": "ザンビア"
+        }
+      ],
+      "answerId": "tj",
+      "image": "flags/cards/tj.png"
+    },
+    {
+      "uid": "flags/tz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ss",
+          "text": "みなみスーダン"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ"
+        },
+        {
+          "id": "td",
+          "text": "チャド"
+        }
+      ],
+      "answerId": "tz",
+      "image": "flags/cards/tz.png"
+    },
+    {
+      "uid": "flags/cz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "tm",
+          "text": "トルクメニスタン"
+        },
+        {
+          "id": "cz",
+          "text": "チェコ"
+        },
+        {
+          "id": "mn",
+          "text": "モンゴル"
+        },
+        {
+          "id": "zm",
+          "text": "ザンビア"
+        }
+      ],
+      "answerId": "cz",
+      "image": "flags/cards/cz.png"
+    },
+    {
+      "uid": "flags/td",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "vu",
+          "text": "バヌアツ"
+        },
+        {
+          "id": "ht",
+          "text": "ハイチ"
+        },
+        {
+          "id": "ge",
+          "text": "ジョージア"
+        },
+        {
+          "id": "td",
+          "text": "チャド"
+        }
+      ],
+      "answerId": "td",
+      "image": "flags/cards/td.png"
+    },
+    {
+      "uid": "flags/tn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "tn",
+          "text": "チュニジア"
+        },
+        {
+          "id": "jp",
+          "text": "にほん"
+        },
+        {
+          "id": "gh",
+          "text": "ガーナ"
+        },
+        {
+          "id": "mk",
+          "text": "きたマケドニア"
+        }
+      ],
+      "answerId": "tn",
+      "image": "flags/cards/tn.png"
+    },
+    {
+      "uid": "flags/cl",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cl",
+          "text": "チリ"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア"
+        },
+        {
+          "id": "vu",
+          "text": "バヌアツ"
+        },
+        {
+          "id": "bz",
+          "text": "ベリーズ"
+        }
+      ],
+      "answerId": "cl",
+      "image": "flags/cards/cl.png"
+    },
+    {
+      "uid": "flags/tv",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "km",
+          "text": "コモロ"
+        },
+        {
+          "id": "fi",
+          "text": "フィンランド"
+        },
+        {
+          "id": "tv",
+          "text": "ツバル"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ"
+        }
+      ],
+      "answerId": "tv",
+      "image": "flags/cards/tv.png"
+    },
+    {
+      "uid": "flags/dk",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "dk",
+          "text": "デンマーク"
+        },
+        {
+          "id": "np",
+          "text": "ネパール"
+        },
+        {
+          "id": "gh",
+          "text": "ガーナ"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ"
+        }
+      ],
+      "answerId": "dk",
+      "image": "flags/cards/dk.png"
+    },
+    {
+      "uid": "flags/tg",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fj",
+          "text": "フィジー"
+        },
+        {
+          "id": "md",
+          "text": "モルドバ"
+        },
+        {
+          "id": "tg",
+          "text": "トーゴ"
+        },
+        {
+          "id": "ne",
+          "text": "ニジェール"
+        }
+      ],
+      "answerId": "tg",
+      "image": "flags/cards/tg.png"
+    },
+    {
+      "uid": "flags/do",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ve",
+          "text": "ベネズエラ"
+        },
+        {
+          "id": "cr",
+          "text": "コスタリカ"
+        },
+        {
+          "id": "do",
+          "text": "ドミニカきょうわこく"
+        },
+        {
+          "id": "ck",
+          "text": "クックしょとう"
+        }
+      ],
+      "answerId": "do",
+      "image": "flags/cards/do.png"
+    },
+    {
+      "uid": "flags/dm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lv",
+          "text": "ラトビア"
+        },
+        {
+          "id": "gn",
+          "text": "ギニア"
+        },
+        {
+          "id": "dm",
+          "text": "ドミニカこく"
+        },
+        {
+          "id": "ve",
+          "text": "ベネズエラ"
+        }
+      ],
+      "answerId": "dm",
+      "image": "flags/cards/dm.png"
+    },
+    {
+      "uid": "flags/tt",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "hr",
+          "text": "クロアチア"
+        },
+        {
+          "id": "dj",
+          "text": "ジブチ"
+        },
+        {
+          "id": "au",
+          "text": "オーストラリア"
+        },
+        {
+          "id": "tt",
+          "text": "トリニダード・トバゴ"
+        }
+      ],
+      "answerId": "tt",
+      "image": "flags/cards/tt.png"
+    },
+    {
+      "uid": "flags/tm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ee",
+          "text": "エストニア"
+        },
+        {
+          "id": "so",
+          "text": "ソマリア"
+        },
+        {
+          "id": "cv",
+          "text": "カーボベルデ"
+        },
+        {
+          "id": "tm",
+          "text": "トルクメニスタン"
+        }
+      ],
+      "answerId": "tm",
+      "image": "flags/cards/tm.png"
+    },
+    {
+      "uid": "flags/tr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cd",
+          "text": "コンゴみんしゅきょうわこく"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ"
+        },
+        {
+          "id": "ht",
+          "text": "ハイチ"
+        },
+        {
+          "id": "kn",
+          "text": "セントクリストファー・ネイビス"
+        }
+      ],
+      "answerId": "tr",
+      "image": "flags/cards/tr.png"
+    },
+    {
+      "uid": "flags/to",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "al",
+          "text": "アルバニア"
+        },
+        {
+          "id": "co",
+          "text": "コロンビア"
+        },
+        {
+          "id": "to",
+          "text": "トンガ"
+        },
+        {
+          "id": "be",
+          "text": "ベルギー"
+        }
+      ],
+      "answerId": "to",
+      "image": "flags/cards/to.png"
+    },
+    {
+      "uid": "flags/ng",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ae",
+          "text": "アラブしゅちょうこくれんぽう"
+        },
+        {
+          "id": "ng",
+          "text": "ナイジェリア"
+        },
+        {
+          "id": "tr",
+          "text": "トルコ"
+        },
+        {
+          "id": "et",
+          "text": "エチオピア"
+        }
+      ],
+      "answerId": "ng",
+      "image": "flags/cards/ng.png"
+    },
+    {
+      "uid": "flags/nr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ug",
+          "text": "ウガンダ"
+        },
+        {
+          "id": "nr",
+          "text": "ナウル"
+        },
+        {
+          "id": "ng",
+          "text": "ナイジェリア"
+        },
+        {
+          "id": "fj",
+          "text": "フィジー"
+        }
+      ],
+      "answerId": "nr",
+      "image": "flags/cards/nr.png"
+    },
+    {
+      "uid": "flags/na",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "jm",
+          "text": "ジャマイカ"
+        },
+        {
+          "id": "kw",
+          "text": "クウェート"
+        },
+        {
+          "id": "na",
+          "text": "ナミビア"
+        },
+        {
+          "id": "tm",
+          "text": "トルクメニスタン"
+        }
+      ],
+      "answerId": "na",
+      "image": "flags/cards/na.png"
+    },
+    {
+      "uid": "flags/nu",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "pk",
+          "text": "パキスタン"
+        },
+        {
+          "id": "is",
+          "text": "アイスランド"
+        },
+        {
+          "id": "nu",
+          "text": "ニウエ"
+        }
+      ],
+      "answerId": "nu",
+      "image": "flags/cards/nu.png"
+    },
+    {
+      "uid": "flags/ni",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ec",
+          "text": "エクアドル"
+        },
+        {
+          "id": "lr",
+          "text": "リベリア"
+        },
+        {
+          "id": "ni",
+          "text": "ニカラグア"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー"
+        }
+      ],
+      "answerId": "ni",
+      "image": "flags/cards/ni.png"
+    },
+    {
+      "uid": "flags/ne",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ne",
+          "text": "ニジェール"
+        },
+        {
+          "id": "la",
+          "text": "ラオス"
+        },
+        {
+          "id": "lr",
+          "text": "リベリア"
+        },
+        {
+          "id": "uy",
+          "text": "ウルグアイ"
+        }
+      ],
+      "answerId": "ne",
+      "image": "flags/cards/ne.png"
+    },
+    {
+      "uid": "flags/nz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ge",
+          "text": "ジョージア"
+        },
+        {
+          "id": "nz",
+          "text": "ニュージーランド"
+        },
+        {
+          "id": "ws",
+          "text": "サモア"
+        },
+        {
+          "id": "dm",
+          "text": "ドミニカこく"
+        }
+      ],
+      "answerId": "nz",
+      "image": "flags/cards/nz.png"
+    },
+    {
+      "uid": "flags/np",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "dk",
+          "text": "デンマーク"
+        },
+        {
+          "id": "ge",
+          "text": "ジョージア"
+        },
+        {
+          "id": "np",
+          "text": "ネパール"
+        },
+        {
+          "id": "lu",
+          "text": "ルクセンブルク"
+        }
+      ],
+      "answerId": "np",
+      "image": "flags/cards/np.png"
+    },
+    {
+      "uid": "flags/no",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "no",
+          "text": "ノルウェー"
+        },
+        {
+          "id": "lb",
+          "text": "レバノン"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー"
+        },
+        {
+          "id": "tv",
+          "text": "ツバル"
+        }
+      ],
+      "answerId": "no",
+      "image": "flags/cards/no.png"
+    },
+    {
+      "uid": "flags/bh",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bh",
+          "text": "バーレーン"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ"
+        },
+        {
+          "id": "ls",
+          "text": "レソト"
+        },
+        {
+          "id": "cr",
+          "text": "コスタリカ"
+        }
+      ],
+      "answerId": "bh",
+      "image": "flags/cards/bh.png"
+    },
+    {
+      "uid": "flags/ht",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ht",
+          "text": "ハイチ"
+        },
+        {
+          "id": "ng",
+          "text": "ナイジェリア"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル"
+        }
+      ],
+      "answerId": "ht",
+      "image": "flags/cards/ht.png"
+    },
+    {
+      "uid": "flags/pk",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "pk",
+          "text": "パキスタン"
+        },
+        {
+          "id": "de",
+          "text": "ドイツ"
+        },
+        {
+          "id": "mg",
+          "text": "マダガスカル"
+        },
+        {
+          "id": "bg",
+          "text": "ブルガリア"
+        }
+      ],
+      "answerId": "pk",
+      "image": "flags/cards/pk.png"
+    },
+    {
+      "uid": "flags/va",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "la",
+          "text": "ラオス"
+        },
+        {
+          "id": "us",
+          "text": "アメリカ"
+        },
+        {
+          "id": "az",
+          "text": "アゼルバイジャン"
+        },
+        {
+          "id": "va",
+          "text": "バチカン"
+        }
+      ],
+      "answerId": "va",
+      "image": "flags/cards/va.png"
+    },
+    {
+      "uid": "flags/pa",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "dz",
+          "text": "アルジェリア"
+        },
+        {
+          "id": "pa",
+          "text": "パナマ"
+        },
+        {
+          "id": "ki",
+          "text": "キリバス"
+        },
+        {
+          "id": "cf",
+          "text": "ちゅうおうアフリカきょうわこく"
+        }
+      ],
+      "answerId": "pa",
+      "image": "flags/cards/pa.png"
+    },
+    {
+      "uid": "flags/vu",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "pt",
+          "text": "ポルトガル"
+        },
+        {
+          "id": "ad",
+          "text": "アンドラ"
+        },
+        {
+          "id": "ir",
+          "text": "イラン"
+        },
+        {
+          "id": "vu",
+          "text": "バヌアツ"
+        }
+      ],
+      "answerId": "vu",
+      "image": "flags/cards/vu.png"
+    },
+    {
+      "uid": "flags/bs",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fj",
+          "text": "フィジー"
+        },
+        {
+          "id": "bs",
+          "text": "バハマ"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー"
+        }
+      ],
+      "answerId": "bs",
+      "image": "flags/cards/bs.png"
+    },
+    {
+      "uid": "flags/pg",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mk",
+          "text": "きたマケドニア"
+        },
+        {
+          "id": "do",
+          "text": "ドミニカきょうわこく"
+        },
+        {
+          "id": "nu",
+          "text": "ニウエ"
+        },
+        {
+          "id": "pg",
+          "text": "パプアニューギニア"
+        }
+      ],
+      "answerId": "pg",
+      "image": "flags/cards/pg.png"
+    },
+    {
+      "uid": "flags/pw",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "jo",
+          "text": "ヨルダン"
+        },
+        {
+          "id": "sv",
+          "text": "エルサルバドル"
+        },
+        {
+          "id": "pw",
+          "text": "パラオ"
+        },
+        {
+          "id": "sc",
+          "text": "セーシェル"
+        }
+      ],
+      "answerId": "pw",
+      "image": "flags/cards/pw.png"
+    },
+    {
+      "uid": "flags/py",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "co",
+          "text": "コロンビア"
+        },
+        {
+          "id": "ni",
+          "text": "ニカラグア"
+        },
+        {
+          "id": "py",
+          "text": "パラグアイ"
+        },
+        {
+          "id": "ag",
+          "text": "アンティグア・バーブーダ"
+        }
+      ],
+      "answerId": "py",
+      "image": "flags/cards/py.png"
+    },
+    {
+      "uid": "flags/bb",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bb",
+          "text": "バルバドス"
+        },
+        {
+          "id": "bo",
+          "text": "ボリビア"
+        },
+        {
+          "id": "gb",
+          "text": "イギリス"
+        },
+        {
+          "id": "nl",
+          "text": "オランダ"
+        }
+      ],
+      "answerId": "bb",
+      "image": "flags/cards/bb.png"
+    },
+    {
+      "uid": "flags/hu",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ua",
+          "text": "ウクライナ"
+        },
+        {
+          "id": "ki",
+          "text": "キリバス"
+        },
+        {
+          "id": "hu",
+          "text": "ハンガリー"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ"
+        }
+      ],
+      "answerId": "hu",
+      "image": "flags/cards/hu.png"
+    },
+    {
+      "uid": "flags/bd",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bd",
+          "text": "バングラデシュ"
+        },
+        {
+          "id": "ec",
+          "text": "エクアドル"
+        },
+        {
+          "id": "bj",
+          "text": "ベナン"
+        },
+        {
+          "id": "kg",
+          "text": "キルギス"
+        }
+      ],
+      "answerId": "bd",
+      "image": "flags/cards/bd.png"
+    },
+    {
+      "uid": "flags/fj",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "nl",
+          "text": "オランダ"
+        },
+        {
+          "id": "fj",
+          "text": "フィジー"
+        },
+        {
+          "id": "gm",
+          "text": "ガンビア"
+        },
+        {
+          "id": "pw",
+          "text": "パラオ"
+        }
+      ],
+      "answerId": "fj",
+      "image": "flags/cards/fj.png"
+    },
+    {
+      "uid": "flags/ph",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fm",
+          "text": "ミクロネシアれんぽう"
+        },
+        {
+          "id": "cr",
+          "text": "コスタリカ"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー"
+        },
+        {
+          "id": "ph",
+          "text": "フィリピン"
+        }
+      ],
+      "answerId": "ph",
+      "image": "flags/cards/ph.png"
+    },
+    {
+      "uid": "flags/fi",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "fi",
+          "text": "フィンランド"
+        },
+        {
+          "id": "ro",
+          "text": "ルーマニア"
+        },
+        {
+          "id": "pa",
+          "text": "パナマ"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ"
+        }
+      ],
+      "answerId": "fi",
+      "image": "flags/cards/fi.png"
+    },
+    {
+      "uid": "flags/bt",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ck",
+          "text": "クックしょとう"
+        },
+        {
+          "id": "mc",
+          "text": "モナコ"
+        },
+        {
+          "id": "pa",
+          "text": "パナマ"
+        },
+        {
+          "id": "bt",
+          "text": "ブータン"
+        }
+      ],
+      "answerId": "bt",
+      "image": "flags/cards/bt.png"
+    },
+    {
+      "uid": "flags/bg",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ad",
+          "text": "アンドラ"
+        },
+        {
+          "id": "st",
+          "text": "サントメ・プリンシペ"
+        },
+        {
+          "id": "kh",
+          "text": "カンボジア"
+        },
+        {
+          "id": "bg",
+          "text": "ブルガリア"
+        }
+      ],
+      "answerId": "bg",
+      "image": "flags/cards/bg.png"
+    },
+    {
+      "uid": "flags/bf",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "sc",
+          "text": "セーシェル"
+        },
+        {
+          "id": "si",
+          "text": "スロベニア"
+        },
+        {
+          "id": "bf",
+          "text": "ブルキナファソ"
+        },
+        {
+          "id": "uy",
+          "text": "ウルグアイ"
+        }
+      ],
+      "answerId": "bf",
+      "image": "flags/cards/bf.png"
+    },
+    {
+      "uid": "flags/bn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "us",
+          "text": "アメリカ"
+        },
+        {
+          "id": "ss",
+          "text": "みなみスーダン"
+        },
+        {
+          "id": "bn",
+          "text": "ブルネイ"
+        },
+        {
+          "id": "fm",
+          "text": "ミクロネシアれんぽう"
+        }
+      ],
+      "answerId": "bn",
+      "image": "flags/cards/bn.png"
+    },
+    {
+      "uid": "flags/bi",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gw",
+          "text": "ギニアビサウ"
+        },
+        {
+          "id": "ke",
+          "text": "ケニア"
+        },
+        {
+          "id": "al",
+          "text": "アルバニア"
+        },
+        {
+          "id": "bi",
+          "text": "ブルンジ"
+        }
+      ],
+      "answerId": "bi",
+      "image": "flags/cards/bi.png"
+    },
+    {
+      "uid": "flags/vn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "vn",
+          "text": "ベトナム"
+        },
+        {
+          "id": "ga",
+          "text": "ガボン"
+        },
+        {
+          "id": "lu",
+          "text": "ルクセンブルク"
+        },
+        {
+          "id": "tg",
+          "text": "トーゴ"
+        }
+      ],
+      "answerId": "vn",
+      "image": "flags/cards/vn.png"
+    },
+    {
+      "uid": "flags/bj",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cn",
+          "text": "ちゅうごく"
+        },
+        {
+          "id": "sk",
+          "text": "スロバキア"
+        },
+        {
+          "id": "ly",
+          "text": "リビア"
+        },
+        {
+          "id": "bj",
+          "text": "ベナン"
+        }
+      ],
+      "answerId": "bj",
+      "image": "flags/cards/bj.png"
+    },
+    {
+      "uid": "flags/ve",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bn",
+          "text": "ブルネイ"
+        },
+        {
+          "id": "ar",
+          "text": "アルゼンチン"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー"
+        },
+        {
+          "id": "ve",
+          "text": "ベネズエラ"
+        }
+      ],
+      "answerId": "ve",
+      "image": "flags/cards/ve.png"
+    },
+    {
+      "uid": "flags/by",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ls",
+          "text": "レソト"
+        },
+        {
+          "id": "al",
+          "text": "アルバニア"
+        },
+        {
+          "id": "by",
+          "text": "ベラルーシ"
+        },
+        {
+          "id": "cr",
+          "text": "コスタリカ"
+        }
+      ],
+      "answerId": "by",
+      "image": "flags/cards/by.png"
+    },
+    {
+      "uid": "flags/bz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mu",
+          "text": "モーリシャス"
+        },
+        {
+          "id": "gn",
+          "text": "ギニア"
+        },
+        {
+          "id": "bz",
+          "text": "ベリーズ"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー"
+        }
+      ],
+      "answerId": "bz",
+      "image": "flags/cards/bz.png"
+    },
+    {
+      "uid": "flags/pe",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "me",
+          "text": "モンテネグロ"
+        },
+        {
+          "id": "pe",
+          "text": "ペルー"
+        },
+        {
+          "id": "la",
+          "text": "ラオス"
+        },
+        {
+          "id": "ir",
+          "text": "イラン"
+        }
+      ],
+      "answerId": "pe",
+      "image": "flags/cards/pe.png"
+    },
+    {
+      "uid": "flags/be",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "md",
+          "text": "モルドバ"
+        },
+        {
+          "id": "be",
+          "text": "ベルギー"
+        },
+        {
+          "id": "zw",
+          "text": "ジンバブエ"
+        },
+        {
+          "id": "do",
+          "text": "ドミニカきょうわこく"
+        }
+      ],
+      "answerId": "be",
+      "image": "flags/cards/be.png"
+    },
+    {
+      "uid": "flags/pl",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "rs",
+          "text": "セルビア"
+        },
+        {
+          "id": "pl",
+          "text": "ポーランド"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ"
+        }
+      ],
+      "answerId": "pl",
+      "image": "flags/cards/pl.png"
+    },
+    {
+      "uid": "flags/ba",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lk",
+          "text": "スリランカ"
+        },
+        {
+          "id": "fi",
+          "text": "フィンランド"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "ba",
+          "text": "ボスニア・ヘルツェゴビナ"
+        }
+      ],
+      "answerId": "ba",
+      "image": "flags/cards/ba.png"
+    },
+    {
+      "uid": "flags/bw",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bw",
+          "text": "ボツワナ"
+        },
+        {
+          "id": "ly",
+          "text": "リビア"
+        },
+        {
+          "id": "ke",
+          "text": "ケニア"
+        },
+        {
+          "id": "bz",
+          "text": "ベリーズ"
+        }
+      ],
+      "answerId": "bw",
+      "image": "flags/cards/bw.png"
+    },
+    {
+      "uid": "flags/bo",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "nu",
+          "text": "ニウエ"
+        },
+        {
+          "id": "bo",
+          "text": "ボリビア"
+        },
+        {
+          "id": "cu",
+          "text": "キューバ"
+        },
+        {
+          "id": "cr",
+          "text": "コスタリカ"
+        }
+      ],
+      "answerId": "bo",
+      "image": "flags/cards/bo.png"
+    },
+    {
+      "uid": "flags/pt",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "pt",
+          "text": "ポルトガル"
+        },
+        {
+          "id": "ro",
+          "text": "ルーマニア"
+        },
+        {
+          "id": "ht",
+          "text": "ハイチ"
+        },
+        {
+          "id": "ge",
+          "text": "ジョージア"
+        }
+      ],
+      "answerId": "pt",
+      "image": "flags/cards/pt.png"
+    },
+    {
+      "uid": "flags/hn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cl",
+          "text": "チリ"
+        },
+        {
+          "id": "mu",
+          "text": "モーリシャス"
+        },
+        {
+          "id": "lc",
+          "text": "セントルシア"
+        },
+        {
+          "id": "hn",
+          "text": "ホンジュラス"
+        }
+      ],
+      "answerId": "hn",
+      "image": "flags/cards/hn.png"
+    },
+    {
+      "uid": "flags/mh",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "tn",
+          "text": "チュニジア"
+        },
+        {
+          "id": "np",
+          "text": "ネパール"
+        },
+        {
+          "id": "gw",
+          "text": "ギニアビサウ"
+        },
+        {
+          "id": "mh",
+          "text": "マーシャルしょとう"
+        }
+      ],
+      "answerId": "mh",
+      "image": "flags/cards/mh.png"
+    },
+    {
+      "uid": "flags/mg",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "vu",
+          "text": "バヌアツ"
+        },
+        {
+          "id": "ki",
+          "text": "キリバス"
+        },
+        {
+          "id": "mg",
+          "text": "マダガスカル"
+        },
+        {
+          "id": "jm",
+          "text": "ジャマイカ"
+        }
+      ],
+      "answerId": "mg",
+      "image": "flags/cards/mg.png"
+    },
+    {
+      "uid": "flags/mw",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mw",
+          "text": "マラウイ"
+        },
+        {
+          "id": "sg",
+          "text": "シンガポール"
+        },
+        {
+          "id": "dj",
+          "text": "ジブチ"
+        },
+        {
+          "id": "ao",
+          "text": "アンゴラ"
+        }
+      ],
+      "answerId": "mw",
+      "image": "flags/cards/mw.png"
+    },
+    {
+      "uid": "flags/ml",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ca",
+          "text": "カナダ"
+        },
+        {
+          "id": "ml",
+          "text": "マリ"
+        },
+        {
+          "id": "so",
+          "text": "ソマリア"
+        },
+        {
+          "id": "zm",
+          "text": "ザンビア"
+        }
+      ],
+      "answerId": "ml",
+      "image": "flags/cards/ml.png"
+    },
+    {
+      "uid": "flags/mt",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "th",
+          "text": "タイ"
+        },
+        {
+          "id": "mu",
+          "text": "モーリシャス"
+        },
+        {
+          "id": "sy",
+          "text": "シリア"
+        },
+        {
+          "id": "mt",
+          "text": "マルタ"
+        }
+      ],
+      "answerId": "mt",
+      "image": "flags/cards/mt.png"
+    },
+    {
+      "uid": "flags/my",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "zw",
+          "text": "ジンバブエ"
+        },
+        {
+          "id": "my",
+          "text": "マレーシア"
+        },
+        {
+          "id": "ug",
+          "text": "ウガンダ"
+        },
+        {
+          "id": "mu",
+          "text": "モーリシャス"
+        }
+      ],
+      "answerId": "my",
+      "image": "flags/cards/my.png"
+    },
+    {
+      "uid": "flags/fm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "tr",
+          "text": "トルコ"
+        },
+        {
+          "id": "sb",
+          "text": "ソロモンしょとう"
+        },
+        {
+          "id": "cm",
+          "text": "カメルーン"
+        },
+        {
+          "id": "fm",
+          "text": "ミクロネシアれんぽう"
+        }
+      ],
+      "answerId": "fm",
+      "image": "flags/cards/fm.png"
+    },
+    {
+      "uid": "flags/mm",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cv",
+          "text": "カーボベルデ"
+        },
+        {
+          "id": "cn",
+          "text": "ちゅうごく"
+        },
+        {
+          "id": "mm",
+          "text": "ミャンマー"
+        },
+        {
+          "id": "jm",
+          "text": "ジャマイカ"
+        }
+      ],
+      "answerId": "mm",
+      "image": "flags/cards/mm.png"
+    },
+    {
+      "uid": "flags/mu",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cv",
+          "text": "カーボベルデ"
+        },
+        {
+          "id": "uz",
+          "text": "ウズベキスタン"
+        },
+        {
+          "id": "mu",
+          "text": "モーリシャス"
+        },
+        {
+          "id": "jo",
+          "text": "ヨルダン"
+        }
+      ],
+      "answerId": "mu",
+      "image": "flags/cards/mu.png"
+    },
+    {
+      "uid": "flags/mr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ws",
+          "text": "サモア"
+        },
+        {
+          "id": "mr",
+          "text": "モーリタニア"
+        },
+        {
+          "id": "gd",
+          "text": "グレナダ"
+        },
+        {
+          "id": "bj",
+          "text": "ベナン"
+        }
+      ],
+      "answerId": "mr",
+      "image": "flags/cards/mr.png"
+    },
+    {
+      "uid": "flags/mz",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bn",
+          "text": "ブルネイ"
+        },
+        {
+          "id": "mz",
+          "text": "モザンビーク"
+        },
+        {
+          "id": "sm",
+          "text": "サンマリノ"
+        },
+        {
+          "id": "xk",
+          "text": "コソボ"
+        }
+      ],
+      "answerId": "mz",
+      "image": "flags/cards/mz.png"
+    },
+    {
+      "uid": "flags/mc",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "mc",
+          "text": "モナコ"
+        },
+        {
+          "id": "sn",
+          "text": "セネガル"
+        },
+        {
+          "id": "ws",
+          "text": "サモア"
+        },
+        {
+          "id": "mx",
+          "text": "メキシコ"
+        }
+      ],
+      "answerId": "mc",
+      "image": "flags/cards/mc.png"
+    },
+    {
+      "uid": "flags/mv",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "az",
+          "text": "アゼルバイジャン"
+        },
+        {
+          "id": "cg",
+          "text": "コンゴきょうわこく"
+        },
+        {
+          "id": "mv",
+          "text": "モルディブ"
+        },
+        {
+          "id": "cz",
+          "text": "チェコ"
+        }
+      ],
+      "answerId": "mv",
+      "image": "flags/cards/mv.png"
+    },
+    {
+      "uid": "flags/md",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "sz",
+          "text": "エスワティニ"
+        },
+        {
+          "id": "gh",
+          "text": "ガーナ"
+        },
+        {
+          "id": "md",
+          "text": "モルドバ"
+        },
+        {
+          "id": "om",
+          "text": "オマーン"
+        }
+      ],
+      "answerId": "md",
+      "image": "flags/cards/md.png"
+    },
+    {
+      "uid": "flags/ma",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "bi",
+          "text": "ブルンジ"
+        },
+        {
+          "id": "mv",
+          "text": "モルディブ"
+        },
+        {
+          "id": "cg",
+          "text": "コンゴきょうわこく"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ"
+        }
+      ],
+      "answerId": "ma",
+      "image": "flags/cards/ma.png"
+    },
+    {
+      "uid": "flags/mn",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "kz",
+          "text": "カザフスタン"
+        },
+        {
+          "id": "mn",
+          "text": "モンゴル"
+        },
+        {
+          "id": "it",
+          "text": "イタリア"
+        },
+        {
+          "id": "ad",
+          "text": "アンドラ"
+        }
+      ],
+      "answerId": "mn",
+      "image": "flags/cards/mn.png"
+    },
+    {
+      "uid": "flags/me",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "me",
+          "text": "モンテネグロ"
+        },
+        {
+          "id": "bh",
+          "text": "バーレーン"
+        },
+        {
+          "id": "tz",
+          "text": "タンザニア"
+        },
+        {
+          "id": "bn",
+          "text": "ブルネイ"
+        }
+      ],
+      "answerId": "me",
+      "image": "flags/cards/me.png"
+    },
+    {
+      "uid": "flags/jo",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ly",
+          "text": "リビア"
+        },
+        {
+          "id": "jo",
+          "text": "ヨルダン"
+        },
+        {
+          "id": "zm",
+          "text": "ザンビア"
+        },
+        {
+          "id": "iq",
+          "text": "イラク"
+        }
+      ],
+      "answerId": "jo",
+      "image": "flags/cards/jo.png"
+    },
+    {
+      "uid": "flags/la",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ro",
+          "text": "ルーマニア"
+        },
+        {
+          "id": "la",
+          "text": "ラオス"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "vu",
+          "text": "バヌアツ"
+        }
+      ],
+      "answerId": "la",
+      "image": "flags/cards/la.png"
+    },
+    {
+      "uid": "flags/lv",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "py",
+          "text": "パラグアイ"
+        },
+        {
+          "id": "ls",
+          "text": "レソト"
+        },
+        {
+          "id": "lv",
+          "text": "ラトビア"
+        },
+        {
+          "id": "li",
+          "text": "リヒテンシュタイン"
+        }
+      ],
+      "answerId": "lv",
+      "image": "flags/cards/lv.png"
+    },
+    {
+      "uid": "flags/lt",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lt",
+          "text": "リトアニア"
+        },
+        {
+          "id": "th",
+          "text": "タイ"
+        },
+        {
+          "id": "tm",
+          "text": "トルクメニスタン"
+        },
+        {
+          "id": "gn",
+          "text": "ギニア"
+        }
+      ],
+      "answerId": "lt",
+      "image": "flags/cards/lt.png"
+    },
+    {
+      "uid": "flags/ly",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ly",
+          "text": "リビア"
+        },
+        {
+          "id": "ca",
+          "text": "カナダ"
+        },
+        {
+          "id": "pg",
+          "text": "パプアニューギニア"
+        },
+        {
+          "id": "zm",
+          "text": "ザンビア"
+        }
+      ],
+      "answerId": "ly",
+      "image": "flags/cards/ly.png"
+    },
+    {
+      "uid": "flags/li",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ch",
+          "text": "スイス"
+        },
+        {
+          "id": "br",
+          "text": "ブラジル"
+        },
+        {
+          "id": "li",
+          "text": "リヒテンシュタイン"
+        },
+        {
+          "id": "gr",
+          "text": "ギリシャ"
+        }
+      ],
+      "answerId": "li",
+      "image": "flags/cards/li.png"
+    },
+    {
+      "uid": "flags/lr",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "lr",
+          "text": "リベリア"
+        },
+        {
+          "id": "mv",
+          "text": "モルディブ"
+        },
+        {
+          "id": "sd",
+          "text": "スーダン"
+        },
+        {
+          "id": "pt",
+          "text": "ポルトガル"
+        }
+      ],
+      "answerId": "lr",
+      "image": "flags/cards/lr.png"
+    },
+    {
+      "uid": "flags/ro",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cf",
+          "text": "ちゅうおうアフリカきょうわこく"
+        },
+        {
+          "id": "kz",
+          "text": "カザフスタン"
+        },
+        {
+          "id": "ro",
+          "text": "ルーマニア"
+        },
+        {
+          "id": "la",
+          "text": "ラオス"
+        }
+      ],
+      "answerId": "ro",
+      "image": "flags/cards/ro.png"
+    },
+    {
+      "uid": "flags/lu",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "tj",
+          "text": "タジキスタン"
+        },
+        {
+          "id": "lu",
+          "text": "ルクセンブルク"
+        },
+        {
+          "id": "jo",
+          "text": "ヨルダン"
+        },
+        {
+          "id": "rs",
+          "text": "セルビア"
+        }
+      ],
+      "answerId": "lu",
+      "image": "flags/cards/lu.png"
+    },
+    {
+      "uid": "flags/rw",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "rw",
+          "text": "ルワンダ"
+        },
+        {
+          "id": "iq",
+          "text": "イラク"
+        },
+        {
+          "id": "gn",
+          "text": "ギニア"
+        },
+        {
+          "id": "fj",
+          "text": "フィジー"
+        }
+      ],
+      "answerId": "rw",
+      "image": "flags/cards/rw.png"
+    },
+    {
+      "uid": "flags/ls",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "cf",
+          "text": "ちゅうおうアフリカきょうわこく"
+        },
+        {
+          "id": "sv",
+          "text": "エルサルバドル"
+        },
+        {
+          "id": "no",
+          "text": "ノルウェー"
+        },
+        {
+          "id": "ls",
+          "text": "レソト"
+        }
+      ],
+      "answerId": "ls",
+      "image": "flags/cards/ls.png"
+    },
+    {
+      "uid": "flags/lb",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "kg",
+          "text": "キルギス"
+        },
+        {
+          "id": "hr",
+          "text": "クロアチア"
+        },
+        {
+          "id": "fr",
+          "text": "フランス"
+        },
+        {
+          "id": "lb",
+          "text": "レバノン"
+        }
+      ],
+      "answerId": "lb",
+      "image": "flags/cards/lb.png"
+    },
+    {
+      "uid": "flags/ru",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gt",
+          "text": "グアテマラ"
+        },
+        {
+          "id": "ru",
+          "text": "ロシア"
+        },
+        {
+          "id": "ma",
+          "text": "モロッコ"
+        },
+        {
+          "id": "bf",
+          "text": "ブルキナファソ"
+        }
+      ],
+      "answerId": "ru",
+      "image": "flags/cards/ru.png"
+    },
+    {
+      "uid": "flags/gq",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "gq",
+          "text": "せきどうギニア"
+        },
+        {
+          "id": "ch",
+          "text": "スイス"
+        },
+        {
+          "id": "at",
+          "text": "オーストリア"
+        },
+        {
+          "id": "kn",
+          "text": "セントクリストファー・ネイビス"
+        }
+      ],
+      "answerId": "gq",
+      "image": "flags/cards/gq.png"
+    },
+    {
+      "uid": "flags/cf",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "tz",
+          "text": "タンザニア"
+        },
+        {
+          "id": "gn",
+          "text": "ギニア"
+        },
+        {
+          "id": "es",
+          "text": "スペイン"
+        },
+        {
+          "id": "cf",
+          "text": "ちゅうおうアフリカきょうわこく"
+        }
+      ],
+      "answerId": "cf",
+      "image": "flags/cards/cf.png"
+    },
+    {
+      "uid": "flags/tl",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "hu",
+          "text": "ハンガリー"
+        },
+        {
+          "id": "nz",
+          "text": "ニュージーランド"
+        },
+        {
+          "id": "jo",
+          "text": "ヨルダン"
+        },
+        {
+          "id": "tl",
+          "text": "ひがしティモール"
+        }
+      ],
+      "answerId": "tl",
+      "image": "flags/cards/tl.png"
+    },
+    {
+      "uid": "flags/ss",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "ss",
+          "text": "みなみスーダン"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト"
+        },
+        {
+          "id": "uz",
+          "text": "ウズベキスタン"
+        },
+        {
+          "id": "np",
+          "text": "ネパール"
+        }
+      ],
+      "answerId": "ss",
+      "image": "flags/cards/ss.png"
+    },
+    {
+      "uid": "flags/mk",
+      "mode": "flags",
+      "text": "どこの くにの こっきかな？",
+      "choices": [
+        {
+          "id": "kh",
+          "text": "カンボジア"
+        },
+        {
+          "id": "eg",
+          "text": "エジプト"
+        },
+        {
+          "id": "mk",
+          "text": "きたマケドニア"
+        },
+        {
+          "id": "nr",
+          "text": "ナウル"
+        }
+      ],
+      "answerId": "mk",
+      "image": "flags/cards/mk.png"
+    }
+  ]
+}

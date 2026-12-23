@@ -1,0 +1,4460 @@
+{
+  "version": 1,
+  "mode": "seasons",
+  "stages": [
+    {
+      "level": 1,
+      "stage": 1,
+      "questions": [
+        "seasons/035",
+        "seasons/033",
+        "seasons/093",
+        "seasons/010",
+        "seasons/051",
+        "seasons/072",
+        "seasons/037"
+      ],
+      "extra": [
+        "seasons/037"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 2,
+      "questions": [
+        "seasons/060",
+        "seasons/001",
+        "seasons/100",
+        "seasons/085",
+        "seasons/089",
+        "seasons/041",
+        "seasons/012"
+      ],
+      "extra": [
+        "seasons/012"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 3,
+      "questions": [
+        "seasons/114",
+        "seasons/102",
+        "seasons/055",
+        "seasons/087",
+        "seasons/126",
+        "seasons/007",
+        "seasons/015"
+      ],
+      "extra": [
+        "seasons/015"
+      ]
+    },
+    {
+      "level": 1,
+      "stage": 4,
+      "questions": [
+        "seasons/079",
+        "seasons/004",
+        "seasons/029",
+        "seasons/084",
+        "seasons/080",
+        "seasons/040",
+        "seasons/049"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 1,
+      "questions": [
+        "seasons/047",
+        "seasons/027",
+        "seasons/006",
+        "seasons/094",
+        "seasons/122",
+        "seasons/113",
+        "seasons/061"
+      ],
+      "extra": [
+        "seasons/061"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 2,
+      "questions": [
+        "seasons/021",
+        "seasons/099",
+        "seasons/045",
+        "seasons/023",
+        "seasons/032",
+        "seasons/062",
+        "seasons/110"
+      ],
+      "extra": []
+    },
+    {
+      "level": 2,
+      "stage": 3,
+      "questions": [
+        "seasons/120",
+        "seasons/024",
+        "seasons/118",
+        "seasons/128",
+        "seasons/096",
+        "seasons/117",
+        "seasons/089"
+      ],
+      "extra": [
+        "seasons/089"
+      ]
+    },
+    {
+      "level": 2,
+      "stage": 4,
+      "questions": [
+        "seasons/058",
+        "seasons/028",
+        "seasons/067",
+        "seasons/064",
+        "seasons/115",
+        "seasons/116",
+        "seasons/074"
+      ],
+      "extra": []
+    },
+    {
+      "level": 3,
+      "stage": 1,
+      "questions": [
+        "seasons/008",
+        "seasons/119",
+        "seasons/038",
+        "seasons/081",
+        "seasons/057",
+        "seasons/020",
+        "seasons/028"
+      ],
+      "extra": [
+        "seasons/028"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 2,
+      "questions": [
+        "seasons/002",
+        "seasons/075",
+        "seasons/076",
+        "seasons/111",
+        "seasons/037",
+        "seasons/112",
+        "seasons/062"
+      ],
+      "extra": [
+        "seasons/062"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 3,
+      "questions": [
+        "seasons/036",
+        "seasons/073",
+        "seasons/012",
+        "seasons/098",
+        "seasons/107",
+        "seasons/069",
+        "seasons/109"
+      ],
+      "extra": [
+        "seasons/109"
+      ]
+    },
+    {
+      "level": 3,
+      "stage": 4,
+      "questions": [
+        "seasons/078",
+        "seasons/123",
+        "seasons/025",
+        "seasons/056",
+        "seasons/103",
+        "seasons/014",
+        "seasons/101"
+      ],
+      "extra": []
+    },
+    {
+      "level": 4,
+      "stage": 1,
+      "questions": [
+        "seasons/090",
+        "seasons/054",
+        "seasons/022",
+        "seasons/005",
+        "seasons/039",
+        "seasons/066",
+        "seasons/004"
+      ],
+      "extra": [
+        "seasons/004"
+      ]
+    },
+    {
+      "level": 4,
+      "stage": 2,
+      "questions": [
+        "seasons/044",
+        "seasons/070",
+        "seasons/082",
+        "seasons/046",
+        "seasons/091",
+        "seasons/092",
+        "seasons/105"
+      ],
+      "extra": []
+    },
+    {
+      "level": 4,
+      "stage": 3,
+      "questions": [
+        "seasons/097",
+        "seasons/015",
+        "seasons/106",
+        "seasons/031",
+        "seasons/071",
+        "seasons/013",
+        "seasons/006"
+      ],
+      "extra": [
+        "seasons/006"
+      ]
+    },
+    {
+      "level": 4,
+      "stage": 4,
+      "questions": [
+        "seasons/052",
+        "seasons/003",
+        "seasons/048",
+        "seasons/016",
+        "seasons/034",
+        "seasons/108",
+        "seasons/124"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 1,
+      "questions": [
+        "seasons/042",
+        "seasons/053",
+        "seasons/125",
+        "seasons/063",
+        "seasons/065",
+        "seasons/050",
+        "seasons/064"
+      ],
+      "extra": [
+        "seasons/064"
+      ]
+    },
+    {
+      "level": 5,
+      "stage": 2,
+      "questions": [
+        "seasons/104",
+        "seasons/030",
+        "seasons/083",
+        "seasons/059",
+        "seasons/017",
+        "seasons/068",
+        "seasons/095"
+      ],
+      "extra": []
+    },
+    {
+      "level": 5,
+      "stage": 3,
+      "questions": [
+        "seasons/018",
+        "seasons/026",
+        "seasons/088",
+        "seasons/061",
+        "seasons/077",
+        "seasons/011",
+        "seasons/089"
+      ],
+      "extra": [
+        "seasons/089"
+      ]
+    },
+    {
+      "level": 5,
+      "stage": 4,
+      "questions": [
+        "seasons/019",
+        "seasons/009",
+        "seasons/086",
+        "seasons/043",
+        "seasons/109",
+        "seasons/121",
+        "seasons/127"
+      ],
+      "extra": []
+    }
+  ],
+  "questions": [
+    {
+      "uid": "seasons/001",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 319,
+        "h": 316
+      },
+      "label": "たけのこ（皮つきと断面）"
+    },
+    {
+      "uid": "seasons/002",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 319,
+        "y": 0,
+        "w": 316,
+        "h": 316
+      },
+      "label": "桜もち"
+    },
+    {
+      "uid": "seasons/003",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 635,
+        "y": 0,
+        "w": 292,
+        "h": 316
+      },
+      "label": "三色花見だんご"
+    },
+    {
+      "uid": "seasons/004",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 927,
+        "y": 0,
+        "w": 327,
+        "h": 316
+      },
+      "label": "かしわ餅"
+    },
+    {
+      "uid": "seasons/005",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 0,
+        "y": 316,
+        "w": 306,
+        "h": 317
+      },
+      "label": "ひな人形の男女一対"
+    },
+    {
+      "uid": "seasons/006",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 306,
+        "y": 316,
+        "w": 322,
+        "h": 317
+      },
+      "label": "桜の下でお花見する親子"
+    },
+    {
+      "uid": "seasons/007",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 628,
+        "y": 316,
+        "w": 313,
+        "h": 317
+      },
+      "label": "桜の下で入学式のランドセル姿の子"
+    },
+    {
+      "uid": "seasons/008",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 941,
+        "y": 316,
+        "w": 313,
+        "h": 317
+      },
+      "label": "こいのぼりの竿"
+    },
+    {
+      "uid": "seasons/009",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 0,
+        "y": 633,
+        "w": 314,
+        "h": 307
+      },
+      "label": "桜の花の枝"
+    },
+    {
+      "uid": "seasons/010",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 314,
+        "y": 633,
+        "w": 310,
+        "h": 307
+      },
+      "label": "赤黄のチューリップ"
+    },
+    {
+      "uid": "seasons/011",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 624,
+        "y": 633,
+        "w": 319,
+        "h": 307
+      },
+      "label": "黄色いたんぽぽと白い綿毛"
+    },
+    {
+      "uid": "seasons/012",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 943,
+        "y": 633,
+        "w": 311,
+        "h": 307
+      },
+      "label": "つくし"
+    },
+    {
+      "uid": "seasons/013",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 0,
+        "y": 940,
+        "w": 295,
+        "h": 314
+      },
+      "label": "菜の花にとまる白い蝶"
+    },
+    {
+      "uid": "seasons/014",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 295,
+        "y": 940,
+        "w": 330,
+        "h": 314
+      },
+      "label": "巣のひなに餌を運ぶツバメ"
+    },
+    {
+      "uid": "seasons/015",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 625,
+        "y": 940,
+        "w": 313,
+        "h": 314
+      },
+      "label": "葉に乗ったてんとう虫"
+    },
+    {
+      "uid": "seasons/016",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring1.png",
+      "rect": {
+        "x": 938,
+        "y": 940,
+        "w": 316,
+        "h": 314
+      },
+      "label": "水中のおたまじゃくし"
+    },
+    {
+      "uid": "seasons/017",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 307,
+        "h": 312
+      },
+      "label": "いちごの実と花"
+    },
+    {
+      "uid": "seasons/018",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 307,
+        "y": 0,
+        "w": 316,
+        "h": 312
+      },
+      "label": "さや入りグリーンピース"
+    },
+    {
+      "uid": "seasons/019",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 623,
+        "y": 0,
+        "w": 312,
+        "h": 312
+      },
+      "label": "そら豆の開いたさや"
+    },
+    {
+      "uid": "seasons/020",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 935,
+        "y": 0,
+        "w": 319,
+        "h": 312
+      },
+      "label": "ひし餅"
+    },
+    {
+      "uid": "seasons/021",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 0,
+        "y": 312,
+        "w": 311,
+        "h": 323
+      },
+      "label": "桜が舞う卒園式で証書の筒を抱く園児"
+    },
+    {
+      "uid": "seasons/022",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 311,
+        "y": 312,
+        "w": 310,
+        "h": 323
+      },
+      "label": "端午の節句の飾り兜"
+    },
+    {
+      "uid": "seasons/023",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 621,
+        "y": 312,
+        "w": 317,
+        "h": 323
+      },
+      "label": "いちご狩りの女の子"
+    },
+    {
+      "uid": "seasons/024",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 938,
+        "y": 312,
+        "w": 316,
+        "h": 323
+      },
+      "label": "水田で田植えする人"
+    },
+    {
+      "uid": "seasons/025",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 0,
+        "y": 635,
+        "w": 315,
+        "h": 308
+      },
+      "label": "紫の藤の花房"
+    },
+    {
+      "uid": "seasons/026",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 315,
+        "y": 635,
+        "w": 298,
+        "h": 308
+      },
+      "label": "すずらん"
+    },
+    {
+      "uid": "seasons/027",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 613,
+        "y": 635,
+        "w": 324,
+        "h": 308
+      },
+      "label": "ピンクの芝桜の小さな群落"
+    },
+    {
+      "uid": "seasons/028",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 937,
+        "y": 635,
+        "w": 317,
+        "h": 308
+      },
+      "label": "紫のすみれ"
+    },
+    {
+      "uid": "seasons/029",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 0,
+        "y": 943,
+        "w": 306,
+        "h": 311
+      },
+      "label": "花の蜜を集めるミツバチ"
+    },
+    {
+      "uid": "seasons/030",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 306,
+        "y": 943,
+        "w": 325,
+        "h": 311
+      },
+      "label": "桃の花の枝にとまるメジロ"
+    },
+    {
+      "uid": "seasons/031",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 631,
+        "y": 943,
+        "w": 292,
+        "h": 311
+      },
+      "label": "土から出る双葉"
+    },
+    {
+      "uid": "seasons/032",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "1",
+      "image": "seasons/spring2.png",
+      "rect": {
+        "x": 923,
+        "y": 943,
+        "w": 331,
+        "h": 311
+      },
+      "label": "白いモンシロチョウの幼虫が春キャベツを食べる"
+    },
+    {
+      "uid": "seasons/033",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 321,
+        "h": 319
+      },
+      "label": "すいかの三角切り"
+    },
+    {
+      "uid": "seasons/034",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 321,
+        "y": 0,
+        "w": 292,
+        "h": 319
+      },
+      "label": "いちごシロップのかき氷"
+    },
+    {
+      "uid": "seasons/035",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 613,
+        "y": 0,
+        "w": 341,
+        "h": 319
+      },
+      "label": "そうめんと氷とつゆ"
+    },
+    {
+      "uid": "seasons/036",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 954,
+        "y": 0,
+        "w": 300,
+        "h": 319
+      },
+      "label": "皮をむいたとうもろこし"
+    },
+    {
+      "uid": "seasons/037",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 0,
+        "y": 319,
+        "w": 318,
+        "h": 312
+      },
+      "label": "小さな夜空に打ち上げ花火"
+    },
+    {
+      "uid": "seasons/038",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 318,
+        "y": 319,
+        "w": 306,
+        "h": 312
+      },
+      "label": "七夕の短冊を飾った笹"
+    },
+    {
+      "uid": "seasons/039",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 624,
+        "y": 319,
+        "w": 309,
+        "h": 312
+      },
+      "label": "浴衣の子が金魚すくい"
+    },
+    {
+      "uid": "seasons/040",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 933,
+        "y": 319,
+        "w": 321,
+        "h": 312
+      },
+      "label": "浮き輪で海水浴する子"
+    },
+    {
+      "uid": "seasons/041",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 0,
+        "y": 631,
+        "w": 312,
+        "h": 308
+      },
+      "label": "ひまわり"
+    },
+    {
+      "uid": "seasons/042",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 312,
+        "y": 631,
+        "w": 298,
+        "h": 308
+      },
+      "label": "青い朝顔"
+    },
+    {
+      "uid": "seasons/043",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 610,
+        "y": 631,
+        "w": 322,
+        "h": 308
+      },
+      "label": "ピンクの蓮の花と葉"
+    },
+    {
+      "uid": "seasons/044",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 932,
+        "y": 631,
+        "w": 322,
+        "h": 308
+      },
+      "label": "紫陽花"
+    },
+    {
+      "uid": "seasons/045",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 0,
+        "y": 939,
+        "w": 318,
+        "h": 315
+      },
+      "label": "カブトムシの雄"
+    },
+    {
+      "uid": "seasons/046",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 318,
+        "y": 939,
+        "w": 321,
+        "h": 315
+      },
+      "label": "木の幹で鳴くセミ"
+    },
+    {
+      "uid": "seasons/047",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 639,
+        "y": 939,
+        "w": 254,
+        "h": 315
+      },
+      "label": "ガラスの風鈴"
+    },
+    {
+      "uid": "seasons/048",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer1.png",
+      "rect": {
+        "x": 893,
+        "y": 939,
+        "w": 361,
+        "h": 315
+      },
+      "label": "もくもくと白い入道雲と青空と海"
+    },
+    {
+      "uid": "seasons/049",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 317,
+        "h": 314
+      },
+      "label": "枝豆"
+    },
+    {
+      "uid": "seasons/050",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 317,
+        "y": 0,
+        "w": 309,
+        "h": 314
+      },
+      "label": "真っ赤なトマト"
+    },
+    {
+      "uid": "seasons/051",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 626,
+        "y": 0,
+        "w": 314,
+        "h": 314
+      },
+      "label": "紫のなす"
+    },
+    {
+      "uid": "seasons/052",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 940,
+        "y": 0,
+        "w": 314,
+        "h": 314
+      },
+      "label": "ソーダ味のアイスキャンディー"
+    },
+    {
+      "uid": "seasons/053",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 0,
+        "y": 314,
+        "w": 306,
+        "h": 319
+      },
+      "label": "スイカ割りの子"
+    },
+    {
+      "uid": "seasons/054",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 306,
+        "y": 314,
+        "w": 323,
+        "h": 319
+      },
+      "label": "盆踊りのやぐらと踊る浴衣の人"
+    },
+    {
+      "uid": "seasons/055",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 629,
+        "y": 314,
+        "w": 315,
+        "h": 319
+      },
+      "label": "屋外プールで泳ぐ水泳帽の子"
+    },
+    {
+      "uid": "seasons/056",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 944,
+        "y": 314,
+        "w": 310,
+        "h": 319
+      },
+      "label": "手持ち花火をする浴衣の子"
+    },
+    {
+      "uid": "seasons/057",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 0,
+        "y": 633,
+        "w": 312,
+        "h": 306
+      },
+      "label": "黄色い花付ききゅうり"
+    },
+    {
+      "uid": "seasons/058",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 312,
+        "y": 633,
+        "w": 296,
+        "h": 306
+      },
+      "label": "赤いハイビスカス"
+    },
+    {
+      "uid": "seasons/059",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 608,
+        "y": 633,
+        "w": 331,
+        "h": 306
+      },
+      "label": "ピンクの百日紅の花房"
+    },
+    {
+      "uid": "seasons/060",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 939,
+        "y": 633,
+        "w": 315,
+        "h": 306
+      },
+      "label": "ゴーヤのつると実"
+    },
+    {
+      "uid": "seasons/061",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 0,
+        "y": 939,
+        "w": 316,
+        "h": 315
+      },
+      "label": "クワガタの雄"
+    },
+    {
+      "uid": "seasons/062",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 316,
+        "y": 939,
+        "w": 278,
+        "h": 315
+      },
+      "label": "蚊取り線香の渦と煙"
+    },
+    {
+      "uid": "seasons/063",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 594,
+        "y": 939,
+        "w": 339,
+        "h": 315
+      },
+      "label": "麦わら帽子と虫取り網"
+    },
+    {
+      "uid": "seasons/064",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "2",
+      "image": "seasons/summer2.png",
+      "rect": {
+        "x": 933,
+        "y": 939,
+        "w": 321,
+        "h": 315
+      },
+      "label": "ビーチパラソルとビーチボール"
+    },
+    {
+      "uid": "seasons/065",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 326
+      },
+      "label": "いがに入った栗"
+    },
+    {
+      "uid": "seasons/066",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 322,
+        "y": 0,
+        "w": 307,
+        "h": 326
+      },
+      "label": "柿"
+    },
+    {
+      "uid": "seasons/067",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 629,
+        "y": 0,
+        "w": 297,
+        "h": 326
+      },
+      "label": "紫のぶどうの房"
+    },
+    {
+      "uid": "seasons/068",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 926,
+        "y": 0,
+        "w": 328,
+        "h": 326
+      },
+      "label": "割った焼きいも"
+    },
+    {
+      "uid": "seasons/069",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 0,
+        "y": 326,
+        "w": 326,
+        "h": 327
+      },
+      "label": "十五夜のお月見団子と満月とススキ"
+    },
+    {
+      "uid": "seasons/070",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 326,
+        "y": 326,
+        "w": 281,
+        "h": 327
+      },
+      "label": "ハロウィンのジャックオランタン"
+    },
+    {
+      "uid": "seasons/071",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 607,
+        "y": 326,
+        "w": 321,
+        "h": 327
+      },
+      "label": "芋掘りをする子"
+    },
+    {
+      "uid": "seasons/072",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 928,
+        "y": 326,
+        "w": 326,
+        "h": 327
+      },
+      "label": "鎌で稲刈りをする人"
+    },
+    {
+      "uid": "seasons/073",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 0,
+        "y": 653,
+        "w": 318,
+        "h": 296
+      },
+      "label": "赤いもみじの枝"
+    },
+    {
+      "uid": "seasons/074",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 318,
+        "y": 653,
+        "w": 302,
+        "h": 296
+      },
+      "label": "黄金色のイチョウの葉"
+    },
+    {
+      "uid": "seasons/075",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 620,
+        "y": 653,
+        "w": 315,
+        "h": 296
+      },
+      "label": "ピンクのコスモス"
+    },
+    {
+      "uid": "seasons/076",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 935,
+        "y": 653,
+        "w": 319,
+        "h": 296
+      },
+      "label": "金色に実り垂れる稲穂"
+    },
+    {
+      "uid": "seasons/077",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 0,
+        "y": 949,
+        "w": 302,
+        "h": 305
+      },
+      "label": "どんぐり"
+    },
+    {
+      "uid": "seasons/078",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 302,
+        "y": 949,
+        "w": 319,
+        "h": 305,
+        "polygon": [
+          [
+            302,
+            949
+          ],
+          [
+            621,
+            949
+          ],
+          [
+            621,
+            1106
+          ],
+          [
+            574,
+            1151
+          ],
+          [
+            566,
+            1254
+          ],
+          [
+            302,
+            1254
+          ]
+        ]
+      },
+      "label": "赤とんぼ"
+    },
+    {
+      "uid": "seasons/079",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 566,
+        "y": 949,
+        "w": 380,
+        "h": 305,
+        "polygon": [
+          [
+            621,
+            949
+          ],
+          [
+            621,
+            1106
+          ],
+          [
+            574,
+            1151
+          ],
+          [
+            566,
+            1254
+          ],
+          [
+            946,
+            1254
+          ],
+          [
+            946,
+            949
+          ]
+        ]
+      },
+      "label": "落ち葉の山と熊手"
+    },
+    {
+      "uid": "seasons/080",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn1.png",
+      "rect": {
+        "x": 946,
+        "y": 949,
+        "w": 308,
+        "h": 305
+      },
+      "label": "ススキの穂"
+    },
+    {
+      "uid": "seasons/081",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 314,
+        "h": 309
+      },
+      "label": "さんまの塩焼きとすだち"
+    },
+    {
+      "uid": "seasons/082",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 314,
+        "y": 0,
+        "w": 304,
+        "h": 309
+      },
+      "label": "和梨の実と断面"
+    },
+    {
+      "uid": "seasons/083",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 618,
+        "y": 0,
+        "w": 318,
+        "h": 309
+      },
+      "label": "松茸"
+    },
+    {
+      "uid": "seasons/084",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 936,
+        "y": 0,
+        "w": 318,
+        "h": 309
+      },
+      "label": "赤いりんごと断面"
+    },
+    {
+      "uid": "seasons/085",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 0,
+        "y": 309,
+        "w": 314,
+        "h": 322
+      },
+      "label": "紅葉の山で紅葉狩りをする親子"
+    },
+    {
+      "uid": "seasons/086",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 314,
+        "y": 309,
+        "w": 316,
+        "h": 322
+      },
+      "label": "ぶどう狩りをする子"
+    },
+    {
+      "uid": "seasons/087",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 630,
+        "y": 309,
+        "w": 293,
+        "h": 322
+      },
+      "label": "七五三の晴れ着で千歳飴の無地の長袋を持つ男女児"
+    },
+    {
+      "uid": "seasons/088",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 923,
+        "y": 309,
+        "w": 331,
+        "h": 322
+      },
+      "label": "赤白帽で運動会のリレーと万国旗と紅葉"
+    },
+    {
+      "uid": "seasons/089",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 0,
+        "y": 631,
+        "w": 315,
+        "h": 308
+      },
+      "label": "赤い彼岸花"
+    },
+    {
+      "uid": "seasons/090",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 315,
+        "y": 631,
+        "w": 313,
+        "h": 308
+      },
+      "label": "オレンジの金木犀の花の枝"
+    },
+    {
+      "uid": "seasons/091",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 628,
+        "y": 631,
+        "w": 304,
+        "h": 308
+      },
+      "label": "黄色い菊の花"
+    },
+    {
+      "uid": "seasons/092",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 932,
+        "y": 631,
+        "w": 322,
+        "h": 308
+      },
+      "label": "赤い実のカラスウリのつる"
+    },
+    {
+      "uid": "seasons/093",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 0,
+        "y": 939,
+        "w": 310,
+        "h": 315
+      },
+      "label": "月夜に鳴く黒い鈴虫"
+    },
+    {
+      "uid": "seasons/094",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 310,
+        "y": 939,
+        "w": 308,
+        "h": 315
+      },
+      "label": "枝の蓑虫と枯葉"
+    },
+    {
+      "uid": "seasons/095",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 618,
+        "y": 939,
+        "w": 319,
+        "h": 315
+      },
+      "label": "軒先に連なる干し柿"
+    },
+    {
+      "uid": "seasons/096",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "3",
+      "image": "seasons/autumn2.png",
+      "rect": {
+        "x": 937,
+        "y": 939,
+        "w": 317,
+        "h": 315
+      },
+      "label": "赤や黄色の落ち葉の中で木の実を集めるリス"
+    },
+    {
+      "uid": "seasons/097",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 302,
+        "h": 323
+      },
+      "label": "みかん"
+    },
+    {
+      "uid": "seasons/098",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 302,
+        "y": 0,
+        "w": 326,
+        "h": 323
+      },
+      "label": "湯気の立つ寄せ鍋"
+    },
+    {
+      "uid": "seasons/099",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 628,
+        "y": 0,
+        "w": 309,
+        "h": 323
+      },
+      "label": "おでん"
+    },
+    {
+      "uid": "seasons/100",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 937,
+        "y": 0,
+        "w": 317,
+        "h": 323
+      },
+      "label": "お雑煮"
+    },
+    {
+      "uid": "seasons/101",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 0,
+        "y": 323,
+        "w": 313,
+        "h": 313
+      },
+      "label": "飾り付けたクリスマスツリー"
+    },
+    {
+      "uid": "seasons/102",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 313,
+        "y": 323,
+        "w": 286,
+        "h": 313
+      },
+      "label": "お正月の門松"
+    },
+    {
+      "uid": "seasons/103",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 599,
+        "y": 323,
+        "w": 343,
+        "h": 313
+      },
+      "label": "節分の赤鬼のお面と豆の升"
+    },
+    {
+      "uid": "seasons/104",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 942,
+        "y": 323,
+        "w": 312,
+        "h": 313
+      },
+      "label": "雪の上でスキーをする子"
+    },
+    {
+      "uid": "seasons/105",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 0,
+        "y": 636,
+        "w": 305,
+        "h": 294
+      },
+      "label": "雪をかぶった赤い椿"
+    },
+    {
+      "uid": "seasons/106",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 305,
+        "y": 636,
+        "w": 314,
+        "h": 294
+      },
+      "label": "赤い実の南天に雪"
+    },
+    {
+      "uid": "seasons/107",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 619,
+        "y": 636,
+        "w": 307,
+        "h": 294
+      },
+      "label": "白い水仙"
+    },
+    {
+      "uid": "seasons/108",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 926,
+        "y": 636,
+        "w": 328,
+        "h": 294
+      },
+      "label": "赤いポインセチアの鉢植え"
+    },
+    {
+      "uid": "seasons/109",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 0,
+        "y": 930,
+        "w": 316,
+        "h": 324
+      },
+      "label": "雪だるま"
+    },
+    {
+      "uid": "seasons/110",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 316,
+        "y": 930,
+        "w": 298,
+        "h": 324
+      },
+      "label": "氷の結晶"
+    },
+    {
+      "uid": "seasons/111",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 614,
+        "y": 930,
+        "w": 300,
+        "h": 324
+      },
+      "label": "屋根から下がるつらら"
+    },
+    {
+      "uid": "seasons/112",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter1.png",
+      "rect": {
+        "x": 914,
+        "y": 930,
+        "w": 340,
+        "h": 324
+      },
+      "label": "こたつとみかん"
+    },
+    {
+      "uid": "seasons/113",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 316,
+        "h": 316
+      },
+      "label": "鏡餅"
+    },
+    {
+      "uid": "seasons/114",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 316,
+        "y": 0,
+        "w": 307,
+        "h": 316
+      },
+      "label": "重箱のおせち料理"
+    },
+    {
+      "uid": "seasons/115",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 623,
+        "y": 0,
+        "w": 317,
+        "h": 316
+      },
+      "label": "焼き網の上で膨らむ角餅"
+    },
+    {
+      "uid": "seasons/116",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 940,
+        "y": 0,
+        "w": 314,
+        "h": 316
+      },
+      "label": "湯気の立つぜんざいと焼き餅"
+    },
+    {
+      "uid": "seasons/117",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 0,
+        "y": 316,
+        "w": 304,
+        "h": 322
+      },
+      "label": "プレゼント袋を背負うサンタクロース"
+    },
+    {
+      "uid": "seasons/118",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 304,
+        "y": 316,
+        "w": 332,
+        "h": 322
+      },
+      "label": "雪合戦する子供ふたり"
+    },
+    {
+      "uid": "seasons/119",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 636,
+        "y": 316,
+        "w": 298,
+        "h": 322
+      },
+      "label": "臼と杵で餅つきする人"
+    },
+    {
+      "uid": "seasons/120",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 934,
+        "y": 316,
+        "w": 320,
+        "h": 322
+      },
+      "label": "柚子が浮かぶ湯気の立つ木のお風呂"
+    },
+    {
+      "uid": "seasons/121",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 0,
+        "y": 638,
+        "w": 311,
+        "h": 290
+      },
+      "label": "雪をかぶった葉のない木"
+    },
+    {
+      "uid": "seasons/122",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 311,
+        "y": 638,
+        "w": 316,
+        "h": 290
+      },
+      "label": "霜柱で持ち上がる土"
+    },
+    {
+      "uid": "seasons/123",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 627,
+        "y": 638,
+        "w": 310,
+        "h": 290
+      },
+      "label": "雪をかぶった赤い実の西洋ヒイラギ"
+    },
+    {
+      "uid": "seasons/124",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 937,
+        "y": 638,
+        "w": 317,
+        "h": 290
+      },
+      "label": "雪の中から咲く黄色い福寿草"
+    },
+    {
+      "uid": "seasons/125",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 0,
+        "y": 928,
+        "w": 306,
+        "h": 326
+      },
+      "label": "毛糸の手袋とマフラー"
+    },
+    {
+      "uid": "seasons/126",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 306,
+        "y": 928,
+        "w": 321,
+        "h": 326
+      },
+      "label": "雪のかまくら"
+    },
+    {
+      "uid": "seasons/127",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 627,
+        "y": 928,
+        "w": 302,
+        "h": 326
+      },
+      "label": "氷の上でスケートする子"
+    },
+    {
+      "uid": "seasons/128",
+      "mode": "seasons",
+      "text": "どの きせつかな？",
+      "choices": [
+        {
+          "id": "1",
+          "text": "はる"
+        },
+        {
+          "id": "2",
+          "text": "なつ"
+        },
+        {
+          "id": "3",
+          "text": "あき"
+        },
+        {
+          "id": "4",
+          "text": "ふゆ"
+        }
+      ],
+      "answerId": "4",
+      "image": "seasons/winter2.png",
+      "rect": {
+        "x": 929,
+        "y": 928,
+        "w": 325,
+        "h": 326
+      },
+      "label": "雪の坂をそりで滑る子"
+    }
+  ]
+}
