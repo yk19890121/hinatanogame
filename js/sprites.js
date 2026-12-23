@@ -49,7 +49,7 @@ const Sprites = (() => {
         res(true);
       };
       img.onerror = () => res(false);
-      img.src = m.src;
+      img.src = m.src + (key === 'hero' ? '?v=red-band-1' : '');
     });
   }
 
