@@ -34,16 +34,13 @@ const Game = {
   get adult() { return this.playMode === 'adult'; },
   get lesson() { return Learn.modes[this.playMode]; },
   lessonRecords: new Map(),
+  daily: null,
   get kokugo() { return this.playMode === 'kokugo'; }, // こくごモード（物語を よんで 3択。ルールは さんすうモードと おなじ）
 
   init() {
     this.canvas = document.getElementById('game');
     this.ctx = this.canvas.getContext('2d', { alpha: false });
-    this.settings = Object.assign({ voice: true, music: true, sfx: true, hint: true }, Store.get('settings', {}));
-    delete this.settings.maxNum; // ふるい「5まで/10まで/18まで」は むずかしさ に とうごう（つかわない）
-    this.levelNo = clamp(Number(Store.get('level', 1)) || 1, 1, this.maxLevel());
-    this.progress = this.loadProgress();
-    this.applySettings();
+    this.loadPlayer();
     this.vignette = Render.edgeCanvas('rgba(10,0,30,0)', 'rgba(10,0,30,0.42)');
     this.powerEdge = Render.edgeCanvas('rgba(255,200,60,0)', 'rgba(255,190,40,0.9)');
     this.resize();
@@ -99,6 +96,16 @@ const Game = {
     requestAnimationFrame((n) => this.loop(n));
   },
 
+  loadPlayer() {
+    this.progressAdult = this.progressKokugo = null;
+    this.lessonRecords.clear();
+    this.setPlayMode('normal');
+    this.settings = Object.assign({ voice: true, music: true, sfx: true, hint: true }, Players.get('settings', {}));
+    delete this.settings.maxNum; // ふるい「5まで/10まで/18まで」は むずかしさ に とうごう（つかわない）
+    this.progress = this.loadProgress();
+    this.applySettings();
+  },
+
   applySettings() {
     const s = this.settings;
     for (const k of ['voice', 'music', 'sfx']) {
@@ -109,9 +116,9 @@ const Game = {
 
   // せいせき: 「むずかしさ-ステージ」ごとに ★を ほぞん（ふるい かたちは バックアップして うつさない）
   loadProgress() {
-    const old = Store.get('progress', null);
-    if (old && Store.get('progress_v1_backup', null) == null) Store.set('progress_v1_backup', old);
-    const p = Store.get('progress2', null);
+    const old = Players.get('progress', null);
+    if (old && Players.get('progress_v1_backup', null) == null) Players.set('progress_v1_backup', old);
+    const p = Players.get('progress2', null);
     return p && p.stars && typeof p.stars === 'object' && !Array.isArray(p.stars) ? p : { v: 2, stars: {} };
   },
   starKey(lv, stage) { return `${lv}-${stage + 1}`; },
@@ -123,7 +130,7 @@ const Game = {
     if (this.lesson) {
       const key = this.recordKey();
       if (!this.lessonRecords.has(key)) {
-        const r = Store.get(key, null);
+        const r = Players.get(key, null);
         this.lessonRecords.set(key, r && r.stars && typeof r.stars === 'object' && !Array.isArray(r.stars) ? r : { v: 1, stars: {} });
       }
       return this.lessonRecords.get(key);
@@ -131,7 +138,7 @@ const Game = {
     if (!this.adult && !this.kokugo) return this.progress;
     const k = this.recordKey(), slot = this.adult ? 'progressAdult' : 'progressKokugo';
     if (!this[slot]) {
-      const pa = Store.get(k, null);
+      const pa = Players.get(k, null);
       this[slot] = pa && pa.stars && typeof pa.stars === 'object' && !Array.isArray(pa.stars) ? pa : { v: 1, stars: {}, best: {} };
     }
     return this[slot];
@@ -143,17 +150,17 @@ const Game = {
   setPlayMode(m) {
     this.playMode = Object.hasOwn(Learn.modes, m) || ['adult', 'kokugo'].includes(m) ? m : 'normal';
     // オトナに レベル6〜8は ない（おぼえている 通常の レベルは そのまま）
-    this.levelNo = clamp(Number(Store.get(this.lesson ? 'levelLearn_' + m : 'level', 1)) || 1, 1, this.maxLevel());
+    this.levelNo = clamp(Number(Players.get(this.lesson ? 'levelLearn_' + m : 'level', 1)) || 1, 1, this.maxLevel());
   },
 
   setLevel(n) {
     this.levelNo = clamp(n, 1, this.maxLevel());
-    Store.set(this.lesson ? 'levelLearn_' + this.playMode : 'level', this.levelNo);
+    Players.set(this.lesson ? 'levelLearn_' + this.playMode : 'level', this.levelNo);
   },
 
   setSetting(k, v) {
     this.settings[k] = v;
-    Store.set('settings', this.settings);
+    Players.set('settings', this.settings);
     this.applySettings();
     if (k === 'hint') UI.setHint(v);
   },
@@ -299,6 +306,7 @@ const Game = {
       return this.loadLesson(i);
     }
     if (!this.kokugo) return this.startStage(i);
+    if (this.daily) return this.loadLesson(i);
     const lv = this.levelNo, r = Kokugo.get(lv, i + 1);
     if (!r) { // まだ よみこみ中: おわったら もういちど（ステージえらびに いる とき だけ）
       Kokugo.load(lv, i + 1).then(() => setTimeout(() => { if (this.mode === 'demo' && this.kokugo && this.levelNo === lv && UI.onScreen('select')) this.enterStage(i); }, 0));
@@ -309,6 +317,10 @@ const Game = {
       UI.banner(r.status === 'error' ? 'データに もんだいが あります' : 'じゅんびちゅう', r.status === 'error' ? 'くわしくは コンソールを みてね' : 'この ものがたりは まだ ないよ');
       return;
     }
+    this.openStory(i, r.data);
+  },
+
+  openStory(i, story) {
     Sound.init();
     MediaAudio.unlock();
     if (this.mode !== 'demo') this.startDemo();
@@ -316,7 +328,7 @@ const Game = {
     Sound.suspend(false);
     this.stageIdx = i;
     MediaAudio.BGM.play('read'); // よむ 画面 専用の 曲（ページを めくっても あたまに もどさない・ループ）
-    UI.showReading(r.data, this.levelNo, i);
+    UI.showReading(story, this.levelNo, i);
   },
 
   cancelLesson() {
@@ -325,7 +337,10 @@ const Game = {
   },
 
   async loadLesson(i) {
-    if (this.mode !== 'demo') this.toSelect();
+    if (this.mode !== 'demo') {
+      this.startDemo();
+      Sound.suspend(false);
+    }
     this.cancelLesson();
     const request = this.lessonRequest = new AbortController();
     this.lessonIndex = i;
@@ -338,7 +353,13 @@ const Game = {
     }, 30000);
     let stage;
     try {
-      stage = await Learn.load(this.playMode, this.levelNo, i, request.signal);
+      if (this.kokugo) {
+        const story = await Kokugo.load(this.levelNo, i+1, true);
+        if (story.status !== 'ok') throw Error('story: ' + story.status);
+        stage = story.data;
+      } else {
+        stage = await Learn.load(this.playMode, this.levelNo, i, request.signal);
+      }
       if (request.signal.aborted) return;
     } catch (error) {
       if (request === this.lessonRequest) {
@@ -349,7 +370,9 @@ const Game = {
     } finally {
       clearTimeout(timer);
     }
-    if (request === this.lessonRequest && UI.onScreen('load')) this.startStage(i, stage);
+    if (request !== this.lessonRequest || !UI.onScreen('load')) return;
+    if (this.kokugo) this.openStory(i, stage);
+    else this.startStage(i, stage);
   },
 
   startStage(i, lessonStage) {
@@ -839,6 +862,7 @@ const Game = {
       this.stats.first++;
       this.stats.correct++;
     }
+    Players.answer(this, g.log.solved);
     MediaAudio.Sfx.play(g.log.solved ? 'quizCorrect' : 'quizWrong');
     LearnUI.feedback(this.lessonStage, g.log);
   },
@@ -908,7 +932,10 @@ const Game = {
     this.answering = true;
     this.stats.total++;
     this.stats.correct++;
-    if (g.firstTry) this.stats.first++;
+    if (g.firstTry) {
+      this.stats.first++;
+      Players.answer(this, true);
+    }
     g.log.solved = true;
     b.state = 'gone';
     if (!b.hidden) { // こくごは ブロックが ないので はじける えんしゅつも なし（ヒーローの 紙ふぶきは ある）
@@ -1120,6 +1147,7 @@ const Game = {
 
   wrong(b) {
     const g = b.gate;
+    if (g.firstTry) Players.answer(this, false);
     g.firstTry = false;
     g.log.miss = true; // さいしょの こたえで まちがえた（あとで せいかいしても「× → ○」）
     b.state = 'wrong';
@@ -1268,7 +1296,8 @@ const Game = {
       rec.best = rec.best || {};
       rec.best[key] = Math.max(rec.best[key] || 0, left); // のこり じかんの さいこう
     }
-    Store.set(this.recordKey(), rec); // モードごとに べつの きろく
+    Players.finish(this);
+    Players.set(this.recordKey(), rec); // モードごとに べつの きろく
     this.after(2.8, () => {
       this.mode = 'clear';
       UI.hud(false);

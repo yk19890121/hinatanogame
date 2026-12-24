@@ -75,8 +75,9 @@ const Kokugo = (() => {
   }
 
   // { status: 'ok' | 'wait'（じゅんびちゅう）| 'error' | 'missing', data, errors }
-  function load(lv, st) {
+  function load(lv, st, retry = false) {
     const key = `${lv}-${st}`;
+    if (retry && peek[key] && peek[key].status !== 'ok') { delete cache[key]; delete peek[key]; }
     if (cache[key]) return cache[key];
     const name = file(lv, st);
     cache[key] = (typeof fetch === 'function' ? fetch(name, { cache: 'no-cache' }) : Promise.reject(new Error('fetch なし')))
@@ -94,13 +95,14 @@ const Kokugo = (() => {
         console.warn(`[こくご] ${name} を よみこめません（${e.message}）`);
         return { status: 'missing', data: null, errors: [`${name}: よみこめません（${e.message}）`] };
       });
+    cache[key].then(r => { peek[key] = r; });
     return cache[key];
   }
   // テスト・ステージえらび用: よみおわっている ものだけ すぐ かえす
   const peek = {};
   function get(lv, st) {
     const key = `${lv}-${st}`;
-    if (!peek[key]) load(lv, st).then((r) => { peek[key] = r; });
+    if (!peek[key]) load(lv, st);
     return peek[key] || null;
   }
   function set(lv, st, d) { // テスト用: データを じかに いれる

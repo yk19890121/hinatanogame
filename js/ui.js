@@ -21,7 +21,9 @@ const UI = (() => {
 
   function init(g) {
     game = g;
-    for (const k of ['title', 'select', 'settings', 'pause', 'clear', 'over', 'read', 'learn', 'load']) screens[k] = $('scr' + k[0].toUpperCase() + k.slice(1));
+    for (const k of ['title', 'select', 'settings', 'pause', 'clear', 'over', 'read', 'learn', 'load', 'family']) screens[k] = $('scr' + k[0].toUpperCase() + k.slice(1));
+    Family.init(game, syncMode, syncSettings, () => openSettings('family'));
+    click('btnHome', Family.home);
     let titleMode;
     click('btnLearn', () => {
       titleMode = game.playMode;
@@ -41,7 +43,8 @@ const UI = (() => {
     click('loadRetry', () => game.enterStage(game.lessonIndex));
     click('loadBack', () => {
       game.cancelLesson();
-      game.openSelect();
+      if (game.daily) Family.leave();
+      else game.openSelect();
     });
     initReading();
     initChoices();
@@ -106,14 +109,15 @@ const UI = (() => {
     click('btnPauseSettings', () => openSettings('pause'));
     // さいしょから・つぎへ・もういちど: こくごモードは 物語を よむ 画面から（enterStage）
     click('btnRetry', () => game.enterStage(game.stageIdx));
-    click('btnToSelect', () => game.toSelect());
+    click('btnToSelect', () => game.daily ? Family.leave() : game.toSelect());
     click('btnNext', () => {
+      if (game.daily) return Family.next();
       const last = game.stageIdx >= STAGES.length - 1;
       if (last) game.toSelect();
       else game.enterStage(game.stageIdx + 1);
     });
     click('btnAgain', () => game.enterStage(game.stageIdx));
-    click('btnClearSel', () => game.toSelect());
+    click('btnClearSel', () => game.daily ? Family.leave() : game.toSelect());
     click('btnVoice', () => game.repeatQuestion());
     document.querySelectorAll('.seg').forEach((seg) => {
       seg.addEventListener('click', (e) => {
@@ -139,13 +143,14 @@ const UI = (() => {
         $('btnPlay').click();
       }
     });
-    show('title');
+    Family.pick();
     document.body.classList.add('ready');
   }
 
   function show(name) {
     for (const k in screens) screens[k].classList.toggle('on', k === name);
     if (name === 'select') refreshCards();
+    if (name === 'pause') $('btnToSelect').textContent = game.daily ? 'きょうの もんだいへ' : 'ステージを えらぶ';
     document.body.classList.toggle('in-menu', !!name);
   }
   const onScreen = (name) => screens[name].classList.contains('on');
@@ -176,7 +181,8 @@ const UI = (() => {
     });
     click('btnReadBack', () => {
       Sound.play('select');
-      game.toSelect();
+      if (game.daily) Family.leave();
+      else game.toSelect();
     });
     window.addEventListener('resize', () => { if (screens.read.classList.contains('on')) layoutReading(true); });
   }
@@ -528,6 +534,9 @@ const UI = (() => {
     $('clearLevel').textContent = game.lesson ? `${game.lesson.name}　${r.lv}-${game.stageIdx+1}` : `${r.adult ? 'おとなモード・' : r.kokugo ? 'こくごモード・' : ''}レベル${r.lv}${!r.adult && !r.kokugo && r.lv >= WORD_LV0 ? `（${WORD_LEVELS[r.lv - WORD_LV0].sub}）` : ''}・ステージ${game.stageIdx + 1}`;
     $('cTimeBox').hidden = !r.adult;
     if (r.adult) $('cTime').textContent = `${Math.floor(r.left / 60)}:${String(r.left % 60).padStart(2, '0')}`;
+    $('btnAgain').hidden = !!game.daily;
+    $('btnClearSel').textContent = game.daily ? 'きょうの もんだいへ' : 'ステージを えらぶ';
+    if (game.daily) Family.clear();
     renderLog(r.log || []);
     show('clear');
   }

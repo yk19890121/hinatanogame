@@ -151,6 +151,8 @@ const Store = {
   set(k, v) {
     try {
       localStorage.setItem('macho_' + k, JSON.stringify(v));
-    } catch (e) { /* ほぞん できなくても あそべる */ }
+    } catch (e) {
+      document.getElementById('saveWarning').hidden = false;
+    }
   },
 };

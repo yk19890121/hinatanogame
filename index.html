@@ -15,6 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=learn1">
 <link rel="stylesheet" href="css/learn.css?v=learn3">
+<link rel="stylesheet" href="css/family.css?v=family1">
 </head>
 <body>
 <div id="app">
@@ -77,10 +78,13 @@
     <button id="tJump" class="tbtn jump" aria-label="ジャンプ"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg><span>ジャンプ</span></button>
   </div>
 
+  <section id="scrFamily" class="screen" aria-label="マッチョ ラン"></section>
+  <div id="saveWarning" role="status" hidden>きろくを ほぞん できないよ。このまま あそべるよ。</div>
+
   <!-- タイトル -->
   <section id="scrTitle" class="screen title-screen">
     <div class="title-wrap">
-      <div class="title-sub">ひなたの ゲーム</div>
+      <button id="btnHome" class="title-sub">◀ ホーム</button>
       <h1 class="logo">
         <span class="logo-line l1" data-text="マッチョ"><span>マッチョ</span></span>
         <span class="logo-line l2" data-text="RUN!!"><span>RUN!!</span></span>
@@ -207,14 +211,14 @@
   <div id="rotate" class="rotate"><div class="phone"></div><p>よこむきに してね</p></div>
 </div>
 
-<script src="js/util.js?v=learn1"></script>
+<script src="js/util.js?v=family1"></script>
 <script src="js/quiz.js?v=learn1"></script>
 <script src="js/word.js?v=learn1"></script>
-<script src="js/kokugo.js?v=learn1"></script>
+<script src="js/kokugo.js?v=family1"></script>
 <script src="js/media.js?v=learn2"></script>
 <script src="js/audio.js?v=learn1"></script>
 <script src="js/media-audio.js?v=learn1"></script>
-<script src="js/input.js?v=learn1"></script>
+<script src="js/input.js?v=family1"></script>
 <script src="js/themes.js?v=learn1"></script>
 <script src="js/assets.js?v=learn1"></script>
 <script src="js/sprite-meta.js?v=learn1"></script>
@@ -230,7 +234,9 @@
 <script src="js/cutin.js?v=learn1"></script>
 <script src="js/learn.js?v=learn3"></script>
 <script src="js/learn-ui.js?v=learn3"></script>
-<script src="js/ui.js?v=learn1"></script>
-<script src="js/game.js?v=learn2"></script>
+<script src="js/players.js?v=family1"></script>
+<script src="js/family.js?v=family1"></script>
+<script src="js/ui.js?v=family1"></script>
+<script src="js/game.js?v=family1"></script>
 </body>
 </html>
