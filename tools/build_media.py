@@ -245,6 +245,10 @@ def main():
     media["bgm"]["read"] = {"src": read_src, "orig": N(BGM_READ[0]), "lufs": read_lufs, "gain": gain(read_lufs), "start": s, "end": e, "duration": d}
     media["bgmTargetLufs"] = target
 
+    # 学習クイズの判定音はリポジトリ内の完成済みファイルを使う
+    for key, filename in (("quizCorrect", "quiz_correct.mp3"), ("quizWrong", "quiz_wrong.mp3")):
+        media["sfx"][key] = {"src": f"assets/sfx/{filename}", "orig": filename}
+
     for k, (name, fn, start) in SFX.items():
         media["sfx"][k] = {"src": copy(name, f"assets/sfx/{fn}.mp3"), "orig": N(name)}
         if start == "auto":

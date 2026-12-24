@@ -194,6 +194,14 @@ const MEDIA = {
     }
   ],
   "sfx": {
+    "quizCorrect": {
+      "src": "assets/sfx/quiz_correct.mp3",
+      "orig": "quiz_correct.mp3"
+    },
+    "quizWrong": {
+      "src": "assets/sfx/quiz_wrong.mp3",
+      "orig": "quiz_wrong.mp3"
+    },
     "fireworks": {
       "src": "assets/sfx/fireworks.mp3",
       "orig": "ステージクリアの花時の音_花火大会.mp3"

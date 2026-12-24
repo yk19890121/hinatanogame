@@ -838,9 +838,8 @@ const Game = {
     if (g.log.solved) {
       this.stats.first++;
       this.stats.correct++;
-    } else {
-      Sound.play('wrong');
     }
+    MediaAudio.Sfx.play(g.log.solved ? 'quizCorrect' : 'quizWrong');
     LearnUI.feedback(this.lessonStage, g.log);
   },
 
