@@ -28,6 +28,10 @@
 
 Python の Playwright と Chromium を用意し、リポジトリ直下で `python3 -m http.server 8766 --bind 127.0.0.1` を起動します。別の端末で `python3 tests/run_learning.py` を実行すると、独立したブラウザで各面のゲート間を移動し、描画と音声を省いてゲーム内の時間を進めます。全問正解・全問誤答・混合の順で壁、ボス、復習、星を検査します。
 
+## ステージの はいけい
+
+4つの ステージの はいけい（空の かざり・雲・とおくから てまえまでの けしき）は `assets/bg/` の 画像です。作り直すときは `python tools/build_backgrounds.py`（ステージを 1つだけなら `... snow`）。画像が 読めない ときは、`js/themes.js` の コードで かいた 絵が 出ます。
+
 ## しんか・クイズ・きょうの もんだいの 音
 
 - 効果音 15種: しんか／メガシンカ（＋7系統の アクセント）、ヒント、こっきが はじける、おたすけの一撃、プレイヤー登録、きょうの もんだい開始、スタンプ ゲット。A案・B案は `source/se/`。切りかえは `python tools/add_sounds.py pick evolve=B` のように（合成し直す ときは `tools/se_design.py`）

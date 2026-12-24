@@ -798,21 +798,55 @@ const Assets = (() => {
     return c;
   }
 
+  /* ---------- かきこんだ はいけい画像（js/bg-data.js） ---------- */
+  const ART = typeof BG_ART === 'undefined' ? {} : BG_ART;
+  const pics = {};
+  function picture(info) {
+    if (!pics[info.src]) {
+      pics[info.src] = new Image();
+      pics[info.src].src = info.src;
+    }
+    return pics[info.src];
+  }
+  const ready = (img) => img.complete && img.naturalWidth > 0;
+  // さきに ぜんぶ よんで おく（ステージに 入った とき すぐ 出る ように）
+  for (const art of Object.values(ART)) {
+    for (const v of Object.values(art)) for (const info of Array.isArray(v) ? v : [v]) picture(info);
+  }
+
+  // 画像が あれば それを つかう。まだなら これまでの 絵を かいて おき、よめたら さしかえる
+  // （よめなかった ときは これまでの 絵の まま）
+  function artOr(info, fallback) {
+    if (!info) return fallback();
+    const img = picture(info);
+    const fromArt = { img, w: info.w, h: info.h, y: info.y || 0 };
+    if (ready(img)) return fromArt;
+    const out = fallback();
+    img.addEventListener('load', () => Object.assign(out, fromArt), { once: true });
+    return out;
+  }
+
   function build(th, AS, mainCtx) {
     const A = { AS };
+    const art = ART[th.key] || {};
     A.layers = th.layers.map((L, i) => {
       const ls = Math.min(AS, i < 2 ? 0.75 : 1.1);
-      return { f: L.f, w: LAYER_W, h: VIEW_H, y: 0, img: canvasFor(LAYER_W, VIEW_H, ls, (c) => Paint[L.p](c, LAYER_W, VIEW_H, L.o, th)) };
+      const layer = artOr(art.layers && art.layers[i], () => ({ w: LAYER_W, h: VIEW_H, y: 0, img: canvasFor(LAYER_W, VIEW_H, ls, (c) => Paint[L.p](c, LAYER_W, VIEW_H, L.o, th)) }));
+      layer.f = L.f;
+      return layer;
     });
     A.fg = null;
     if (th.fg) {
       const fh = th.fg.h;
-      A.fg = { f: th.fg.f, w: LAYER_W, h: fh, y: VIEW_H - fh, img: canvasFor(LAYER_W, fh, Math.min(AS, 1), (c) => Paint[th.fg.p](c, LAYER_W, fh, th.fg.o, th)) };
+      // 画像の y は まえの 帯の 中の 位置なので、がめんの 位置に なおす
+      const info = art.fg && { ...art.fg, y: VIEW_H - fh + art.fg.y };
+      A.fg = artOr(info, () => ({ w: LAYER_W, h: fh, y: VIEW_H - fh, img: canvasFor(LAYER_W, fh, Math.min(AS, 1), (c) => Paint[th.fg.p](c, LAYER_W, fh, th.fg.o, th)) }));
+      A.fg.f = th.fg.f;
     }
     A.clouds = [];
     for (let i = 0; i < 4; i++) {
       const w = th.cloud.thin ? 380 : 300, h = th.cloud.thin ? 100 : 140;
-      A.clouds.push({ w, h, img: canvasFor(w, h, Math.min(AS, 1), (c) => Paint.cloud(c, w, h, 100 + i * 13, th.cloud)) });
+      A.clouds.push(artOr(art.clouds && art.clouds[i], () => ({ w, h, img: canvasFor(w, h, Math.min(AS, 1), (c) => Paint.cloud(c, w, h, 100 + i * 13, th.cloud)) })));
     }
     const g = th.ground;
     const S = 256;
@@ -831,8 +865,12 @@ const Assets = (() => {
       const [w, h, fn] = DECOR[k];
       A.decor[k] = { w, h, img: canvasFor(w, h, AS, (c) => fn(c, w, h)) };
     }
-    if (th.stars) A.stars = canvasFor(1600, 560, 1, (c) => paintStars(c, 1600, 560, th.stars));
-    if (th.aurora) A.aurora = aurora();
+    if (th.stars) A.stars = artOr(art.stars, () => ({ img: canvasFor(1600, 560, 1, (c) => paintStars(c, 1600, 560, th.stars)) }));
+    if (th.aurora) {
+      A.aurora = aurora();
+      A.auroraBands = (art.aurora || []).map((info) => artOr(info, () => ({ img: null })));
+    }
+    if (th.moon && art.moon) A.moon = artOr(art.moon, () => ({ img: null }));
     return A;
   }
 

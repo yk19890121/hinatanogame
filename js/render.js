@@ -132,16 +132,6 @@ const Render = (() => {
     ctx.beginPath();
     ctx.arc(x, y, r, 0, TAU);
     ctx.fill();
-    ctx.save();
-    ctx.beginPath();
-    ctx.arc(x, y, r + 1, 0, TAU);
-    ctx.clip();
-    ctx.fillStyle = 'rgba(232,98,122,0.55)';
-    for (let i = 0; i < 5; i++) {
-      const yy = y + r * 0.15 + i * r * 0.18;
-      ctx.fillRect(x - r, yy, r * 2, 2 + i * 1.6);
-    }
-    ctx.restore();
   }
 
   function moon(ctx, S) {
@@ -154,6 +144,11 @@ const Render = (() => {
     ctx.globalAlpha = 0.35;
     ctx.drawImage(Assets.glow('#ffffff'), x - r * 2.4, y - r * 2.4, r * 4.8, r * 4.8);
     ctx.restore();
+    const art = S.A.moon;
+    if (art && art.img) {
+      ctx.drawImage(art.img, x - art.w / 2, y - art.h / 2, art.w, art.h);
+      return;
+    }
     const g = ctx.createRadialGradient(x - r * 0.3, y - r * 0.3, r * 0.1, x, y, r);
     g.addColorStop(0, '#fffdf0');
     g.addColorStop(1, '#d4cbef');
@@ -173,6 +168,18 @@ const Render = (() => {
     const img = S.A.aurora, t = S.time, W = S.viewW;
     ctx.save();
     ctx.globalCompositeOperation = 'lighter';
+    const bands = S.A.auroraBands;
+    if (bands && bands.length && bands.every((b) => b.img)) {
+      // かきこんだ カーテン 2まいを ちがう はやさで ながし、こさを ゆっくり かえる
+      bands.forEach((b, k) => {
+        let off = -((t * (5 + k * 6) + S.camX * 0.012 + k * 700) % b.w);
+        if (off > 0) off -= b.w;
+        ctx.globalAlpha = 0.72 + 0.24 * Math.sin(t * (0.35 + k * 0.22) + k * 2.4);
+        for (let x = off; x < W; x += b.w) ctx.drawImage(b.img, x, b.y, b.w + 1, b.h);
+      });
+      ctx.restore();
+      return;
+    }
     for (let k = 0; k < 2; k++) {
       const base = 170 + k * 80;
       for (let x = -10; x < W + 10; x += 8) {
@@ -199,7 +206,7 @@ const Render = (() => {
       let off = -((S.camX * 0.01) % sw);
       if (off > 0) off -= sw;
       ctx.globalAlpha = th.stars;
-      for (let x = off; x < W; x += sw) ctx.drawImage(A.stars, x, 0, sw, 560);
+      for (let x = off; x < W; x += sw) ctx.drawImage(A.stars.img, x, 0, sw, 560);
       ctx.fillStyle = '#ffffff';
       for (let i = 0; i < 22; i++) {
         const sx = (((hash2(i, 7) * sw - S.camX * 0.01) % sw) + sw) % sw;
