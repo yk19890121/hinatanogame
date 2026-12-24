@@ -109,7 +109,14 @@ const UI = (() => {
     click('btnPauseSettings', () => openSettings('pause'));
     // さいしょから・つぎへ・もういちど: こくごモードは 物語を よむ 画面から（enterStage）
     click('btnRetry', () => game.enterStage(game.stageIdx));
-    click('btnToSelect', () => game.daily ? Family.leave() : game.toSelect());
+    click('btnPauseDaily', () => Family.leave());
+    click('btnPausePlayer', () => Family.leave(Family.pick));
+    click('btnToSelect', () => {
+      // ステージを自由に選んだ後は、今日の進み具合を変えない。
+      if (game.daily) titleMode = 'normal';
+      game.daily = null;
+      game.toSelect();
+    });
     click('btnNext', () => {
       if (game.daily) return Family.next();
       const last = game.stageIdx >= STAGES.length - 1;
@@ -150,7 +157,10 @@ const UI = (() => {
   function show(name) {
     for (const k in screens) screens[k].classList.toggle('on', k === name);
     if (name === 'select') refreshCards();
-    if (name === 'pause') $('btnToSelect').textContent = game.daily ? 'きょうの もんだいへ' : 'ステージを えらぶ';
+    if (name === 'pause') {
+      $('banner').replaceChildren();
+      $('btnPauseDaily').hidden = !game.daily;
+    }
     document.body.classList.toggle('in-menu', !!name);
   }
   const onScreen = (name) => screens[name].classList.contains('on');

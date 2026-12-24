@@ -113,3 +113,11 @@
 }
 #scrFamily[data-view=create] .family-panel { overflow-y:auto; touch-action:pan-y }
 @media(max-height:350px) { .family-logo { display:none } }
+
+.pause-actions {
+  display:grid; grid-template-columns:repeat(2,1fr); gap:max(8px,calc(var(--u) * 2));
+  width:100%; margin-top:calc(var(--u) * 1.2);
+}
+.pause-actions .btn { min-height:44px; padding-inline:1em }
+#btnPauseDaily { grid-column:1/-1; background:#d9e7ff; color:#294789 }
+#scrPause h2 { font-size:max(20px,calc(var(--u) * 4.6)) }

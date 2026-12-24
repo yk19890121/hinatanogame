@@ -152,11 +152,12 @@ const Family = (() => {
     syncMode();
     game.enterStage(item.i);
   }
-  function leave() {
+  function leave(destination = daily) {
     game.startDemo();
     Sound.suspend(false);
     MediaAudio.BGM.shuffle();
-    daily();
+    if (destination === pick) normalMode();
+    destination();
   }
   function clear() {
     const day = Players.data.day;

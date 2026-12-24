@@ -49,7 +49,7 @@ with sync_playwright() as pw:
         assert ev('Game.levelNo')==(8 if item['id']=='word' else item['lv'])
         if i==0:
             click('#btnPause')
-            click('#btnToSelect')
+            click('#btnPauseDaily')
             assert ev('Players.today().done')==0
             click('#startDaily')
             p.wait_for_function("Game.mode==='play'||UI.onScreen('read')")

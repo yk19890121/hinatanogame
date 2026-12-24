@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=learn1">
 <link rel="stylesheet" href="css/learn.css?v=learn3">
-<link rel="stylesheet" href="css/family.css?v=family2">
+<link rel="stylesheet" href="css/family.css?v=family3">
 </head>
 <body>
 <div id="app">
@@ -162,10 +162,12 @@
     <div class="panel small">
       <h2>ひとやすみ</h2>
       <button id="btnResume" class="btn big">つづける</button>
-      <button id="btnRetry" class="btn">さいしょから</button>
-      <div class="row">
-        <button id="btnToSelect" class="btn ghost">ステージを えらぶ</button>
+      <div class="pause-actions">
+        <button id="btnRetry" class="btn ghost">さいしょから</button>
         <button id="btnPauseSettings" class="btn ghost">せってい</button>
+        <button id="btnToSelect" class="btn ghost">ステージを えらぶ</button>
+        <button id="btnPausePlayer" class="btn ghost">ひとを かえる</button>
+        <button id="btnPauseDaily" class="btn ghost" hidden>きょうの もんだいへ</button>
       </div>
     </div>
   </section>
@@ -235,8 +237,8 @@
 <script src="js/learn.js?v=learn3"></script>
 <script src="js/learn-ui.js?v=learn3"></script>
 <script src="js/players.js?v=family1"></script>
-<script src="js/family.js?v=family2"></script>
-<script src="js/ui.js?v=family1"></script>
+<script src="js/family.js?v=family3"></script>
+<script src="js/ui.js?v=family3"></script>
 <script src="js/game.js?v=family1"></script>
 </body>
 </html>
