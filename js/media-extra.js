@@ -40,7 +40,7 @@ Object.assign(MEDIA.sfx, {
   "evo_dragon": {
     "src": "assets/sfx/evo_dragon.mp3",
     "orig": "tools/se_design.py evo_dragon",
-    "duration": 1.437,
+    "duration": 1.646,
     "vol": 0.5
   },
   "evo_tiger": {
