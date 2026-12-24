@@ -27,21 +27,23 @@ const Family = (() => {
     const finished = day && day.done === day.items.length;
     const next = day?.items[day.done]?.id;
     const shortNames = { blocks: 'つみき', pieces: 'かたち', word: 'ぶんしょう' };
-    const [pose, line] = {
-      create: ['wave', 'なんて よぼう？'],
-      pick: ['wave', 'マークを おしてね！'],
-      home: finished ? ['cheer', 'やったね！'] :
-        ['show', day?.done ? 'つづきだよ！' : 'あそぼう！'],
-      today: finished ? ['star', 'やったね！'] :
-        ['show', 'つぎは\n' + (shortNames[next] || subjects[next]?.name || '') + '！'],
+    // [ポーズ, ふきだし, セリフの id（content/voice/lines.json。おうちの ひと向けの 設定は 声なし）]
+    const [pose, line, voice] = {
+      create: ['wave', 'なんて よぼう？', 'g_create'],
+      pick: ['wave', 'マークを おしてね！', 'g_pick'],
+      home: finished ? ['cheer', 'やったね！', 'g_cheer'] :
+        day?.done ? ['show', 'つづきだよ！', 'g_continue'] : ['show', 'あそぼう！', 'g_home'],
+      today: finished ? ['star', 'やったね！', 'g_cheer'] :
+        ['show', 'つぎは\n' + (shortNames[next] || subjects[next]?.name || '') + '！', 'next_' + next],
       settings: ['think', 'どれに する？'],
-      records: ['star', 'がんばったね！'],
+      records: ['star', 'がんばったね！', 'g_records'],
     }[view];
     const host = node('div','host ' + pose);
     host.append(node('span','',line));
-    return host;
+    return { host, voice };
   }
   function screen(view, title, back) {
+    const same = UI.onScreen('family') && root.dataset.view === view; // 月の 切りかえなど では 言いなおさない
     root.dataset.view = view;
     const panel = node('div','family-panel');
     const head = node('div','family-head');
@@ -49,8 +51,10 @@ const Family = (() => {
     head.append(node('h2','',title));
     if (view === 'create' || view === 'pick') panel.append(node('div','family-logo','マッチョ RUN!!'));
     panel.append(head);
-    root.replaceChildren(guide(view), panel);
+    const { host, voice } = guide(view);
+    root.replaceChildren(host, panel);
     UI.show('family');
+    if (voice && !same) MediaAudio.Voice.line(voice, { interrupt: true });
     return panel;
   }
   function init(g, sync, settings, sound) {
@@ -107,15 +111,19 @@ const Family = (() => {
         input.focus();
         return;
       }
-      choose(Players.register(name,Players.icons[selected]));
+      choose(Players.register(name,Players.icons[selected]), true);
     };
     panel.append(form);
   }
-  function choose(person) {
+  function choose(person, isNew) {
     Players.select(person);
     game.loadPlayer();
     syncSettings();
     home();
+    if (!isNew) return;
+    MediaAudio.Sfx.play('player_new');
+    // 「よろしくね！」→ ホームの あいさつ の じゅん
+    if (MediaAudio.Voice.line('player_new', { interrupt: true })) MediaAudio.Voice.line('g_home');
   }
   function normalMode() {
     game.daily = null;
@@ -165,6 +173,7 @@ const Family = (() => {
     const day = Players.data.day;
     if (day.date !== Players.dateKey() || day.done === day.items.length) return daily();
     const item = day.items[day.done];
+    MediaAudio.Sfx.play('daily_start');
     game.daily = { date: day.date, index: day.done };
     game.setPlayMode(Players.mode(item));
     game.levelNo = Players.level(item);
@@ -184,6 +193,12 @@ const Family = (() => {
     $('cMsg').textContent = item ? 'つぎは ' + subjects[item.id].name + '！' : 'ぜんぶ クリア！ スタンプ ゲット！';
     $('btnNext').textContent = item ? 'つぎへ ▶' : 'スタンプを みる';
     $('clearLevel').textContent = 'きょうの ' + day.done + ' / ' + day.items.length + '　' + $('clearLevel').textContent;
+    // クリアの 声の あとに 案内（ぜんぶ おわったら スタンプの 音）
+    if (item) MediaAudio.Voice.line('next_' + item.id);
+    else {
+      MediaAudio.Sfx.play('stamp_get');
+      MediaAudio.Voice.line('stamp');
+    }
   }
   function next() {
     const day = Players.data.day;

@@ -29,6 +29,7 @@ const UI = (() => {
       titleMode = game.playMode;
       Sound.play('select');
       show('learn');
+      MediaAudio.Voice.line('g_learn', { interrupt: true });
     });
     click('btnLearnBack', () => {
       game.setPlayMode(titleMode);

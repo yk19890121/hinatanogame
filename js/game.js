@@ -297,6 +297,7 @@ const Game = {
     if (MediaAudio.BGM.cur === 'clear') MediaAudio.BGM.shuffle(); // クリアの きょくの ときだけ えらびなおす
     else MediaAudio.BGM.refresh();
     UI.show('title');
+    MediaAudio.Voice.line('g_title', { interrupt: true });
   },
 
   /* ---------------- ステージ ---------------- */
@@ -848,6 +849,8 @@ const Game = {
     this.unlockAt = performance.now() + 300;
     Sound.play('pop');
     LearnUI.show(this, g, index);
+    // おなじ 問いが つづくので、読むのは かべと ボスの 1もんめ だけ
+    if (index === 0 || index === 4) MediaAudio.Voice.line('q_' + q.mode);
   },
 
   pickLesson(g, index) {
@@ -866,6 +869,7 @@ const Game = {
       this.stats.correct++;
     }
     Players.answer(this, g.log.solved);
+    MediaAudio.Voice.cancel(); // 問いの 読み上げが のこって いたら とめる
     MediaAudio.Sfx.play(g.log.solved ? 'quizCorrect' : 'quizWrong');
     LearnUI.feedback(this.lessonStage, g.log);
   },
@@ -882,6 +886,8 @@ const Game = {
     this.hero.facing = 1;
     if (g.log.solved) return this.celebrate(g);
     // おたすけの一撃。正解・仲間抽選・パワーアップは付けない。
+    MediaAudio.Sfx.play('otasuke');
+    MediaAudio.Voice.line('otasuke', { interrupt: true });
     this.fx.text('いっしょに いこう！', this.hero.x, GROUND_Y - 180, { size: 40, life: 1.2 });
     g.dmgAlly = 0;
     g.allyAtk = this.ally;

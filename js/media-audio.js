@@ -304,6 +304,8 @@ const MediaAudio = (() => {
     },
     playSrc(src, duration, opts = {}) { return this.enqueue({ src, duration, lead: !!opts.lead }, opts); },
     say(text, opts) { return this.enqueue({ text, duration: 4 }, opts); },
+    // 新機能の セリフ（content/voice/lines.json）。まだ ファイルが ない・最初の タップまえは なにも しない
+    line(id, opts) { return MEDIA.voice['line_' + id] && Sound.context() ? this.play('line_' + id, opts) : null; },
     finish(h, how) {
       if (h.done) return;
       h.done = true;
@@ -575,13 +577,13 @@ const MediaAudio = (() => {
       const ac = Sound.context();
       const buf = Buffers.get(m.src);
       if (buf && ac && ac.state === 'running') {
-        const h = { key, buf, offset: m.start || 0, vol: SFX_GAIN[key] || 1 }; // あたまの 無音は とばす
+        const h = { key, buf, offset: m.start || 0, vol: m.vol || SFX_GAIN[key] || 1 }; // あたまの 無音は とばす
         this.cur.push(h);
         this.start(h);
         return h;
       }
       // まだ メモリに ない（file:// など）: <audio> で
-      sfxCh.track = SFX_GAIN[key] || 1;
+      sfxCh.track = m.vol || SFX_GAIN[key] || 1;
       sfxCh.key = key;
       setSrc(sfxCh, m.src);
       try { sfxCh.el.currentTime = m.start || 0; } catch (e) { /* まだ よみこみ中 */ }

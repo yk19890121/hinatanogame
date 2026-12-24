@@ -12,6 +12,8 @@ const Evolution = (() => {
     '16': ['うちゅう', 'ぎんが', '#d68bff'],
   };
   const ids = Object.keys(forms);
+  // しんかの 音に かさねる 系統ごとの 音
+  const accents = { '04': 'fire', '05': 'machine', '09': 'sun', '10': 'moon', '11': 'dragon', '14': 'tiger', '16': 'space' };
   // 元の30コマのタイミングを維持して、4×4の原画を参照する。
   const poses = [
     0,0,0,0,0,0, 2,3,4,5,6,7, 8,8,9,10,13,10,
@@ -37,6 +39,10 @@ const Evolution = (() => {
     const rank = evo.rank = count === 10 ? 1 : 2;
     const form = forms[evo.id], color = form[2];
     const y = h.y - h.h / 2;
+    MediaAudio.Sfx.play(rank === 1 ? 'evolve' : 'mega_evolve');
+    MediaAudio.Sfx.play('evo_' + accents[evo.id]);
+    // おなじ フレームの ダンベル声援より 先に 予約する（声が ある ときは 声援を はぶく）
+    MediaAudio.Voice.line(`evo_${evo.id}_${rank}`);
     game.fx.ring(h.x, y, color, 20, 145, .55, 9);
     game.fx.flash(h.x, y, '#fff4ad', 160, .32);
     game.fx.sparkle(h.x, y, 28, color, 320);

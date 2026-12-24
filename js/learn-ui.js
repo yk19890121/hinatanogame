@@ -53,6 +53,7 @@ const LearnUI = (() => {
       hint.onclick = () => {
         if (game.lessonStep !== 'question' || game.mode !== 'play') return;
         gate.log.hintUsed = true;
+        MediaAudio.Sfx.play('quiz_hint');
         hint.replaceWith(node('div', 'clue', q.hint));
       };
       right.append(hint);
@@ -108,7 +109,10 @@ const LearnUI = (() => {
       if (q.mode === 'heritage') {
         button.querySelector('img').alt = '';
         button.querySelector('span').textContent = c.text;
-        if (ok && q.solved) shatter(button);
+        if (ok && q.solved) {
+          MediaAudio.Sfx.play('flag_break');
+          shatter(button);
+        }
       }
       if (ok || c.id === q.picks[0]) {
         button.classList.add(ok ? 'right' : 'wrong');
