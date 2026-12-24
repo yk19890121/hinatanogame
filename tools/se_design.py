@@ -196,6 +196,55 @@ def evo_space(var):
     return finalize(width(mix, 1.2), D, fade=0.5, kind='jingle')
 
 
+# ---------------------------------------------------------------- クイズの 正解・不正解
+def pingpon(f, d, tau):
+    """クイズ番組の チャイム（鉄琴）の 1音"""
+    return norm(modal([f, f * 2, f * 3.01, f * 4.2], [1, 0.32, 0.12, 0.06], [tau, tau * 0.5, tau * 0.25, tau * 0.12], d)
+                + 0.35 * pan(bell(f, d, tau * 0.6, idx=0.7), 0))
+
+
+def quiz_correct(var):
+    D = 1.3; L = D + 0.2; mix = blank(L)
+    if var == 'A':   # ピンポーン！
+        add(mix, pingpon(E6, 0.5, 0.22), 0, 0.85)
+        add(mix, pingpon(C6, 1.3, 0.5), 0.2, 1.0)
+        add(mix, pingpon(C5, 1.3, 0.35), 0.2, 0.35)
+        add(mix, crack(0.02, (3000, 9000), 0.002), 0, 0.15); add(mix, crack(0.02, (3000, 9000), 0.002), 0.2, 0.15)
+        return finalize(width(verb(mix, 1.2, 0.22, seed=110), 1.1), D, fade=0.4, kind='jingle')
+    # ピロリロリン♪（駆け上がって 和音）
+    for i, f in enumerate([G5, C6, E6, G6]):
+        add(mix, pingpon(f, 0.4, 0.14), 0.065 * i, 0.7)
+    for f, p in [(C6, -0.4), (E6, 0.0), (G6, 0.2), (C7, 0.4)]:
+        add(mix, pan(bell(f, 1.0, 0.35, idx=0.9), p), 0.27, 0.45)
+    add(mix, verb(sparkle(1.0, 35, notes=[C6 * 2, E6 * 2, G6 * 2], tdecay=0.2), 1.6, 0.7, seed=111), 0.27, 0.22)
+    add(mix, kick(0.2, 420, 200, 0.04, drive=1.2), 0.27, 0.3)
+    return finalize(width(verb(mix, 1.3, 0.25, seed=112), 1.15), D, fade=0.4, kind='jingle')
+
+
+def buzz(d, f):
+    """ブザー（やわらかめ）"""
+    t = T(d)
+    s = saw(arr(f, d)) + saw(arr(f * 1.012, d)) + 0.6 * np.sign(np.sin(2 * np.pi * f * t))
+    return norm(filt(s, 'lowpass', 2200)) * c01(t / 0.008) * c01((d - t) / 0.03)
+
+
+def quiz_wrong(var):
+    if var == 'A':   # ブッブー
+        D = 0.85; L = D + 0.2; mix = blank(L)
+        add(mix, buzz(0.13, 196.0), 0, 0.9)
+        add(mix, buzz(0.48, 196.0), 0.19, 0.9)
+        return finalize(verb(mix, 0.5, 0.1, seed=113), D, fade=0.1, kind='jingle')
+    # ぽよ〜ん（やさしい「おしい」）
+    D = 0.95; L = D + 0.2; mix = blank(L)
+    for i, (f, at) in enumerate([(E5, 0.0), (C5 * 0.944, 0.17)]):   # ミ → シ
+        add(mix, pingpon(f, 0.6, 0.18), at, 0.75)
+        add(mix, pan(norm(pluck(f / 2, 0.6, bright=0.4, decay=0.99)), 0), at, 0.6)
+    t = T(0.6)
+    boing = np.sin(ph(expto(330, 196, 0.6, 0.18) * (1 + 0.07 * np.sin(2 * np.pi * 11 * t) * np.exp(-t / 0.3))))
+    add(mix, pan(norm(boing + 0.25 * boing ** 3) * ad(0.6, 0.012, 0.18), 0), 0.17, 0.55)
+    return finalize(verb(mix, 0.8, 0.18, seed=114), D, fade=0.25, kind='jingle')
+
+
 # ---------------------------------------------------------------- クイズ
 def quiz_hint(var):
     D = 0.45; L = D + 0.2; mix = blank(L)
@@ -299,6 +348,10 @@ def S(key, short, name, ono, use, kind, fn, a, b, swell=False):
 
 
 SPECS = [
+    S('quiz_correct', '正解', 'クイズの 正解', 'ピンポーン！', 'クイズで こたえて 正解だった瞬間', 'jingle', quiz_correct,
+      'クイズ番組の王道「ピンポーン！」', '駆け上がって和音がきらめく「ピロリロリン♪」'),
+    S('quiz_wrong', '不正解', 'クイズの 不正解', 'ブッブー', 'クイズで こたえて まちがえた瞬間', 'jingle', quiz_wrong,
+      'クイズ番組の「ブッブー」。耳に痛くないやわらかめ', '下がる2音と「ぽよ〜ん」。叱られた感じのしないやさしい音'),
     S('evolve', '進化', 'しんか', 'シュワッ、ジャーン！', 'ダンベル10こで しんかした瞬間', 'jingle', evolve,
       'ハープが駆け上がって、ブラス・合唱・ティンパニのファンファーレ', 'アニメ型。チャージ音からシンセの和音と低音の一撃', True),
     S('mega_evolve', 'メガ', 'メガシンカ', 'ゴゴゴ、ジャジャーン！！', 'ダンベル20こで メガシンカした瞬間', 'jingle', mega_evolve,

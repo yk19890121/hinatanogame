@@ -7,7 +7,7 @@
   python tools/add_sounds.py list                          … まだ 声が ない セリフを 話者ごとに 表示
 必要: ffmpeg（voice は numpy も）
 """
-import json, os, re, shutil, subprocess, sys, tempfile, unicodedata
+import hashlib, json, os, re, shutil, subprocess, sys, tempfile, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -21,8 +21,18 @@ SE_VOL = {
     "evolve": 0.6, "mega_evolve": 0.7,
     # 系統の アクセントは しんかの 音に かさねるので ひかえめ
     "evo_fire": 0.4, "evo_machine": 0.45, "evo_sun": 0.4, "evo_moon": 0.45, "evo_dragon": 0.5, "evo_tiger": 0.45, "evo_space": 0.45,
-    "quiz_hint": 0.8, "flag_break": 0.7, "otasuke": 0.55, "player_new": 0.55, "daily_start": 0.45, "stamp_get": 0.65,
+    "quiz_correct": 0.6, "quiz_wrong": 0.45, "quiz_hint": 0.8, "flag_break": 0.7, "otasuke": 0.55, "player_new": 0.55, "daily_start": 0.45, "stamp_get": 0.65,
 }
+
+
+# ゲームの コードでの よび名が ファイル名と ちがう もの（media.js の 音を 上書きする）
+ALIAS = {"quiz_correct": "quizCorrect", "quiz_wrong": "quizWrong"}
+
+
+def stamp(path):
+    """中身が かわると かわる ?h=（ブラウザに ふるい 音が のこらない ように）"""
+    with open(path, "rb") as fp:
+        return hashlib.sha1(fp.read()).hexdigest()[:8]
 
 
 def load_json(path, default):
@@ -42,7 +52,7 @@ def write_manifest():
     for key, vol in SE_VOL.items():
         path = os.path.join(REPO, "assets", "sfx", key + ".mp3")
         if os.path.exists(path):
-            sfx[key] = {"src": f"assets/sfx/{key}.mp3", "orig": f"tools/se_design.py {key}", "duration": duration(path), "vol": vol}
+            sfx[ALIAS.get(key, key)] = {"src": f"assets/sfx/{key}.mp3?h={stamp(path)}", "orig": f"tools/se_design.py {key}", "duration": duration(path), "vol": vol}
     for line in load_json(LINES, {})["lines"]:
         rel = f"assets/voice/lines/{line['id']}.mp3"
         path = os.path.join(REPO, rel)
@@ -52,6 +62,13 @@ def write_manifest():
     with open(os.path.join(REPO, "js", "media-extra.js"), "w", encoding="utf-8", newline="\n") as fp:
         fp.write("'use strict';\n/* 新機能の 効果音・セリフ（tools/add_sounds.py で 自動生成。media.js の あとに よむ） */\n"
                  f"Object.assign(MEDIA.sfx, {dump(sfx)});\nObject.assign(MEDIA.voice, {dump(voice)});\n")
+    # index.html の ?v= も 中身に あわせる
+    index = os.path.join(REPO, "index.html")
+    with open(index, encoding="utf-8") as fp:
+        html = fp.read()
+    html = re.sub(r'(js/media-extra\.js\?v=)[^"]+', r"\g<1>" + stamp(os.path.join(REPO, "js", "media-extra.js")), html)
+    with open(index, "w", encoding="utf-8", newline="") as fp:
+        fp.write(html)
     print(f"js/media-extra.js: sfx {len(sfx)} / voice {len(voice)}")
 
 
@@ -68,8 +85,10 @@ def apply_picks(picks):
 def import_se(out_dir):
     for var in "AB":
         os.makedirs(os.path.join(SE_SRC, var), exist_ok=True)
-        for key in SE_VOL:
-            shutil.copyfile(os.path.join(out_dir, var, key + ".mp3"), os.path.join(SE_SRC, var, key + ".mp3"))
+        for key in SE_VOL:  # 一部だけ 合成した フォルダでも よい
+            src = os.path.join(out_dir, var, key + ".mp3")
+            if os.path.exists(src):
+                shutil.copyfile(src, os.path.join(SE_SRC, var, key + ".mp3"))
     apply_picks(load_json(PICKS, {}))
 
 

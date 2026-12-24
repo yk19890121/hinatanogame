@@ -8,6 +8,8 @@
  "evo_dragon": "B",
  "evo_tiger": "A",
  "evo_space": "B",
+ "quiz_correct": "A",
+ "quiz_wrong": "A",
  "quiz_hint": "A",
  "flag_break": "B",
  "otasuke": "B",
