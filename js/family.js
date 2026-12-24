@@ -130,7 +130,7 @@ const Family = (() => {
       const s = subjects[item.id];
       const row = node('li', i < day.done ? 'finished' : i === day.done ? 'up-next' : '');
       row.append(node('b','',i < day.done ? '✓' : i+1),node('strong','',s.icon + ' ' + s.name),
-        node('small','', (Learn.modes[item.id] ? 'コース' : 'レベル') + item.lv + ' ・ ' + (item.i+1) + 'め'));
+        node('small','', (Learn.modes[item.id] ? 'コース' : 'レベル') + item.lv + '　ステージ' + (item.i+1)));
       list.append(row);
       if (i === day.done) focus = row;
     });
