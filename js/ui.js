@@ -555,7 +555,7 @@ const UI = (() => {
   function showOver(r) {
     $('overLevel').textContent = `おとなモード・レベル${r.lv}・ステージ${r.stage + 1}`;
     $('overTitle').textContent = r.kind === 'time' ? 'タイムアップ！' : 'ゲームオーバー';
-    $('overMsg').textContent = `${r.correct}もん せいかい！ もう一回、挑戦だ！`;
+    $('overMsg').textContent = `${r.correct}もん せいかい！ よく がんばったね！`;
     show('over');
   }
 

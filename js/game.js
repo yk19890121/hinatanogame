@@ -229,9 +229,10 @@ const Game = {
     this.mode = 'demo';
     this.level = buildDemoLevel('meadow');
     this.setTheme('meadow');
-    this.hero = new Hero(8 * T, GROUND_Y);
+    // メニューでは左の案内役と重ならないように右側を走る。
+    this.hero = new Hero(60 * T, GROUND_Y);
     this.hero.auto = { left: false, right: true, jump: false, jumpPressed: false };
-    this.camX = Math.max(0, this.hero.x - this.viewW * 0.14);
+    this.camX = Math.max(0, this.hero.x - this.viewW * 0.92);
     this.solids = [];
     this.enemySolids = [];
     this.demoT = 2;
@@ -265,7 +266,7 @@ const Game = {
       this.demoHold -= dt;
       if (this.demoHold <= 0) a.jump = false;
     }
-    if (h.x > 330 * T) {
+    if (h.x > 360 * T) {
       const d = 300 * T;
       h.x -= d;
       h.safe.x -= d;
@@ -549,7 +550,7 @@ const Game = {
     this.fx.update(dt);
     // カメラ
     const W = this.viewW;
-    let target = h.x - W * (this.mode === 'demo' ? 0.14 : 0.4) + h.facing * 40;
+    let target = h.x - W * (this.mode === 'demo' ? 0.92 : 0.4) + h.facing * 40;
     const g = this.activeGate;
     if (g && this.mode === 'play') target = Math.min(Math.max(target, g.x + g.w + (g.kind === 'boss' ? 170 : 90) - W), h.x - 90);
     target = clamp(target, 0, Math.max(0, L.width - W));

@@ -22,6 +22,25 @@ const Family = (() => {
     };
     return b;
   }
+  function guide(view) {
+    const day = Players.data?.day;
+    const finished = day && day.done === day.items.length;
+    const next = day?.items[day.done]?.id;
+    const shortNames = { blocks: 'つみき', pieces: 'かたち', word: 'ぶんしょう' };
+    const [pose, line] = {
+      create: ['wave', 'なんて よぼう？'],
+      pick: ['wave', 'じぶんの マークを\nおしてね！'],
+      home: finished ? ['cheer', 'きょうも がんばったね！'] :
+        ['show', day?.done ? 'つづきから あそぼう！' : 'いっしょに あそぼう！'],
+      today: finished ? ['star', 'やったね！'] :
+        ['show', 'つぎは\n' + (shortNames[next] || subjects[next]?.name || '') + '！'],
+      settings: ['think', 'どれに しようかな？'],
+      records: ['star', 'がんばった しるしだよ！'],
+    }[view];
+    const host = node('div','host ' + pose);
+    host.append(node('span','',line));
+    return host;
+  }
   function screen(view, title, back) {
     root.dataset.view = view;
     const panel = node('div','family-panel');
@@ -30,7 +49,7 @@ const Family = (() => {
     head.append(node('h2','',title));
     if (view === 'create' || view === 'pick') panel.append(node('div','family-logo','マッチョ RUN!!'));
     panel.append(head);
-    root.replaceChildren(panel);
+    root.replaceChildren(guide(view), panel);
     UI.show('family');
     return panel;
   }

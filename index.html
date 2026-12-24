@@ -16,6 +16,8 @@
 <link rel="stylesheet" href="css/style.css?v=learn1">
 <link rel="stylesheet" href="css/learn.css?v=learn3">
 <link rel="stylesheet" href="css/family.css?v=family3">
+<link rel="stylesheet" href="css/guide.css?v=1">
+<link rel="preload" href="assets/guide.png" as="image">
 </head>
 <body>
 <div id="app">
@@ -83,6 +85,7 @@
 
   <!-- タイトル -->
   <section id="scrTitle" class="screen title-screen">
+    <div class="host show"><span>なにして あそぶ？</span></div>
     <div class="title-wrap">
       <button id="btnHome" class="title-sub">◀ ホーム</button>
       <h1 class="logo">
@@ -115,6 +118,7 @@
     <button id="btnLearnBack" class="btn ghost">もどる</button>
   </section>
   <section id="scrLoad" class="screen dim">
+    <div class="guide-art book" aria-hidden="true"></div>
     <h2 id="loadText" role="status"></h2>
     <button id="loadRetry" class="btn" hidden>もういちど</button>
     <button id="loadBack" class="btn ghost">もどる</button>
@@ -134,6 +138,7 @@
     <div class="read-head">
       <button id="btnReadBack" class="btn ghost small-btn">もどる</button>
       <div class="read-titles"><div id="readLevel" class="read-level"></div><h2 id="readTitle" class="read-title"></h2></div>
+      <div class="guide-art book" aria-hidden="true"></div>
       <div id="readPage" class="read-page">1／1</div>
     </div>
     <div class="read-paper"><div id="readBody" class="read-body"></div><div id="readProbe" class="read-body read-probe" aria-hidden="true"></div></div>
@@ -146,6 +151,7 @@
 
   <!-- せってい -->
   <section id="scrSettings" class="screen dim">
+    <div class="host think"><span>おとや ヒントを<br>えらべるよ！</span></div>
     <div class="panel">
       <h2>おうちの ひと むけ せってい</h2>
       <p class="opt-note set-note">かずの むずかしさは「ステージを えらぼう」で えらべます</p>
@@ -159,6 +165,7 @@
 
   <!-- ひとやすみ -->
   <section id="scrPause" class="screen dim">
+    <div class="host wave"><span>ひといき つこう！</span></div>
     <div class="panel small">
       <h2>ひとやすみ</h2>
       <button id="btnResume" class="btn big">つづける</button>
@@ -184,7 +191,7 @@
           <div><b id="cDb">0</b><small>こ ダンベル</small></div>
           <div id="cTimeBox" hidden><b id="cTime">0:00</b><small>のこり じかん</small></div>
         </div>
-        <p class="clear-msg" id="cMsg"></p>
+        <div class="host cheer"><p class="clear-msg" id="cMsg"></p></div>
         <button id="btnNext" class="btn big">つぎの ステージへ</button>
         <div class="row">
           <button id="btnAgain" class="btn">もういちど</button>
@@ -201,6 +208,7 @@
 
   <!-- ゲームオーバー（おとなモード: ライフ切れ・時間切れ） -->
   <section id="scrOver" class="screen dim">
+    <div class="host star"><span>また いっしょに<br>やってみよう！</span></div>
     <div class="panel small over-panel">
       <div id="overLevel" class="clear-level"></div>
       <h2 id="overTitle" class="over-title">ゲームオーバー</h2>
@@ -237,8 +245,8 @@
 <script src="js/learn.js?v=learn3"></script>
 <script src="js/learn-ui.js?v=learn3"></script>
 <script src="js/players.js?v=family1"></script>
-<script src="js/family.js?v=family3"></script>
-<script src="js/ui.js?v=family3"></script>
-<script src="js/game.js?v=family1"></script>
+<script src="js/family.js?v=guide1"></script>
+<script src="js/ui.js?v=guide1"></script>
+<script src="js/game.js?v=guide1"></script>
 </body>
 </html>

@@ -1,0 +1,78 @@
+/* 全身6ポーズ。原画は1254px四方、下段の開始位置は603px。 */
+.host, .guide-art, .screen-title { --gx:0%; --gy:0% }
+.host.show, #scrSelect .screen-title { --gx:50% }
+.host.think { --gx:100% }
+.host.star { --gy:92.63% }
+.host.cheer { --gx:48.6%; --gy:92.63% }
+.guide-art.book { --gx:100%; --gy:92.63% }
+.host::after, .guide-art, .screen-title::before {
+  content:""; display:block; flex:none; width:var(--size); aspect-ratio:418/603;
+  background:url(../assets/guide.png) var(--gx) var(--gy) / 300% 207.96% no-repeat;
+  filter:drop-shadow(0 .5vmin .5vmin #17295344);
+  pointer-events:none;
+}
+.host.star::after { clip-path:inset(0 3% 0 0) }
+#scrFamily, #scrTitle, #scrPause, #scrSettings, #scrOver {
+  flex-direction:row; gap:3vmin;
+}
+.host {
+  --size:min(26vw,41vh); flex:none; width:var(--size); display:flex; align-items:center;
+  flex-direction:column; gap:2.5vmin; pointer-events:none;
+}
+.host > span, .host .clear-msg {
+  position:relative; max-width:100%; overflow-wrap:anywhere; text-align:center; color:#20295e; background:white; border-radius:1.1em;
+  box-shadow:0 .2em 0 #9cb9ec,0 .35em .7em #17295333;
+  font-weight:900; font-size:clamp(14px,3.6vmin,32px); line-height:1.4;
+  padding:.55em .72em; white-space:pre-line; text-wrap:balance; word-break:keep-all;
+}
+.host > span::after {
+  position:absolute; content:""; top:calc(100% - 1px); left:45%; border:.6em solid transparent;
+  border-top-color:white;
+}
+#scrFamily .family-panel { min-width:0 }
+#scrFamily:is([data-view=settings],[data-view=records]) .host { --size:min(20vw,32vh) }
+#scrFamily[data-view=create] .icons { max-width:100% }
+#scrFamily[data-view=create] .avatar { width:max(40px,min(7.5vw,11vmin)); height:max(40px,min(7.5vw,11vmin)) }
+#scrTitle { justify-content:center }
+#scrPause .host, #scrOver .host { --size:min(25vw,36vh) }
+#scrSettings .host { --size:min(21vw,34vh) }
+.screen-title { position:relative; --size:calc(var(--u) * 10) }
+.screen-title::before { position:absolute; right:104%; top:50%; transform:translateY(-50%) }
+#scrLearn .screen-title { --size:10vmin }
+#scrLoad .guide-art { --size:25vmin }
+.read-head .guide-art { --size:5.4vmin }
+#scrClear .host {
+  --size:calc(var(--u) * 11); flex-direction:row-reverse; width:auto;
+  max-width:47vw; gap:1vmin;
+}
+#scrClear .clear-main { gap:1.15vmin }
+#scrClear .clear-msg { font-size:max(13px,calc(var(--u) * 3)); padding:.4em .65em; max-width:17em; word-break:normal }
+#scrClear .clear-msg::before {
+  position:absolute; content:""; right:99%; top:40%; border:.5em solid transparent; border-right-color:white;
+}
+#scrClear .host::after { filter:none }
+@media(max-aspect-ratio: 3/2) {
+  .host { --size:22vw }
+  #scrFamily[data-view=create] .avatar { width:max(40px,7.4vw); height:max(40px,7.4vw) }
+  #scrFamily[data-view=create] .icons { gap:.65vw }
+  #scrFamily:is([data-view=settings],[data-view=records]) .host { --size:15vw }
+  #scrFamily:is([data-view=settings],[data-view=records]) .host span { display:none }
+  #scrTitle .host { --size:18vw }
+  #scrTitle .host span { font-size:2vw }
+  #scrSettings .host { --size:18vw }
+  #scrSettings .panel { min-width:70vw }
+}
+@media(max-width:720px) {
+  #scrFamily:is([data-view=settings],[data-view=records]) .host { --size:13vw }
+  #scrFamily:is([data-view=settings],[data-view=records]) .host span { display:none }
+  #scrTitle .host { --size:17vw }
+  #scrTitle .host span { display:none }
+  #scrFamily .host span { font-size:14px }
+  #scrClear .clear-main .row { gap:1vmin }
+  #scrClear .clear-main .row .btn { padding-inline:2vmin }
+}
+#scrSettings .host > span { padding-inline:.45em }
+#scrFamily[data-view=today] .host > span { word-break:normal }
+@media(max-aspect-ratio:3/2) {
+  #scrFamily .host > span { font-size:clamp(14px,2.7vw,28px) }
+}
