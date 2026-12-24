@@ -677,6 +677,28 @@ def answer_block(top, bot, line, wrong=False):
     return img
 
 
+# ---------------------------------------------------------------- もんだいカードの わく
+def frame_gold():
+    """CSS の border-image 用（96 の 大きさ・きりわけは 32）。金の わく ＋ 四すみの びょう ＋ しろい なか"""
+    X, Y = grid(96, 96)
+    img = blank(96, 96)
+    d = rbox(X, Y, 48, 48, 47.6, 47.6, 23)
+    over(img, rgb("#35206e"), cover(d))
+    gold = ramp(np.clip(Y / 96, 0, 1), [(0, "#fff3b0"), (0.5, "#ffc63a"), (1, "#e89c14")])
+    inner = rbox(X, Y, 48, 48, 37.0, 37.0, 13)
+    ring = np.maximum(d + 2.0, -inner)
+    over(img, relight(bevel(ring, 4.5), gold, 0.85, 22, 0.6), cover(ring))
+    over(img, rgb("#8a4e0c"), cover(inner - 1.4))
+    face_ = rbox(X, Y, 48, 48, 35.6, 35.6, 11.6)
+    over(img, rgb("#fdfbff"), cover(face_))
+    over(img, rgb("#8a80c8"), np.clip(1 + face_ / 5, 0, 1) ** 2 * 0.3 * cover(face_))  # ふちの かげ
+    for sx, sy in ((14.5, 14.5), (81.5, 14.5), (14.5, 81.5), (81.5, 81.5)):
+        rr = np.sqrt((X - sx) ** 2 + (Y - sy) ** 2)
+        over(img, rgb("#8a4e0c"), cover(rr - 5.0))
+        over(img, relight(bevel(rr - 4.0, 4.0), rgb("#f6f8ff"), 0.9, 30, 0.62), cover(rr - 4.0))
+    return img
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     data = {}
@@ -700,6 +722,13 @@ def main():
         save(f"plank_{name}", [plank_tile(name)], 64, 28, data)
         save(f"wall_{name}", [wall_tile(name)], WALL_W, WALL_H, data, q=90)
     save("block_wrong", [answer_block("#000000", "#000000", "#000000", wrong=True)], 68, 68, data)
+    save("frame_gold", [frame_gold()], 96, 96, data, q=95)
+    css = os.path.join(REPO, "css", "quiz-art.css")
+    with open(css, encoding="utf-8") as fp:
+        text = fp.read()
+    text = re.sub(r'(sprites/frame_gold\.webp\?h=)[0-9a-f]+', r"\g<1>" + data["frame_gold"]["src"].split("=")[1], text)
+    with open(css, "w", encoding="utf-8", newline="\n") as fp:
+        fp.write(text)
     with open(DATA, "w", encoding="utf-8", newline="\n") as fp:
         fp.write("'use strict';\n/* スライム・アイテム・ブロックの 画像（tools/build_sprites.py で 自動生成） */\n"
                  f"const ITEM_ART = {json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True)};\n")
@@ -710,6 +739,8 @@ def main():
         html = fp.read()
     html = re.sub(r'(js/item-art\.js\?v=)[^"]+', r"\g<1>" + tag, html)
     html = re.sub(r'(assets/sprites/dumbbell_icon\.webp\?h=)[0-9a-f]+', r"\g<1>" + data["dumbbell_icon"]["src"].split("=")[1], html)
+    with open(css, "rb") as fp:
+        html = re.sub(r'(css/quiz-art\.css\?v=)[^"]+', r"\g<1>" + hashlib.sha1(fp.read()).hexdigest()[:8], html)
     with open(index, "w", encoding="utf-8", newline="") as fp:
         fp.write(html)
 

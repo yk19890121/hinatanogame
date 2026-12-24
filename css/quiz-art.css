@@ -1,0 +1,174 @@
+/* ---------------- もんだいの 見た目（style.css / learn.css の 上に かさねる） ---------------- */
+/* わくの 絵は tools/build_sprites.py で 生成。読めない ときは 白い カードに なる */
+
+/* ===== ブロックで こたえる カード（算数・文章問題・こくご） ===== */
+/* 枠の 絵（--fw）は 内がわの 余白に かさねて、カードの 高さを ふやさない */
+.quiz { --fw: clamp(12px, calc(var(--u) * 3.2), 24px); }
+.quiz .quiz-card {
+  border: calc(var(--fw) * 0.5) solid transparent;
+  border-image: url(../assets/sprites/frame_gold.webp?h=2dfcabe0) 96 fill / var(--fw) stretch;
+  background: #fdfbff padding-box;
+  border-radius: calc(var(--fw) * 0.75);
+  padding: calc(var(--u) * 1.1) max(4px, calc(var(--u) * 3.8 + 3px - var(--fw) * 0.5)) calc(var(--u) * 0.6);
+  box-shadow: 0 calc(var(--u) * 1) 0 rgba(30, 20, 90, 0.35), 0 calc(var(--u) * 2) calc(var(--u) * 5) rgba(0, 0, 0, 0.35);
+}
+
+.quiz .q-row { padding-bottom: 2px; } /* タイルの かげが した の 行に かさならない ように */
+
+/* かず: ぷっくりした タイル */
+.quiz .q-num {
+  background: linear-gradient(180deg, #ffffff 0 48%, #eef1ff 52%, #dde3fb);
+  box-shadow: inset 0 0 0 2px #b6bdf0, inset 0 3px 0 2px #fff, 0 4px 0 #8a90d2, 0 6px 6px rgba(40, 30, 110, 0.22);
+  text-shadow: 0 2px 0 #fff, 0 3px 0 rgba(80, 70, 170, 0.28);
+}
+/* ＋ − ＝: まるい バッジ */
+.quiz .q-op { position: relative; isolation: isolate; width: calc(max(42px, calc(var(--u) * 12.5)) * 0.72); font-size: max(22px, calc(var(--u) * 6.6)); color: #fff; text-shadow: 0 2px 0 rgba(110, 30, 0, 0.45); }
+.quiz .q-op::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  top: 50%;
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 36% 26%, #ffe2a0, #ff8a24 48%, #ec3c1c);
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.75), 0 3px 0 #a52a0c, 0 5px 6px rgba(80, 20, 0, 0.3);
+}
+.quiz .q-op ~ .q-term + .q-op { text-shadow: 0 2px 0 rgba(30, 20, 110, 0.45); }
+.quiz .q-op ~ .q-term + .q-op::before { background: radial-gradient(circle at 36% 26%, #d9d2ff, #8a6cff 48%, #4a2fd0); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.75), 0 3px 0 #2c1a90, 0 5px 6px rgba(20, 10, 80, 0.3); }
+/* こたえの「？」: ブロックと おなじ 金わくの 宝石 */
+.quiz .q-ans, .quiz.solved .q-ans {
+  position: relative;
+  text-shadow: 0 3px 0 rgba(10, 30, 100, 0.55), 0 0 6px rgba(255, 255, 255, 0.5);
+  box-shadow: 0 0 0 3px #ffd458, 0 0 0 5px #9a5c0a, 0 5px 0 3px #7a4200, 0 0 calc(var(--u) * 3.4) 4px rgba(90, 190, 255, 0.75);
+  background: linear-gradient(180deg, #a8f6ff, #38a6ff 45%, #1f5ee8);
+}
+.quiz.solved .q-ans { background: linear-gradient(180deg, #e2ffb4, #48d65a 45%, #128c3c); box-shadow: 0 0 0 3px #ffd458, 0 0 0 5px #9a5c0a, 0 6px 0 3px #7a4200, 0 0 calc(var(--u) * 3.8) 5px rgba(100, 255, 130, 0.85); }
+.quiz .q-ans::after { content: ''; position: absolute; left: 12%; right: 12%; top: 6%; height: 34%; border-radius: 999px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.08)); pointer-events: none; }
+
+/* かぞえる ●: くぼんだ トレーに ならべる */
+.quiz .q-term { gap: max(7px, calc(var(--u) * 1.2)); }
+/* トレーは ●の かずに あわせた はば（10こで おりかえすのは もとの まま） */
+.quiz .dots:not(.pv-wrap) { width: auto; min-width: max(30px, calc(var(--u) * 8)); max-width: max(52px, calc(var(--u) * 14.4)); }
+@media (max-height: 500px) { .quiz .dots:not(.pv-wrap) { max-width: calc(10 * 8px + 9 * 2px); } }
+.quiz .dots:not(:empty) { box-sizing: content-box; padding: 1px 6px; border-radius: max(7px, calc(var(--u) * 1.8)); background: linear-gradient(180deg, #dde0f6, #eef0fd); box-shadow: inset 0 2px 3px rgba(40, 30, 110, 0.22), 0 1px 0 #fff; align-content: center; }
+.quiz .dot { box-shadow: inset 0 -2px 2px rgba(0, 0, 0, 0.18), 0 1px 1px rgba(0, 0, 0, 0.35); }
+.quiz.adult .dots:not(:empty), .quiz.nohint .dots { display: none; }
+.quiz .q-help { color: #4a3690; text-shadow: 0 1px 0 #fff; padding: 0 1.4em; background: linear-gradient(90deg, transparent, rgba(255, 206, 74, 0.42) 18% 82%, transparent); border-radius: 999px; }
+.quiz.solved .q-help { color: #0d7a30; background: linear-gradient(90deg, transparent, rgba(110, 230, 130, 0.45) 18% 82%, transparent); }
+
+/* もういちど きく */
+.quiz .voice { background: radial-gradient(circle at 36% 26%, #d9d2ff, #8a6cff 48%, #4a2fd0); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.75), 0 0 0 3px #ffd458, 0 0 0 5px #9a5c0a, 0 7px 0 3px #7a4200; }
+
+/* 文章問題: ノートの ように 1ぶんずつ */
+/* 左右は もとの はば（文が よけいに おりかえさない ように） */
+.quiz.word .quiz-card { padding: calc(var(--u) * 0.4) max(2px, calc(var(--u) * 3 + 3px - var(--fw) * 0.5)) calc(var(--u) * 0.2); }
+.quiz.word .q-word { gap: 0; }
+.quiz.word .ql { padding: 0; border-bottom: 2px dashed rgba(100, 100, 200, 0.28); }
+.quiz.word .ql.ask { border-bottom: 0; width: fit-content; background: linear-gradient(transparent 56%, #ffe468 56% 94%, transparent 94%); border-radius: 4px; }
+.quiz.word .q-word-ans { border-bottom: 0; }
+
+/* こくご */
+.quiz.kokugo .quiz-card { padding: calc(var(--u) * 0.6) max(4px, calc(var(--u) * 2.6 - 3px)) calc(var(--u) * 0.3); }
+.quiz .kq small { background: linear-gradient(180deg, #7a9cff, #3c56d0); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 2px 0 #24348c; }
+.quiz .kq small.k-boss { background: linear-gradient(180deg, #ff6a5a, #c8102e); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 2px 0 #7a0a1c; }
+.quiz .k-choices button { --c: #ff8a1a; --cd: #b85400; background: linear-gradient(180deg, #ffffff 0 50%, #f0f3ff); box-shadow: inset 0 0 0 2px #aab4ee, inset 6px 0 0 var(--c), 0 3px 0 #7c86cc; }
+.quiz .k-choices button:nth-child(2) { --c: #2f86ff; --cd: #154fb0; }
+.quiz .k-choices button:nth-child(3) { --c: #22b46a; --cd: #0c7040; }
+.quiz .k-choices button b { background: radial-gradient(circle at 36% 26%, #fff 0 8%, var(--c) 46%, var(--cd)); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.8), 0 2px 0 var(--cd); }
+.quiz .k-choices button:not(:disabled):hover { background: #fff6d0; }
+.quiz .k-choices button.ng { background: #ffe2e8; box-shadow: inset 0 0 0 3px #ff8aa0; }
+.quiz .k-choices button.ng b { background: #d8102e; }
+.quiz .k-choices button.ok { background: #d8ffe2; box-shadow: inset 0 0 0 3px #2fbc48, 0 3px 0 #18943c, 0 0 12px rgba(80, 240, 120, 0.8); }
+.quiz .k-choices button.ok b { background: #18943c; }
+
+@media (max-height: 500px) {
+  .quiz { --fw: 12px; }
+  .quiz.word .q-word .ql { border-bottom-width: 1px; }
+  .quiz .q-term { gap: 7px; }
+  .quiz .k-choices { gap: 4px; }
+}
+/* とても ひくい 画面: ブロックに かからない ように つめる */
+@media (max-height: 340px) {
+  .quiz .quiz-card { padding-block: 0; }
+  .quiz .q-term { gap: 4px; }
+  .quiz .q-row { padding-bottom: 0; }
+  .quiz .q-foot { margin-top: 0; }
+}
+
+/* ===== クイズ（きせつ・こっき ほか）の 画面 ===== */
+#learnPanel:not([hidden]) {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(120, 100, 240, 0.28), rgba(16, 9, 52, 0.8) 72%),
+    repeating-conic-gradient(from 0deg at 50% 50%, rgba(255, 255, 255, 0.09) 0 5deg, transparent 5deg 15deg),
+    rgba(19, 15, 64, 0.55);
+}
+.lesson-card {
+  --fw: clamp(10px, 2.6vmin, 24px);
+  --fa: clamp(8px, 1.9vmin, 17px);
+  border: calc(var(--fw) * 0.55) solid transparent;
+  border-image: url(../assets/sprites/frame_gold.webp?h=2dfcabe0) 96 fill / var(--fw) stretch;
+  background: #fff9e7 padding-box;
+  border-radius: calc(var(--fw) * 0.75);
+  box-shadow: 0 1vmin 0 rgba(30, 20, 90, 0.5), 0 2vmin 5vmin rgba(8, 5, 36, 0.6);
+}
+.lesson-card .lesson-head {
+  border-radius: max(8px, 2vmin);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.04) 48%, transparent 50%), linear-gradient(115deg, #5b2fd0, #2b50d8 55%, #1f7ae0);
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35), 0 3px 0 #2a1c80;
+}
+.lesson-card .lesson-head strong { text-shadow: 0 0.09em 0 #1c1066, 0 0 0.5em rgba(20, 10, 90, 0.5); }
+.lesson-card .lesson-head b { color: #5a2600; background: linear-gradient(180deg, #fff2a8, #ffc22a 55%, #f0a010); border-radius: 999px; padding: 0.1em 0.75em; box-shadow: inset 0 1px 0 #fff, 0 3px 0 #9a5c0a; }
+.lesson-card .lesson-pause { background: rgba(255, 255, 255, 0.2); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.55); }
+
+/* え: 金の がくぶち */
+.lesson-card .lesson-art, .lesson-card .lesson-right:has(> img) {
+  border: var(--fa) solid transparent;
+  border-image: url(../assets/sprites/frame_gold.webp?h=2dfcabe0) 96 / var(--fa) stretch;
+  border-radius: calc(var(--fa) * 0.75);
+  background-clip: padding-box;
+  box-shadow: 0 0.7vmin 0 rgba(80, 60, 150, 0.28);
+}
+.lesson-card.space .lesson-art { background: radial-gradient(#2b3a78, #070a24) padding-box; }
+
+/* せんたくし: いろちがいの ボタン */
+.lesson-card .choice {
+  --c: #ff5a74; --cd: #b8203c;
+  border: max(3px, 0.6vmin) solid var(--c);
+  border-bottom-width: max(6px, 1.3vmin);
+  border-radius: max(10px, 2.6vmin);
+  box-shadow: 0 0.6vmin 0 var(--cd), 0 1vmin 1.2vmin rgba(50, 40, 120, 0.25);
+}
+.lesson-card .choice:nth-child(2) { --c: #3a92ff; --cd: #1854b4; }
+.lesson-card .choice:nth-child(3) { --c: #2cc474; --cd: #0e7844; }
+.lesson-card .choice:nth-child(4) { --c: #ffa21f; --cd: #b36200; }
+.lesson-card .choice:nth-child(5) { --c: #a46aff; --cd: #5a2cb0; }
+.lesson-card .choice-no {
+  color: #fff;
+  background: radial-gradient(circle at 36% 26%, #fff 0 6%, var(--c) 48%, var(--cd));
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.85), 0 2px 0 rgba(30, 20, 80, 0.35);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+}
+/* 字だけの せんたくしは うすく いろを つける（画像の ある ものは 白の まま） */
+.lesson-card .choice:not(:has(img)):not(.right):not(.wrong) { background: linear-gradient(180deg, #fff 40%, color-mix(in srgb, var(--c) 18%, #fff)); }
+@media (hover: hover) {
+  .lesson-card .choice:hover:enabled { background: #fff; border-color: var(--c); box-shadow: 0 0.6vmin 0 var(--cd), 0 0 0 max(3px, 0.5vmin) #ffd84a, 0 0 2.4vmin #ffd84a; }
+}
+.lesson-card .choice.right { --c: #14b870; --cd: #077044; background: #dcffec; box-shadow: 0 0.6vmin 0 var(--cd), 0 0 2.6vmin rgba(40, 230, 140, 0.9); }
+.lesson-card .choice.wrong { --c: #ee4a6e; --cd: #a8183a; background: #ffe8ee; }
+
+.lesson-card .lesson-foot {
+  border-radius: max(8px, 2vmin);
+  background: linear-gradient(180deg, #fff3c4, #ffe08e);
+  box-shadow: inset 0 0 0 2px #fff, 0 3px 0 #d8a838;
+  margin-bottom: 3px;
+  color: #3a2470;
+}
+.lesson-card .lesson-next { background: linear-gradient(180deg, #ffee8a, #ffb81c 55%, #ff9a08); color: #4a2200; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.7), 0 4px 0 #a45c00; }
+.lesson-card .lesson-hint { background: linear-gradient(180deg, #a87cff, #6a3cd0 55%, #552cb8); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.5), 0 4px 0 #35147c; }
+
+@media (max-height: 480px) {
+  .lesson-card { --fw: 10px; --fa: 8px; }
+}

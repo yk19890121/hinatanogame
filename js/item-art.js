@@ -85,6 +85,12 @@ const ITEM_ART = {
   "src": "assets/sprites/face_normal.webp?h=74b41391",
   "w": 64
  },
+ "frame_gold": {
+  "h": 96,
+  "n": 1,
+  "src": "assets/sprites/frame_gold.webp?h=2dfcabe0",
+  "w": 96
+ },
  "plank_desert": {
   "h": 28,
   "n": 1,

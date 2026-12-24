@@ -36,6 +36,10 @@ Python の Playwright と Chromium を用意し、リポジトリ直下で `pyth
 
 スライム、ダンベル、プロテイン、こたえの ブロック、レンガ、足場、石の かべは `assets/sprites/` の 画像です（一覧は `js/item-art.js`）。作り直すときは `python tools/build_sprites.py`。画像が 読めない ときは、コードで かいた 絵が 出ます。
 
+## もんだいの 見た目
+
+算数・文章問題・こくご・クイズの カードの 見た目は `css/quiz-art.css` です。この ファイルを 読まなければ、もとの 見た目に もどります。金の わくの 絵は `tools/build_sprites.py` で つくります。
+
 ## しんか・クイズ・きょうの もんだいの 音
 
 - 効果音 15種: しんか／メガシンカ（＋7系統の アクセント）、ヒント、こっきが はじける、おたすけの一撃、プレイヤー登録、きょうの もんだい開始、スタンプ ゲット。A案・B案は `source/se/`。切りかえは `python tools/add_sounds.py pick evolve=B` のように（合成し直す ときは `tools/se_design.py`）
