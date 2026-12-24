@@ -349,7 +349,7 @@ const Render = (() => {
     for (const b of L.blocks) if (!b.hidden && vis(b.x)) b.draw(ctx, t, th); // こくごモードは ブロックなし
     for (const d of L.dumbbells) if (!d.taken && vis(d.x)) drawDumbbell(ctx, d.x, d.y, t, d.phase);
     for (const p of L.proteins) if (!p.taken && vis(p.x)) drawProtein(ctx, p.x, p.y, t);
-    for (const e of L.enemies) if (vis(e.x)) e.draw(ctx, t, th.slime);
+    for (const e of L.enemies) if (vis(e.x)) e.draw(ctx, t, th.slime, th.key);
     const h = S.hero;
     for (const g of L.gates) if (g.boss && vis(g.boss.x)) g.boss.draw(ctx, t, th.boss, h ? h.x : 0);
     if (h) {

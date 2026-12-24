@@ -826,6 +826,33 @@ const Assets = (() => {
     return out;
   }
 
+  /* ---------- アイテム・敵・ブロックの 画像（js/item-art.js） ---------- */
+  const ITEMS = typeof ITEM_ART === 'undefined' ? {} : ITEM_ART;
+  Object.values(ITEMS).forEach(picture);
+  // よめて いれば { img, w, h, n }、まだ なら null（よぶ がわは コードの 絵を かく）
+  function art(key) {
+    const info = ITEMS[key];
+    if (!info) return null;
+    const img = picture(info);
+    return ready(img) ? { img, w: info.w, h: info.h, n: info.n } : null;
+  }
+  // コードで かいた タイルを、画像が よめたら かきかえる
+  function repaint(canvas, key) {
+    const info = ITEMS[key];
+    if (!info) return canvas;
+    const img = picture(info);
+    const paint = () => {
+      const x = canvas.getContext('2d');
+      x.setTransform(1, 0, 0, 1, 0, 0);
+      x.clearRect(0, 0, canvas.width, canvas.height);
+      x.imageSmoothingQuality = 'high';
+      x.drawImage(img, 0, 0, canvas.width, canvas.height);
+    };
+    if (ready(img)) paint();
+    else img.addEventListener('load', paint, { once: true });
+    return canvas;
+  }
+
   function build(th, AS, mainCtx) {
     const A = { AS };
     const art = ART[th.key] || {};
@@ -856,9 +883,9 @@ const Assets = (() => {
     A.caps = [0, 1, 2].map((v) => canvasFor(T, OVER + 32, AS, (c) => paintCap(c, g, v)));
     A.endCap = canvasFor(34, OVER + 32, AS, (c) => paintEndCap(c, g));
     A.edge = canvasFor(16, T, AS, (c) => paintEdge(c, g));
-    A.brick = canvasFor(T, T, AS, (c) => paintBrick(c, th.brick));
-    A.plank = canvasFor(T, 28, AS, (c) => paintPlank(c, th.plank));
-    A.wall = canvasFor(WALL_W, WALL_H, AS, (c) => paintWall(c, th.wall, th));
+    A.brick = repaint(canvasFor(T, T, AS, (c) => paintBrick(c, th.brick)), 'brick_' + th.key);
+    A.plank = repaint(canvasFor(T, 28, AS, (c) => paintPlank(c, th.plank)), 'plank_' + th.key);
+    A.wall = repaint(canvasFor(WALL_W, WALL_H, AS, (c) => paintWall(c, th.wall, th)), 'wall_' + th.key);
     A.podium = canvasFor(192, 120, AS, paintPodium);
     A.decor = {};
     for (const k of new Set(th.decor)) {
@@ -880,5 +907,5 @@ const Assets = (() => {
     return cache[id];
   }
 
-  return { get, glow, OVER, WALL_W, WALL_H };
+  return { get, glow, art, OVER, WALL_W, WALL_H };
 })();

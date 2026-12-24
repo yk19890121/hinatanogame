@@ -305,6 +305,31 @@ function drawBlob(ctx, x, y, w, h, c, t, o) {
   ctx.restore();
 }
 
+// ぷるぷる・つぶれる うごきは drawBlob と おなじ。画像は まんなか下（32, 52）が あしもと
+function drawSlimeArt(ctx, x, y, w, h, body, eyes, t, o) {
+  const wob = Math.sin(t * 7 + (o.phase || 0));
+  let sx = 1 + wob * 0.05, sy = 1 - wob * 0.05;
+  if (o.flat) {
+    sx = 1 + o.flat * 0.5;
+    sy = 1 - o.flat * 0.72;
+  }
+  if (o.sq) {
+    sx *= 1 + o.sq * 0.25;
+    sy *= 1 - o.sq * 0.25;
+  }
+  ctx.save();
+  ctx.translate(x, y);
+  if (o.rot) {
+    ctx.translate(0, -h / 2);
+    ctx.rotate(o.rot);
+    ctx.translate(0, h / 2);
+  }
+  ctx.scale(sx * 1.04, sy * 1.04);
+  ctx.drawImage(body.img, -32, -52, body.w, body.h);
+  ctx.drawImage(eyes.img, -32 + (o.dir || 0) * 3.2, -52, eyes.w, eyes.h);
+  ctx.restore();
+}
+
 class Slime {
   constructor(x, y) {
     this.x = x;
@@ -349,12 +374,16 @@ class Slime {
     if (this.y > VIEW_H + 200) this.dead = true;
   }
   get gone() { return this.dead && (this.deathT > 0.6 || this.y > VIEW_H + 300); }
-  draw(ctx, t, c) {
+  draw(ctx, t, c, key) {
     if (this.gone) return;
     if (!this.launched) drawShadow(ctx, this.x, this.y, this.w * 0.5, 0.22);
     const a = this.dead && !this.launched ? Math.max(0, 1 - this.deathT / 0.6) : 1;
     ctx.globalAlpha = a;
-    drawBlob(ctx, this.x, this.y, this.w, this.h, c, t, { dir: this.dir, phase: this.phase, flat: this.dead && !this.launched ? 1 : 0, rot: this.rot, dead: this.dead, sq: this.sq });
+    const o = { dir: this.dir, phase: this.phase, flat: this.dead && !this.launched ? 1 : 0, rot: this.rot, dead: this.dead, sq: this.sq };
+    const body = Assets.art('slime_' + key);
+    const eyes = Assets.art(this.dead ? 'face_dead' : (t + this.phase) % 3.4 < 0.13 ? 'face_blink' : 'face_normal');
+    if (body && eyes) drawSlimeArt(ctx, this.x, this.y, this.w, this.h, body, eyes, t, o);
+    else drawBlob(ctx, this.x, this.y, this.w, this.h, c, t, o);
     ctx.globalAlpha = 1;
   }
 }
@@ -573,6 +602,25 @@ class AnswerBlock {
       ctx.globalAlpha = 1;
       ctx.globalCompositeOperation = 'source-over';
     }
+    const art = Assets.art(wrong ? 'block_wrong' : 'block_' + th.key);
+    if (art) {
+      ctx.drawImage(art.img, -art.w / 2, -art.h / 2, art.w, art.h);
+      if (!wrong) {
+        // ときどき ひかりの すじが はしる
+        ctx.save();
+        rrect(ctx, -30, -30, 60, 60, 13);
+        ctx.clip();
+        const sweep = ((t * 0.6 + this.phase) % 2.2) - 0.6;
+        ctx.fillStyle = 'rgba(255,255,255,0.28)';
+        ctx.beginPath();
+        ctx.moveTo(-30 + sweep * 80, -30);
+        ctx.lineTo(-16 + sweep * 80, -30);
+        ctx.lineTo(-46 + sweep * 80, 30);
+        ctx.lineTo(-60 + sweep * 80, 30);
+        ctx.fill();
+        ctx.restore();
+      }
+    } else {
     ctx.fillStyle = 'rgba(0,0,0,0.3)';
     rrect(ctx, -29, -25, 60, 60, 13);
     ctx.fill();
@@ -623,6 +671,7 @@ class AnswerBlock {
       ctx.lineTo(14, 2);
       ctx.lineTo(18, 18);
       ctx.stroke();
+    }
     }
     const label = this.value == null ? '？' : String(this.value);
     outlinedText(ctx, label, 0, 2, label.length > 3 ? 20 : label.length > 2 ? 26 : label.length > 1 ? 34 : 40, wrong ? '#d9dce4' : '#ffffff', wrong ? '#3a3e48' : c.line, 0.24);
@@ -701,6 +750,15 @@ function drawDumbbell(ctx, x, y, t, phase, scale = 1) {
   ctx.drawImage(Assets.glow('#ffd86a'), -32, -32, 64, 64);
   ctx.globalAlpha = 1;
   ctx.globalCompositeOperation = 'source-over';
+  const art = Assets.art('dumbbell');
+  if (art) {
+    // ゆっくり 左右に まわる（t = phase = 0 の ときは まんなかの こま）
+    const i = Math.round((Math.sin(t * 2.4 + phase) * 0.5 + 0.5) * (art.n - 1));
+    const fw = art.img.naturalWidth / art.n;
+    ctx.drawImage(art.img, i * fw, 0, fw, art.img.naturalHeight, -art.w * 0.48, -art.h * 0.48, art.w * 0.96, art.h * 0.96);
+    ctx.restore();
+    return;
+  }
   ctx.scale(0.35 + Math.abs(spin) * 0.65, 1);
   const bar = ctx.createLinearGradient(0, -3, 0, 3);
   bar.addColorStop(0, '#f2f4fa');
@@ -731,6 +789,14 @@ function drawProtein(ctx, x, y, t) {
   ctx.drawImage(Assets.glow('#ff7aa8'), -38, -38, 76, 76);
   ctx.globalAlpha = 1;
   ctx.globalCompositeOperation = 'source-over';
+  const art = Assets.art('protein');
+  if (art) {
+    const i = Math.round((Math.sin(t * 2) * 0.5 + 0.5) * (art.n - 1));
+    const fw = art.img.naturalWidth / art.n;
+    ctx.drawImage(art.img, i * fw, 0, fw, art.img.naturalHeight, -art.w * 0.56, -art.h * 0.56, art.w * 1.12, art.h * 1.12);
+    ctx.restore();
+    return;
+  }
   const g = ctx.createLinearGradient(-13, 0, 13, 0);
   g.addColorStop(0, '#ffffff');
   g.addColorStop(1, '#bcd4f0');
