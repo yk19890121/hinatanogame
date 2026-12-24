@@ -29,13 +29,13 @@ const Family = (() => {
     const shortNames = { blocks: 'つみき', pieces: 'かたち', word: 'ぶんしょう' };
     const [pose, line] = {
       create: ['wave', 'なんて よぼう？'],
-      pick: ['wave', 'じぶんの マークを\nおしてね！'],
-      home: finished ? ['cheer', 'きょうも がんばったね！'] :
-        ['show', day?.done ? 'つづきから あそぼう！' : 'いっしょに あそぼう！'],
+      pick: ['wave', 'マークを おしてね！'],
+      home: finished ? ['cheer', 'やったね！'] :
+        ['show', day?.done ? 'つづきだよ！' : 'あそぼう！'],
       today: finished ? ['star', 'やったね！'] :
         ['show', 'つぎは\n' + (shortNames[next] || subjects[next]?.name || '') + '！'],
-      settings: ['think', 'どれに しようかな？'],
-      records: ['star', 'がんばった しるしだよ！'],
+      settings: ['think', 'どれに する？'],
+      records: ['star', 'がんばったね！'],
     }[view];
     const host = node('div','host ' + pose);
     host.append(node('span','',line));

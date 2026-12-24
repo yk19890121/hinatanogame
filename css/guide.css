@@ -5,8 +5,9 @@
 .host.star { --gy:92.63% }
 .host.cheer { --gx:48.6%; --gy:92.63% }
 .guide-art.book { --gx:100%; --gy:92.63% }
+/* 案内役は脇役サイズに。もともと小さい見出しでは顔が見える大きさを残す。 */
 .host::after, .guide-art, .screen-title::before {
-  content:""; display:block; flex:none; width:var(--size); aspect-ratio:418/603;
+  content:""; display:block; flex:none; width:min(128px, clamp(calc(var(--size) * .46), 36px, calc(var(--size) * .86))); aspect-ratio:418/603;
   background:url(../assets/guide.png) var(--gx) var(--gy) / 300% 207.96% no-repeat;
   filter:drop-shadow(0 .5vmin .5vmin #17295344);
   pointer-events:none;
@@ -16,14 +17,14 @@
   flex-direction:row; gap:3vmin;
 }
 .host {
-  --size:min(26vw,41vh); flex:none; width:var(--size); display:flex; align-items:center;
-  flex-direction:column; gap:2.5vmin; pointer-events:none;
+  --size:min(26vw,41vh); flex:none; width:min(220px, calc(var(--size) * .8)); display:flex; align-items:center;
+  flex-direction:column; gap:max(10px,1.8vmin); pointer-events:none;
 }
 .host > span, .host .clear-msg {
   position:relative; max-width:100%; overflow-wrap:anywhere; text-align:center; color:#20295e; background:white; border-radius:1.1em;
   box-shadow:0 .2em 0 #9cb9ec,0 .35em .7em #17295333;
-  font-weight:900; font-size:clamp(14px,3.6vmin,32px); line-height:1.4;
-  padding:.55em .72em; white-space:pre-line; text-wrap:balance; word-break:keep-all;
+  font-weight:900; font-size:clamp(14px,2.9vmin,22px); line-height:1.4;
+  padding:.4em .55em; white-space:pre-line; text-wrap:balance; word-break:keep-all;
 }
 .host > span::after {
   position:absolute; content:""; top:calc(100% - 1px); left:45%; border:.6em solid transparent;
@@ -34,6 +35,7 @@
 #scrFamily[data-view=create] .icons { max-width:100% }
 #scrFamily[data-view=create] .avatar { width:max(40px,min(7.5vw,11vmin)); height:max(40px,min(7.5vw,11vmin)) }
 #scrTitle { justify-content:center }
+#scrFamily .host, #scrTitle .host { align-self:flex-end; margin-bottom:calc(25vh - 3vmin) }
 #scrPause .host, #scrOver .host { --size:min(25vw,36vh) }
 #scrSettings .host { --size:min(21vw,34vh) }
 .screen-title { position:relative; --size:calc(var(--u) * 10) }
@@ -74,5 +76,5 @@
 #scrSettings .host > span { padding-inline:.45em }
 #scrFamily[data-view=today] .host > span { word-break:normal }
 @media(max-aspect-ratio:3/2) {
-  #scrFamily .host > span { font-size:clamp(14px,2.7vw,28px) }
+  #scrFamily .host > span { font-size:clamp(14px,2.2vw,22px) }
 }
