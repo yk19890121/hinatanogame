@@ -16,6 +16,23 @@ async function testLearning() {
       for (let i=0; i<4; i++) {
         await game.enterStage(i);
         check(game.mode === 'play', 'start');
+        if (id === 'flags') { // はいった すぐ後: 見る / 見ないで すすむ。えらぶまで せかいは とまる
+          check(game.lessonStep === 'preview', 'preview');
+          const t = game.time;
+          game.update(1);
+          check(game.time === t, 'preview freeze');
+          game.unlockAt = 0;
+          if (i % 2) document.querySelector('.preview-skip').click();
+          else {
+            document.querySelector('.preview-see').click();
+            const names = [...document.querySelectorAll('.preview-flags li b')].map(b => b.textContent);
+            const answers = game.lessonStage.questions.map(q => q.choices.find(c => c.id === q.answerId).text);
+            check(names.join() === answers.join() && names.length === 7, 'preview list');
+            game.unlockAt = 0;
+            document.querySelector('.preview-go').click();
+          }
+          check(game.lessonStep === null && document.getElementById('learnPanel').hidden, 'preview closed');
+        }
         check(!game.solids.some(s => s instanceof AnswerBlock), 'blocks');
         const boss = game.level.gates[4].boss;
         let correct = 0;
@@ -39,6 +56,10 @@ async function testLearning() {
           game.pickLesson(g,0);
           check(game.lessonStep === 'feedback' && g.log.solved === ok && g.log.picks.length === 1, 'answer');
           if (id === 'heritage') check(labels().every((t,k) => t === q.choices[k].text), 'country');
+          if (id === 'pieces') { // こたえた あとも せんたくしが のこる
+            const tags = [...document.querySelectorAll('.choice-tag')].map(e => e.textContent);
+            check(document.querySelectorAll('.choice img').length === 4 && tags.length === (ok ? 1 : 2), 'keep choices');
+          }
           const t = game.time;
           game.update(1);
           check(game.time === t, 'freeze');

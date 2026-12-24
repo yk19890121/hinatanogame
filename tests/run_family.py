@@ -13,6 +13,12 @@ with sync_playwright() as pw:
     p.clock.set_fixed_time('2026-03-12T06:00:00Z')
     p.goto(argv[1] if len(argv)>1 else 'http://127.0.0.1:8766/', wait_until='domcontentloaded')
 
+    def wait_stage():
+        p.wait_for_function("Game.mode==='play'||UI.onScreen('read')")
+        if ev("Game.lessonStep==='preview'"):  # こっき: こたえを 見る / 見ないで すすむ
+            ev('Game.unlockAt=0')
+            click('#learnPanel .preview-skip')
+
     def ready():
         p.wait_for_function("typeof Game !== 'undefined' && Game.mode === 'demo'")
         ev("Game.render=()=>{}")
@@ -41,7 +47,7 @@ with sync_playwright() as pw:
 
     for i,item in enumerate(items):
         print(i,item,flush=True)
-        p.wait_for_function("Game.mode==='play'||UI.onScreen('read')")
+        wait_stage()
         if item['id']=='kokugo':
             ev("()=>{for(let n=0;n<30 && btnReadStart.hidden;n++)btnReadNext.click();btnReadStart.click()}")
         assert ev('Game.mode')=='play'
@@ -52,7 +58,7 @@ with sync_playwright() as pw:
             click('#btnPauseDaily')
             assert ev('Players.today().done')==0
             click('#startDaily')
-            p.wait_for_function("Game.mode==='play'||UI.onScreen('read')")
+            wait_stage()
             if item['id']=='kokugo':
                 ev("()=>{for(let n=0;n<30 && btnReadStart.hidden;n++)btnReadNext.click();btnReadStart.click()}")
         ev("""()=>{

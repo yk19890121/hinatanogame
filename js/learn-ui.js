@@ -94,6 +94,59 @@ const LearnUI = (() => {
     document.body.classList.add('studying');
   }
 
+  /* こっき: ステージに 入った すぐ後。こたえ（正解の 国旗と 名前）を 見るか、見ないで すすむかを えらぶ。
+     クイズと おなじ パネルに だすので、そのあいだ せかいは とまる */
+  function preview(game) {
+    const stage = game.lessonStage;
+    const button = (cls, text, fn) => {
+      const b = node('button', cls, text);
+      b.onclick = () => {
+        if (game.lessonStep !== 'preview' || game.mode !== 'play' || performance.now() < game.unlockAt) return;
+        b.blur();
+        game.unlockAt = performance.now() + 350; // れんだで つぎの ボタンまで おさない
+        fn();
+      };
+      return b;
+    };
+    const card = (title, main, foot) => {
+      const box = node('div', 'lesson-card preview');
+      const head = node('div', 'lesson-head');
+      const pause = node('button', 'lesson-pause', 'Ⅱ');
+      pause.setAttribute('aria-label', 'ひとやすみ');
+      pause.onclick = () => game.pause();
+      head.append(node('b', '', stage.questions.length + 'もん'), node('strong', '', title), pause);
+      box.append(head, main, foot);
+      panel.replaceChildren(box);
+    };
+    const ask = () => {
+      const main = node('div', 'preview-ask');
+      main.append(node('p', '', 'こたえを さきに みる？'), button('preview-see', '👀 みる', list),
+        button('preview-skip', 'みないで すすむ ▶', () => game.closePreview()));
+      card('こっきの もんだい', main, node('div', 'lesson-foot', 'みると こっきの なまえを おぼえられるよ'));
+    };
+    const list = () => {
+      Sound.play('select');
+      const flags = node('ul', 'preview-flags');
+      for (const q of stage.questions) {
+        const item = node('li', '');
+        const img = stage.images.get(q.image).cloneNode();
+        img.alt = '';
+        // 長い 名前は「・」や「れんぽう」の ところで おる
+        const name = node('b', '');
+        q.choices.find(c => c.id === q.answerId).text.split(/(?<=・)|(?=れんぽう|きょうわこく)/)
+          .forEach((part, k) => { if (k) name.append(document.createElement('wbr')); name.append(part); });
+        item.append(img, name);
+        flags.append(item);
+      }
+      const foot = node('div', 'lesson-foot');
+      foot.append(button('lesson-next preview-go', 'おぼえた！ はじめる ▶', () => game.closePreview()));
+      card('この ステージの こっき', flags, foot);
+    };
+    ask();
+    panel.hidden = false;
+    document.body.classList.add('studying');
+  }
+
   function detail(q) {
     const answer = q.choices.find(c => c.id === q.answerId);
     if (q.mode === 'blocks') return (q.layerCounts.length > 1 ? 'したから ' + q.layerCounts.join(' ＋ ') + ' ＝ ' : 'ぜんぶで ') + answer.text + 'こ';
@@ -121,14 +174,23 @@ const LearnUI = (() => {
     });
     const hint = panel.querySelector('.lesson-hint');
     if (hint) hint.hidden = true;
-    if (q.solution) {
+    if (q.mode === 'pieces') {
+      // せんたくしは のこして、えらんだ ものと 正解に ふだを つける。左の 形は 分け方の 絵に かえる
+      panel.querySelectorAll('.choice').forEach((button, i) => {
+        const c = q.choices[i], ok = c.id === q.answerId, mine = c.id === q.picks[0];
+        if (!ok && !mine) return button.classList.add('other');
+        button.append(node('em', 'choice-tag', (ok ? (mine ? 'せいかい！' : 'こっちが せいかい') : 'えらんだ こたえ').replace(' ', matchMedia('(max-height:480px)').matches ? '\n' : ' ')));
+      });
+      const solution = stage.images.get(q.solution).cloneNode();
+      solution.alt = 'くみあわせの れい';
+      panel.querySelector('.lesson-art').replaceChildren(solution, node('strong', 'lesson-caption', 'こうやって つくれるよ'));
+    } else if (q.solution) {
       const right = panel.querySelector('.lesson-right');
       const solution = stage.images.get(q.solution).cloneNode();
-      solution.alt = q.mode === 'blocks' ? 'だんごとの かず' : 'くみあわせの れい';
+      solution.alt = 'だんごとの かず';
       right.replaceChildren(solution);
       const chosen = q.choices.find(c => c.id === q.picks[0]);
-      const caption = node('div', q.solved ? 'yes' : 'no', 'えらんだ こたえ　' +
-        (q.mode === 'blocks' ? chosen.text + 'こ' : chosen.id + 'ばん'));
+      const caption = node('div', q.solved ? 'yes' : 'no', 'えらんだ こたえ　' + chosen.text + 'こ');
       right.append(caption);
     }
     const message = panel.querySelector('.lesson-foot span');
@@ -179,5 +241,5 @@ const LearnUI = (() => {
     });
     list.scrollTop = 0;
   }
-  return { menu, loading, hide, show, feedback, review };
+  return { menu, loading, hide, show, preview, feedback, review };
 })();

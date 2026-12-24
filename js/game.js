@@ -428,11 +428,18 @@ const Game = {
     UI.setDb(0);
     UI.setModeTag(this.playMode, ADULT.TIME);
     UI.hideQuiz();
-    UI.banner(`レベル${lv}・ステージ ${i + 1}`, this.adult ? `おとなモード　${st.name}` : this.lesson ? this.lesson.name : this.story ? this.story.title : st.name);
+    const title = () => UI.banner(`レベル${lv}・ステージ ${i + 1}`, this.adult ? `おとなモード　${st.name}` : this.lesson ? this.lesson.name : this.story ? this.story.title : st.name);
+    // こっき: はいった すぐ後に「こたえを みる / みないで すすむ」。だいめいは そのあとで
+    if (this.playMode === 'flags' && lessonStage) {
+      this.lessonStep = 'preview';
+      this.unlockAt = performance.now() + 300;
+      this.afterPreview = () => { title(); this.after(0.4, () => MediaAudio.Voice.play('start')); };
+      LearnUI.preview(this);
+    } else title();
     // BGM候補から あたらしく ランダムに（やりなおし・つぎの ステージ でも）
     MediaAudio.BGM.shuffle();
     Cheers.preload(3);
-    this.after(0.4, () => MediaAudio.Voice.play('start'));
+    if (this.lessonStep !== 'preview') this.after(0.4, () => MediaAudio.Voice.play('start'));
     // この ステージの ボスの え → 仲間の え（レアが でた ときに つかう）の じゅんに よむ
     // オトナモードは ボスの え が よめるまで うごかさず、じかんも はからない（よみこみ中に 時計を すすめない）
     const art = bossGate.boss.art, stage = this.level;
@@ -840,6 +847,16 @@ const Game = {
       UI.markChoice(n, false);
       this.wrong(b);
     }
+  },
+
+  // こっきの こたえを 見る カードを とじて、ステージを はじめる
+  closePreview() {
+    if (this.mode !== 'play' || this.lessonStep !== 'preview') return;
+    this.lessonStep = null;
+    LearnUI.hide();
+    Input.reset();
+    Sound.play('select');
+    this.afterPreview();
   },
 
   showLesson(g) {
