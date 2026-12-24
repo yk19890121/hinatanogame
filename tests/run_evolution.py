@@ -21,7 +21,7 @@ with sync_playwright() as pw:
       for(const key of ['voice','music','sfx']) G.setSetting(key,false);
       const ids=new Set(), sheetIds=new Set(), frames=new Set();
       const counts=STAGES.map((_,i)=>buildLevel(i).dumbbells.length);
-      assert(counts.every(n=>n>=20),'dumbbells');
+      assert(counts.every(n=>n>=50),'dumbbells');
       const originalStart=Evolution.start;
       const ctx=document.createElement('canvas').getContext('2d');
       ctx.canvas.width=ctx.canvas.height=320;
@@ -36,17 +36,17 @@ with sync_playwright() as pw:
         G.setLevel(k===2?8:1);
         G.startStage(k%4);
         const h=G.hero, evo=h.evolution;
-        assert(!G.stats.db && !evo.rank && dbGoal.textContent==='/ 10','reset');
+        assert(!G.stats.db && !evo.rank && dbGoal.textContent==='/ 20','reset');
         ids.add(evo.id);
         await Promise.all(evo.sheets.map(s=>s.img.decode()));
         const hitbox=[h.w,h.h];
-        for(let n=1;n<=36;n++){
+        for(let n=1;n<=71;n++){
           G.level.dumbbells.push({x:h.x,y:h.y-60,taken:false,phase:0});
           G.updatePlay(1/60,h.y);
-          const rank=n<10?0:n<20?1:2;
+          const rank=n<20?0:n<50?1:2;
           assert(G.stats.db===n && +dbCount.textContent===n && evo.rank===rank,'count '+n);
-          assert(dbGoal.textContent===(n<10?'/ 10':n<20?'/ 20':'★'),'goal');
-          if(n===10 || n===20){
+          assert(dbGoal.textContent===(n<20?'/ 20':n<50?'/ 50':'★'),'goal');
+          if(n===20 || n===50){
             const s=evo.sheets[rank-1];
             assert(s.img.src.endsWith(evo.id+'-'+rank+'.webp'),'family');
             sheetIds.add(s.img.src);

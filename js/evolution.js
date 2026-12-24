@@ -34,9 +34,9 @@ const Evolution = (() => {
 
   function collect(game) {
     const count = game.stats.db;
-    if (count !== 10 && count !== 20) return;
+    if (count !== 20 && count !== 50) return;
     const h = game.hero, evo = h.evolution;
-    const rank = evo.rank = count === 10 ? 1 : 2;
+    const rank = evo.rank = count === 20 ? 1 : 2;
     const form = forms[evo.id], color = form[2];
     const y = h.y - h.h / 2;
     MediaAudio.Sfx.play(rank === 1 ? 'evolve' : 'mega_evolve');
