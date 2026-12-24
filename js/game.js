@@ -392,6 +392,7 @@ const Game = {
     this.solids = [...L.blocks, ...L.gates, ...L.podium];
     this.enemySolids = [...L.gates, ...L.podium];
     this.hero = new Hero(3 * T, GROUND_Y);
+    this.hero.evolution = Evolution.start();
     this.camX = 0;
     this.checkpoint = { x: 3 * T, y: GROUND_Y };
     this.stats = { db: 0, correct: 0, first: 0, total: 0 };
@@ -570,6 +571,7 @@ const Game = {
       if (d.taken || Math.abs(d.x - h.x) > 36 || d.y < h.y - h.h - 22 || d.y > h.y + 12) continue;
       d.taken = true;
       this.stats.db++;
+      Evolution.collect(this);
       UI.setDb(this.stats.db);
       Sound.play('coin');
       this.fx.sparkle(d.x, d.y, 8, '#ffe14a', 200);

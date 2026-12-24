@@ -212,6 +212,7 @@ body.touchy .howto { display: none; }
   font-size: max(15px, calc(var(--u) * 3.6));
 }
 .db-icon { width: max(22px, calc(var(--u) * 5.4)); height: auto; filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.3)); }
+#dbGoal { font-size:.78em; color:#ffdf6e; white-space:nowrap }
 .db-pill.bump { animation: bump 0.35s; }
 .stage-chip { font-size: max(12px, calc(var(--u) * 2.6)); padding: calc(var(--u) * 0.9) calc(var(--u) * 2.4); transition: opacity 0.3s; }
 body.quizzing .stage-chip { opacity: 0; }

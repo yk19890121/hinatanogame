@@ -813,7 +813,9 @@ class Hero {
       ctx.restore();
     }
     const blink = this.invuln > 0 && !this.forced && Math.floor(t * 18) % 2 === 0;
-    Sprites.draw(ctx, 'hero', frame, this.x, this.y, HERO_SPRITE_S, this.facing < 0, power ? 'gold' : null, blink ? 0.45 : 1);
+    if (!Evolution.draw(ctx, this, frame, blink)) {
+      Sprites.draw(ctx, 'hero', frame, this.x, this.y, HERO_SPRITE_S, this.facing < 0, power ? 'gold' : null, blink ? 0.45 : 1);
+    }
     // ダブルバイセップスの ときは ちからこぶが キラッ
     if (frame === 27) {
       for (const [dx, i] of [[-61, 0], [61, 1]]) {

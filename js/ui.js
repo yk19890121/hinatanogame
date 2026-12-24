@@ -385,6 +385,7 @@ const UI = (() => {
 
   function setDb(n) {
     const el = $('dbCount');
+    $('dbGoal').textContent = n < 10 ? '/ 10' : n < 20 ? '/ 20' : '★';
     el.textContent = n;
     const pill = el.parentElement;
     pill.classList.remove('bump');
