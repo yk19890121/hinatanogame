@@ -24,7 +24,7 @@ const Learn = (() => {
           !q.choices.some(c => c.id === q.answerId) ||
           q.choices.some(c => typeof c.id !== 'string' || (mode !== 'pieces' && !c.text) ||
             (['pieces', 'heritage'].includes(mode) && !c.image)) ||
-          (mode !== 'odd' && !q.image) || (mode === 'seasons' && !q.rect) ||
+          (mode !== 'odd' && !q.image) || (mode === 'seasons' && (!q.rect || !q.caption)) ||
           (['pieces', 'blocks'].includes(mode) && !q.solution) ||
           (mode === 'blocks' && q.layerCounts.reduce((a,b) => a+b, 0) !== Number(q.choices.find(c => c.id === q.answerId).text)))
         throw Error('question: ' + q.uid);
@@ -43,7 +43,7 @@ const Learn = (() => {
   // この面の絵だけを保持。全ての解説も読み終えてから走り始める。
   async function load(mode, lv, i, signal) {
     if (!catalogs.has(mode)) {
-      const r = await fetch(new URL('catalog/' + mode + '.json', root), { signal });
+      const r = await fetch(new URL('catalog/' + mode + '.json' + (mode === 'seasons' ? '?v=2' : ''), root), { signal });
       if (!r.ok) throw Error('HTTP ' + r.status);
       catalogs.set(mode, validate(await r.json(), mode));
     }

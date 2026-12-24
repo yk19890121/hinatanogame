@@ -93,3 +93,4 @@ body.in-menu #learnPanel:not([hidden]) { display:none }
   .heritage .lesson-right { gap:1.6vmin }
   .odd .choice { font-size:18px }
 }
+.lesson-caption { flex:none; color:#203974; font-size:clamp(17px,3.8vmin,32px); line-height:1.25; text-wrap:balance }

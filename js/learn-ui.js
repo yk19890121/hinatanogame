@@ -43,6 +43,7 @@ const LearnUI = (() => {
     if (q.image) {
       const art = node('div', 'lesson-art');
       art.append(Learn.picture(stage, q));
+      if (q.caption) art.append(node('strong', 'lesson-caption', q.caption));
       main.append(art);
     }
     const right = node('div', 'lesson-right');
@@ -151,7 +152,7 @@ const LearnUI = (() => {
     log.forEach((q, i) => {
       const row = node('li', 'word lesson-log' + (q.miss ? ' miss' : ''));
       const label = id => q.choices.find(c => c.id === id).text || id + 'ばん';
-      row.append(node('strong', q.solved ? 'yes' : 'no', (q.solved ? '○ ' : '× ') + (i+1) + '　' + (q.name || q.text)));
+      row.append(node('strong', q.solved ? 'yes' : 'no', (q.solved ? '○ ' : '× ') + (i+1) + '　' + (q.caption || q.name || q.text)));
       if (q.image) {
         const art = node('div', 'review-art');
         art.append(Learn.picture(stage, q));
