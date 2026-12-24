@@ -197,6 +197,8 @@ const Game = {
     // まえの ステージの えんしゅつ・こえ・よやくを ぜんぶ とめる（あとから ならない ように）
     if (this.cutin) this.cutin.cancel();
     this.cutin = null;
+    if (this.show) this.show.cancel();
+    this.show = null;
     MediaAudio.Voice.cancel();
     MediaAudio.Fireworks.stop(0.25);
     MediaAudio.setHeld(false);
@@ -494,7 +496,7 @@ const Game = {
     }
     Input.poll();
     // オトナモードの じかん: えがく かい数 では なく じっさいの けいか じかんで へらす（演出中も とめない。ポーズ中は とめる）
-    if (this.mode === 'play' && this.clock.on && !this.ending && raw > 0) this.tickClock(Math.min(raw, 0.25));
+    if (this.mode === 'play' && this.clock.on && !this.ending && !this.show && raw > 0) this.tickClock(Math.min(raw, 0.25));
     this.acc += dt;
     const STEP = 1 / 120;
     let n = 0;
@@ -522,6 +524,11 @@ const Game = {
 
   update(dt) {
     if (this.mode === 'paused' || this.mode === 'boot' || this.lessonStep) return;
+    // しんかの へんしんシーン中は せかいを ぜんぶ とめる
+    if (this.show) {
+      if (this.show.update(dt)) this.show = null;
+      return;
+    }
     this.time += dt;
     // せいかいの カットイン中は せかいを とめる（てき・ボス・タイマー・パワーの のこりじかん）
     if (this.cutin) this.cutin.update(dt);
@@ -592,7 +599,7 @@ const Game = {
       cheer = 'itemProtein'; // たいりょくが まんタンでも とれたら ならす
     }
     // ほかの こえが なっている・まっている ときは はぶく（あとから ならさない）
-    if (cheer) MediaAudio.Item.play(cheer);
+    if (cheer && !this.show) MediaAudio.Item.play(cheer); // へんしんシーン中は なまえの こえに ゆずる
     for (const s of L.springs) {
       s.update(dt);
       if (h.vy >= 0 && Math.abs(h.x - s.x) < 40 && prevY <= s.top + 14 && h.y >= s.top - 1) {
@@ -1384,6 +1391,7 @@ const Game = {
     if (!this.A) return;
     Render.scene(ctx, this);
     Render.post(ctx, this);
+    if (this.show) this.show.draw(ctx, this.viewW);
   },
 
   /* ---------------- ステージえらびの え ---------------- */

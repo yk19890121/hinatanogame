@@ -4,11 +4,12 @@
 
 必要: numpy / Pillow。ひかりを あてて 立体に 描く。大きさは ゲームの あたり判定に あわせて ある。
 """
-import hashlib, json, math, os, re
+import hashlib, json, math, os, re, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 from build_backgrounds import rgb, lerp, smooth, ramp, vnoise
+from build_goal import goal_art
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -723,6 +724,9 @@ def main():
         save(f"wall_{name}", [wall_tile(name)], WALL_W, WALL_H, data, q=90)
     save("block_wrong", [answer_block("#000000", "#000000", "#000000", wrong=True)], 68, 68, data)
     save("frame_gold", [frame_gold()], 96, 96, data, q=95)
+    print("goal", flush=True)
+    for name, frames, w, h, q in goal_art(sys.modules[__name__]):
+        save(name, frames, w, h, data, q=q)
     css = os.path.join(REPO, "css", "quiz-art.css")
     with open(css, encoding="utf-8") as fp:
         text = fp.read()

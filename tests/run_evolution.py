@@ -20,6 +20,7 @@ with sync_playwright() as pw:
       const assert=(ok,msg)=>{if(!ok)throw Error(msg)};
       for(const key of ['voice','music','sfx']) G.setSetting(key,false);
       const ids=new Set(), sheetIds=new Set(), frames=new Set();
+      let shows=0;
       const counts=STAGES.map((_,i)=>buildLevel(i).dumbbells.length);
       assert(counts.every(n=>n>=50),'dumbbells');
       const originalStart=Evolution.start;
@@ -50,6 +51,13 @@ with sync_playwright() as pw:
             const s=evo.sheets[rank-1];
             assert(s.img.src.endsWith(evo.id+'-'+rank+'.webp'),'family');
             sheetIds.add(s.img.src);
+            // へんしんシーン: せかいは とまり、おわると もとに もどる
+            assert(G.show && document.body.classList.contains('evolving'),'show');
+            const before=[G.time,h.x];
+            let steps=0;
+            while(G.show && steps<720){ G.update(1/120); if(steps++%12===0) G.render(); assert(!G.show || (G.time===before[0] && h.x===before[1]),'frozen'); }
+            assert(!G.show && !document.body.classList.contains('evolving'),'show ends');
+            shows++;
             const visited=new Set();
             const draw=ctx.drawImage.bind(ctx);
             ctx.drawImage=(img,x,y,w,height,...rest)=>{
@@ -78,11 +86,11 @@ with sync_playwright() as pw:
           }
         }
         assert(G.dbCheer===1 && evo.rank===2,'35 cycle');
-        assert(G.fx.texts.filter(t=>['しんか！','メガシンカ！'].includes(t.str)).length===2,'effects');
         G.startDemo();
         assert(!G.hero.evolution,'demo');
       }
       Evolution.start=originalStart;
+      assert(shows===14,'shows '+shows);
       return [[...ids].sort(),sheetIds.size,frames.size,counts];
     }""")
     assert result[:3] == [['04','05','09','10','11','14','16'],14,224], result

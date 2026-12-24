@@ -895,7 +895,110 @@ class Projectile {
   }
 }
 
+/* ゴール: アーチ・表彰台・トロフィー・風船（絵は tools/build_goal.py）。画像が よめない ときは かんたんな 絵 */
 function drawGoal(ctx, g, t, A) {
+  const x = g.x, y = GROUND_Y;
+  const arch = Assets.art('goal_arch'), podium = Assets.art('goal_podium');
+  const trophy = Assets.art('goal_trophy'), balloons = Assets.art('goal_balloons');
+  if (!arch || !podium || !trophy || !balloons) { drawGoalSimple(ctx, g, t, A); return; }
+  if (g.reached && g.since == null) g.since = t;
+  const up = g.since == null ? 0 : Ease.outBack(clamp((t - g.since) / 0.7, 0, 1)); // ゴールしたら トロフィーが うかぶ
+  const frame = (art, i, dx, dy) => {
+    const fw = art.img.naturalWidth / art.n;
+    ctx.drawImage(art.img, i * fw, 0, fw, art.img.naturalHeight, dx, dy, art.w, art.h);
+  };
+  const cy = y - 250 - up * 32; // ひかりの まんなか
+  // うしろの こうごう
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.translate(x, cy);
+  ctx.rotate(t * 0.4);
+  const R = 150 + up * 130;
+  const rg = ctx.createRadialGradient(0, 0, 12, 0, 0, R);
+  rg.addColorStop(0, `rgba(255,236,150,${0.4 + up * 0.3})`);
+  rg.addColorStop(1, 'rgba(255,236,150,0)');
+  ctx.fillStyle = rg;
+  for (let i = 0; i < 12; i++) {
+    const a = (i / 12) * TAU;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.arc(0, 0, R, a - 0.11, a + 0.11);
+    ctx.fill();
+  }
+  ctx.restore();
+  // 風船（柱の そとがわで ゆれる）
+  for (let i = 0; i < 6; i++) {
+    const side = i < 3 ? -1 : 1, k = i % 3;
+    const ax = x + side * 152, ay = y - 318;
+    const bx = ax + side * [26, 50, 12][k] + Math.sin(t * 1.3 + i * 1.7) * 6;
+    const by = ay - [34, 4, 66][k] + Math.sin(t * 2 + i * 2.3) * 4;
+    ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(ax, ay + 24);
+    ctx.quadraticCurveTo(ax + side * 4, by + 36, bx, by + 24);
+    ctx.stroke();
+    frame(balloons, (i + (side > 0 ? 2 : 0)) % balloons.n, bx - balloons.w / 2, by - 30);
+  }
+  frame(arch, 0, x - arch.w / 2, y - arch.h + 8);
+  // 看板の もじ（アーチの まるみに そわせる）
+  [['ゴ', -62], ['ー', 0], ['ル', 62]].forEach(([ch, dx], i) => {
+    ctx.save();
+    ctx.translate(x + dx, y - 406 + (dx / 150) ** 2 * 46 + Math.sin(t * 5 - i * 0.9) * 2.5 + 1);
+    ctx.rotate(Math.atan((2 * 46 * dx) / (150 * 150)));
+    outlinedText(ctx, ch, 0, 3, 52, '#7a0620', '#7a0620', 0.26);
+    const fg = ctx.createLinearGradient(0, -24, 0, 24);
+    fg.addColorStop(0, '#ffffff');
+    fg.addColorStop(0.55, '#fff3a0');
+    fg.addColorStop(1, '#ffc21a');
+    outlinedText(ctx, ch, 0, 0, 52, fg, '#a81030', 0.2);
+    ctx.restore();
+  });
+  // かざりの はた（看板の 下で ゆれる）
+  const flags = ['#ffd23f', '#3fd4ff', '#ff5a8a', '#7de05a', '#b48aff'];
+  const sag = (u) => y - 318 + Math.sin(u * Math.PI) * 24;
+  ctx.strokeStyle = '#fff6d0';
+  ctx.lineWidth = 2.5;
+  ctx.beginPath();
+  for (let i = 0; i <= 20; i++) ctx.lineTo(x - 139 + (i / 20) * 278, sag(i / 20));
+  ctx.stroke();
+  for (let i = 0; i < 9; i++) {
+    const u = (i + 0.5) / 9, fx = x - 139 + u * 278, fy = sag(u);
+    ctx.fillStyle = flags[i % flags.length];
+    ctx.strokeStyle = 'rgba(40,10,60,0.5)';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    ctx.moveTo(fx - 11, fy);
+    ctx.lineTo(fx + 11, fy);
+    ctx.lineTo(fx + Math.sin(t * 4 + i) * 3, fy + 23);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  }
+  frame(podium, 0, x - podium.w / 2, y - 116);
+  // トロフィー（はじめは だいの 上。ゴールしたら ヒーローの あたまの 上へ）
+  const ty = y - 98 - 108 - up * 122 + Math.sin(t * 2.4) * 3;
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.globalAlpha = 0.55 + Math.sin(t * 3) * 0.15;
+  ctx.drawImage(Assets.glow('#ffe58a'), x - 100, ty - 40, 200, 190);
+  ctx.restore();
+  frame(trophy, Math.round((Math.sin(t * 1.6) * 0.5 + 0.5) * (trophy.n - 1)), x - trophy.w / 2, ty);
+  // きらきら
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.fillStyle = '#ffffff';
+  for (const [dx, dy, p] of [[-52, -232, 0], [46, -196, 2.1], [-150, -386, 4], [150, -372, 1.2], [0, -462, 3.2], [-92, -60, 5.1], [100, -92, 0.9], [66, -300, 4.6]]) {
+    const a = Math.max(0, Math.sin(t * 4 + p));
+    if (a < 0.05) continue;
+    ctx.globalAlpha = a;
+    starPath(ctx, x + dx, y + dy, 5 + a * 9, 1.6, 4, 0);
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+function drawGoalSimple(ctx, g, t, A) {
   const x = g.x, y = GROUND_Y;
   ctx.drawImage(A.podium, x - 96, y - 120, 192, 120);
   // はた

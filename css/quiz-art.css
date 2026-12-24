@@ -172,3 +172,8 @@
 @media (max-height: 480px) {
   .lesson-card { --fw: 10px; --fa: 8px; }
 }
+
+/* しんかの へんしんシーン中は ボタンや 表示を かくす */
+#hud, #touch, #quiz { transition: opacity 0.2s, transform 0.55s cubic-bezier(0.2, 1.5, 0.4, 1); }
+body.evolving #hud, body.evolving #touch, body.evolving #quiz { opacity: 0 !important; }
+body.evolving #hud *, body.evolving #quiz * { pointer-events: none !important; }

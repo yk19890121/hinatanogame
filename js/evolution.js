@@ -39,18 +39,14 @@ const Evolution = (() => {
     const rank = evo.rank = count === 20 ? 1 : 2;
     const form = forms[evo.id], color = form[2];
     const y = h.y - h.h / 2;
-    MediaAudio.Sfx.play(rank === 1 ? 'evolve' : 'mega_evolve');
-    MediaAudio.Sfx.play('evo_' + accents[evo.id]);
-    // おなじ フレームの ダンベル声援より 先に 予約する（声が ある ときは 声援を はぶく）
-    MediaAudio.Voice.line(`evo_${evo.id}_${rank}`);
+    // へんしんシーン（せかいは とまる）。効果音は シーンの ヤマに あわせて 中で ならす
+    if (game.show) game.show.cancel();
+    game.show = EvolutionShow.create(game, { rank, color, name: form[rank-1] + ((rank === 1 ? !['05', '10'].includes(evo.id) : ['04', '16'].includes(evo.id)) ? 'マッチョ' : ''), accent: accents[evo.id], sheets: evo.sheets, voice: `evo_${evo.id}_${rank}` });
+    // シーンが おわって せかいが うごきだしたら あしもとで もう ひとかがやき
     game.fx.ring(h.x, y, color, 20, 145, .55, 9);
     game.fx.flash(h.x, y, '#fff4ad', 160, .32);
     game.fx.sparkle(h.x, y, 28, color, 320);
     if (rank === 2) game.fx.ring(h.x, y, '#fff8dc', 54, 190, .7, 6);
-    game.fx.text(rank === 1 ? 'しんか！' : 'メガシンカ！', h.x, Math.max(150,h.y-185),
-      { size: 45, life: 1.4, top:'#fff', bot:color, stroke:'#25144e', vy:-24 });
-    game.fx.text(form[rank-1], h.x, Math.max(150,h.y-185)-44,
-      { size: 28, life: 1.4, top:'#fff', bot:'#ffec99', stroke:'#25144e', vy:-24 });
   }
 
   function draw(ctx, h, frame, blink) {

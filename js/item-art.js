@@ -91,6 +91,30 @@ const ITEM_ART = {
   "src": "assets/sprites/frame_gold.webp?h=2dfcabe0",
   "w": 96
  },
+ "goal_arch": {
+  "h": 492,
+  "n": 1,
+  "src": "assets/sprites/goal_arch.webp?h=eb447ece",
+  "w": 380
+ },
+ "goal_balloons": {
+  "h": 60,
+  "n": 4,
+  "src": "assets/sprites/goal_balloons.webp?h=b09dee43",
+  "w": 44
+ },
+ "goal_podium": {
+  "h": 124,
+  "n": 1,
+  "src": "assets/sprites/goal_podium.webp?h=6a0ac797",
+  "w": 212
+ },
+ "goal_trophy": {
+  "h": 116,
+  "n": 13,
+  "src": "assets/sprites/goal_trophy.webp?h=b23371e6",
+  "w": 116
+ },
  "plank_desert": {
   "h": 28,
   "n": 1,
