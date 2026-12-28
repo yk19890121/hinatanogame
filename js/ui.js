@@ -549,6 +549,7 @@ const UI = (() => {
     $('btnAgain').hidden = !!game.daily;
     $('btnClearSel').textContent = game.daily ? 'きょうの もんだいへ' : 'ステージを えらぶ';
     if (game.daily) Family.clear();
+    if (!(game.kokugo && Kokugo.sample)) Family.reward(r.earned);
     renderLog(r.log || []);
     show('clear');
   }

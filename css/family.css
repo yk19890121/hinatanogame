@@ -77,10 +77,6 @@
 .month { justify-content:space-between }
 .month button { min-width:44px; padding:.3em }
 .days { display:grid; grid-template-columns:repeat(7,1fr); grid-auto-rows:1fr; flex:1; align-items:center; justify-items:center }
-.days span { display:grid; place-items:center; width:100%; position:relative; border-radius:1em }
-.days b { color:#516ab2 }
-.days .now { outline:2px solid #ff9621; background:#fff4bb }
-.days .stamped { background:#ffde6a; color:#8d3600; display:flex; justify-content:center; font-size:.85em }
 .scores strong { color:#18408e }
 .score { display:flex; align-items:center; justify-content:space-between; gap:1vmin; padding:.42em .15em; border-bottom:1px solid #dce2f6 }
 .score b { color:#1455b6; white-space:nowrap }
@@ -121,3 +117,67 @@
 .pause-actions .btn { min-height:44px; padding-inline:1em }
 #btnPauseDaily { grid-column:1/-1; background:#d9e7ff; color:#294789 }
 #scrPause h2 { font-size:max(20px,calc(var(--u) * 4.6)) }
+
+/* クリアシール、日別の記録 */
+#scrFamily[data-view=home] .family-row:last-child { font-size:.9em }
+#scrFamily #resetHistory { font-size:.8em; color:#992040; background:#ffe6ec }
+#scrFamily dialog { max-width:min(90vw,28em); padding:4vmin; border:4px solid white; border-radius:4vmin; color:var(--deep); background:#f2f8ff; text-align:center; touch-action:pan-y }
+#scrFamily dialog::backdrop { background:#0d1547b8 }
+.reset-dialog p { font-size:.86em }
+.family-btn.danger { background:#b82346; box-shadow:0 .18em #741531 }
+#scrFamily[data-view=records] .family-head { justify-content:space-between }
+#scrFamily[data-view=records] .family-head h2 { display:none }
+#scrFamily[data-view=records] .family-head button { position:static; padding:.38em .72em; font-size:.91em }
+.journal-tabs { display:flex; gap:1vmin; font-size:.95em }
+.journal-tabs [aria-pressed=true] { background:#354cb2; color:white }
+.record-body { grid-template-columns:1.04fr 1fr }
+.days { gap:2px; grid-template-rows:.76fr }
+.days b { color:#516ab2 }
+.days b:first-child { color:#c64156 }
+.days button { border-radius:.55em; background:#f1f6ff; width:100%; height:100%; padding:0; position:relative }
+.days .now { outline:2px solid #ffac18; outline-offset:-2px }
+.days .played,.days .stamped { background:#d5f8ed; color:#056247 }
+.days .played::after,.days .stamped::after { content:'●'; font-size:.56em; position:absolute; right:3%; bottom:1% }
+.days .stamped::after { content:'✓'; font-size:.8em }
+.days [aria-pressed=true] { background:#364fbc; color:white }
+.legend { color:#086856; text-align:center; padding-top:.5em; font-size:.78em }
+.day-detail { text-align:center; white-space:pre-line }
+.day-detail strong { display:block; font-size:1.2em; margin-bottom:.3em }
+.done-note { border-radius:1em; background:#d5f8ed; color:#056247; padding:.18em }
+.day-stats { margin:.3em 0; font-size:.93em }
+.result-line { display:flex; align-items:center; text-align:left; padding:.45em .1em; border-top:2px dashed #dce7ff; gap:.4em; font-size:.9em }
+.result-line small { display:block; color:#576799 }
+.result-line b { margin-left:auto; white-space:nowrap }
+.result-line .seal { width:max(38px,2.6em) }
+.album-bar,.seal-book,.seal-slot { display:flex; align-items:center; justify-content:center; gap:var(--gap) }
+.album-bar button { padding-inline:.75em }
+#scrFamily .album-bar select { background:white; max-width:57vw }
+.seal-book { background:radial-gradient(#f3e3c0 1px,transparent 1.2px) 0 0 / 15px 15px,#fffdf3; width:100%; flex:1; border-radius:.9em; box-shadow:0 .2em #e6c797,inset 0 0 0 3px white; min-height:0 }
+.seal-slot { flex-direction:column; width:23%; font-size:.87em; gap:1vmin }
+.best-stars { color:#ffb113; -webkit-text-stroke:.035em #a75108; line-height:1.1; font-size:1.22em }
+.seal-button { padding:0; border-radius:50% }
+.seal { display:grid; place-items:center; flex:none; position:relative; width:min(16vw,26vh,240px); aspect-ratio:1; border-radius:50%; background:conic-gradient(#ffbd31,#fff9ae,#ffb326,#ffec78,#db6c00,#ffdc46,#fffac7,#ffbd31); box-shadow:inset 0 0 0 1px #e29b32,0 .36vmin .55vmin #70412155 }
+.seal::before { content:''; position:absolute; inset:6%; border-radius:50%; background:radial-gradient(white 51%,#d0f5ff 67%,#4c81ce 68%,#112650 71%); border:1px solid #283873 }
+.seal-art { width:78%; height:78%; border-radius:50%; background-size:800% 600%; mix-blend-mode:multiply }
+.seal.empty { background:#f7f4e9; color:#b7af9e; border:.55vmin dashed #c8c4b5; box-shadow:none; font-size:7vmin }
+.seal.empty::before { display:none }
+.seal-total { color:#773e06; background:#ffecab; padding:.18em 1em; border-radius:2em }
+.seal-large[open] { display:grid; justify-items:center; gap:2vmin }
+.seal-large .seal { width:50vmin }
+#scrClear #cMsg { display:flex; align-items:center; gap:.5em }
+#cMsg .seal { width:calc(var(--u) * 10); min-width:34px }
+.new-seal { color:#ae4002 }
+@media(prefers-reduced-motion:no-preference) {
+  #cMsg:has(.new-seal) .seal,.seal-large .seal { animation:stick .45s ease-out }
+  @keyframes stick { from { transform:scale(1.6) rotate(-24deg); opacity:.1 } 70% { transform:scale(.92) } }
+}
+@media(max-width:840px),(max-height:480px) {
+  #app #scrFamily[data-view=records] > .host { display:none }
+  #scrFamily[data-view=records] .family-panel { width:96vw }
+  .month { gap:2px }
+  .month button { min-width:32px; min-height:32px }
+  .seal { width:min(18vw,25vh) }
+  .seal-total { font-size:.92em }
+  .legend { font-size:11px }
+  .days .stamped::after { font-size:9px }
+}

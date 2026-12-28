@@ -138,13 +138,16 @@ const Family = (() => {
     const card = button('today','',daily,'today-card');
     const done = day.done === day.items.length;
     const stars = node('div','day-stars');
-    day.items.forEach((_,i) => stars.append(node('span',i < day.done ? 'filled' : '', '★')));
+    day.items.forEach((_,i) => stars.append(node('span',i < day.done ? 'filled' : '', i < day.done ? '✓' : '○')));
     card.append(node('strong','',done ? 'きょうは ぜんぶ クリア！' : 'きょうの もんだい！'),
       stars,node('b','',day.done+' / '+day.items.length+' クリア　▶'));
     const row = node('div','family-row');
     row.append(button('freePlay','じゆうに あそぶ', () => game.toTitle(),'family-btn aqua'),
       button('records','きろくを みる',() => records()));
-    panel.append(card,row,button('parents','⚙ おうちの ひとへ',settings,'family-light'));
+    const links = node('div','family-row');
+    links.append(button('album','シールちょう',() => album(),'family-btn sun'),
+      button('parents','⚙ おうちの ひとへ',settings,'family-light'));
+    panel.append(card,row,links);
   }
 
   function daily() {
@@ -164,7 +167,7 @@ const Family = (() => {
     panel.append(list);
     if (focus) list.scrollTop = focus.offsetTop - list.offsetTop;
     if (done) {
-      panel.append(node('strong','stamp-note','💪 スタンプを もらったよ！'),button('seeStamp','スタンプを みる', () => records(),'family-btn sun'));
+      panel.append(button('seeStamp','きょうの きろく', () => records(),'family-btn sun'));
     } else {
       panel.append(button('startDaily',day.done ? 'つづきから ▶' : 'はじめる ▶',start,'family-btn sun'));
     }
@@ -190,15 +193,12 @@ const Family = (() => {
   function clear() {
     const day = Players.data.day;
     const item = day.items[day.done];
-    $('cMsg').textContent = item ? 'つぎは ' + subjects[item.id].name + '！' : 'ぜんぶ クリア！ スタンプ ゲット！';
-    $('btnNext').textContent = item ? 'つぎへ ▶' : 'スタンプを みる';
+    $('cMsg').textContent = item ? 'つぎは ' + subjects[item.id].name + '！' : 'ぜんぶ クリア！';
+    $('btnNext').textContent = item ? 'つぎへ ▶' : 'きょうの きろく';
     $('clearLevel').textContent = 'きょうの ' + day.done + ' / ' + day.items.length + '　' + $('clearLevel').textContent;
-    // クリアの 声の あとに 案内（ぜんぶ おわったら スタンプの 音）
+
     if (item) MediaAudio.Voice.line('next_' + item.id);
-    else {
-      MediaAudio.Sfx.play('stamp_get');
-      MediaAudio.Voice.line('stamp');
-    }
+    else MediaAudio.Voice.line('g_cheer');
   }
   function next() {
     const day = Players.data.day;
@@ -261,33 +261,158 @@ const Family = (() => {
         }
         home();
       },'family-btn sun'));
+    const reset = button('resetHistory','きろくを リセット',() => {
+      const dialog = node('dialog','reset-dialog');
+      const controls = node('div','family-row');
+      controls.append(button('cancelReset','やめる',() => dialog.close()),
+        button('confirmReset','きろくを けす',() => {
+          if (!Players.resetRecords()) return dialog.close();
+          dialog.close();
+          choose(Players.current);
+        },'family-btn danger'));
+      dialog.append(node('strong','',Players.current.name + ' の きろくを けす？'),
+        node('p','','ほし・シール・カレンダー・きょうの すすみぐあいが ぜんぶ きえます。もとには もどせません。'),
+        node('p','','なまえ・マーク・せっていと、ほかの ひとの きろくは のこります。'),controls);
+      panel.append(dialog);
+      dialog.onclose = () => dialog.remove();
+      dialog.showModal();
+    },'family-light');
+    line.append(reset);
     panel.append(line,list,note,row);
   }
 
-  function records(month = new Date()) {
-    const data = Players.data;
-    const panel = screen('records','きろくと スタンプ',home);
+  // Each course owns a permanent cell in each of four 8×6 sheets.
+  const startCell = { normal:0, word:5, kokugo:8, seasons:13, flags:18, pieces:25,
+    blocks:28, space:31, odd:32, heritage:37, adult:43 };
+  function seal({id,lv,i}) {
+    const n = startCell[id] + lv - 1;
+    const el = node('span','seal');
+    const art = node('span','seal-art');
+    const sheet = ['dragon','mech','wild','gear'][i];
+    art.style.backgroundImage = 'url("assets/stamps/' + sheet + '.webp")';
+    art.style.backgroundPosition = (n%8*100/7)+'% '+Math.floor(n/8)*20+'%';
+    el.append(art);
+    el.dataset.seal = sheet + n;
+    return el;
+  }
+  function reward(earned) {
+    const msg = $('cMsg');
+    const owned = game.starsFor(game.levelNo,game.stageIdx) >= 2;
+    if (earned) MediaAudio.Sfx.play('stamp_get');
+    if (owned && !earned) return;
+    const text = (earned ? 'シール ゲット！' : '★★ で シールが もらえるよ！') + (game.daily ? '\n' + msg.textContent : '');
+    msg.replaceChildren(node('b',earned ? 'new-seal' : '',text));
+    if (owned) msg.prepend(seal(Players.stage(game)));
+  }
+  const course = p => Players.albums[p.id].name + '　' + (Learn.modes[p.id] ? 'コース' : 'レベル') + p.lv;
+  function journal(title, tab, date) {
+    const panel = screen('records',title,home);
+    const row = node('div','journal-tabs');
+    for (const [id,label,open] of [
+      ['calendar','カレンダー',() => records(date)],
+      ['album','シールちょう',() => album(undefined,date)],
+      ['summary','これまで',() => summary(date)]]) {
+      const b = button('tab-'+id,label,open,'family-light');
+      b.setAttribute('aria-pressed',String(id===tab));
+      row.append(b);
+    }
+    panel.firstChild.append(row);
+    return panel;
+  }
+  const collected = pages => pages.reduce((sum,p) => sum + p.count,0);
+  function album(target = Players.get('lastSeal',{}),date) {
+    const pages = Players.collection();
+    const index = Math.max(0,pages.findIndex(p => p.id===target.id && p.lv===target.lv));
+    const page = pages[index];
+    const panel = journal('シールちょう','album',date);
+    const bar = node('div','album-bar');
+    const select = node('select','');
+    select.setAttribute('aria-label','シールの ページ');
+    pages.forEach((p,j) => select.add(new Option(course(p)+'　'+p.count+'/4',j,false,j===index)));
+    select.onchange = () => album(pages[+select.value],date);
+    const turn = d => album(pages[(index+d+pages.length)%pages.length],date);
+    bar.append(button('prevPage','◀',() => turn(-1),'family-light'),select,
+      button('nextPage','▶',() => turn(1),'family-light'));
+    const book = node('div','seal-book');
+    page.scores.forEach((stars,i) => {
+      const item = {...page,i};
+      const slot = node('div','seal-slot');
+      slot.append(node('b','','ステージ '+(i+1)));
+      if (stars>=2) {
+        const b = button('','',() => {
+          const d = node('dialog','seal-large');
+          d.append(seal(item),node('strong','',course(page)+'　ステージ '+(i+1)),
+            button('','とじる',()=>d.close(),'family-btn'));
+          panel.append(d);
+          d.onclose = () => d.remove();
+          d.showModal();
+        },'seal-button');
+        b.setAttribute('aria-label','ステージ '+(i+1)+' の シールを みる');
+        b.append(seal(item));
+        slot.append(b);
+      } else slot.append(node('span','seal empty','？'));
+      slot.append(node('span','best-stars','★'.repeat(stars)+'☆'.repeat(3-stars)));
+      book.append(slot);
+    });
+    panel.append(bar,book,node('strong','seal-total','あつめた シール　'+collected(pages)+' / '+pages.length*4+' まい'),
+      node('div','family-note','★★ か ★★★ で クリアすると、ステージごとに 1まい もらえるよ！'));
+  }
+
+  function records(date = new Date()) {
+    const panel = journal('きろく','calendar',date);
     const body = node('div','record-body');
     const calendar = node('div','calendar');
-    const y = month.getFullYear(), m = month.getMonth();
+    const y = date.getFullYear(), m = date.getMonth();
+    const selected = Players.dateKey(date), today = Players.dateKey();
+    const month = Players.history(selected);
     const bar = node('div','month');
     bar.append(button('prevMonth','◀',() => records(new Date(y,m-1,1)),'family-light'),
-      node('strong','',y+'ねん '+(m+1)+'がつ'),button('nextMonth','▶',() => records(new Date(y,m+1,1)),'family-light'));
-    calendar.append(bar);
+      node('strong','',y+'ねん '+(m+1)+'がつ'),button('goToday','きょう',() => records(),'family-light'),
+      button('nextMonth','▶',() => records(new Date(y,m+1,1)),'family-light'));
     const grid = node('div','days');
+    const completed = new Set(Players.data.stamps);
     for (const d of ['にち','げつ','か','すい','もく','きん','ど']) grid.append(node('b','',d));
     for (let i=0;i<new Date(y,m,1).getDay();i++) grid.append(node('span',''));
     for (let i=1;i<=new Date(y,m+1,0).getDate();i++) {
-      const key = Players.dateKey(new Date(y,m,i)), stamp = data.stamps.includes(key);
-      const day = node('span',key === Players.dateKey() ? 'now' : '',i);
-      if (stamp) {
-        day.classList.add('stamped');
-        day.append(node('b','','💪'));
-        day.setAttribute('aria-label',i+'にち クリア');
-      }
-      grid.append(day);
+      const day = new Date(y,m,i), k = Players.dateKey(day);
+      const done = completed.has(k), played = !!month[k];
+      const b = button('',i,() => records(day),done ? 'stamped' : played ? 'played' : '');
+      b.setAttribute('aria-pressed',String(k===selected));
+      b.setAttribute('aria-label',i+'にち'+(done?' きょうの もんだい クリア':played?' あそんだ':''));
+      if (k===today) b.classList.add('now');
+      grid.append(b);
     }
-    calendar.append(grid);
+    calendar.append(bar,grid,node('small','legend','● あそんだ　 ✓ きょうの もんだい クリア'));
+    const detail = node('div','scores day-detail');
+    const row = month[selected];
+    detail.append(node('strong','',(m+1)+'がつ '+date.getDate()+'にち の きろく'));
+    if (completed.has(selected)) detail.append(node('div','done-note','✓ きょうの もんだい クリア！'));
+    if (!row) {
+      detail.append(node('p','family-note',completed.has(selected) ? 'このひは クリアの しるしだけ のこっているよ。' :
+        'このひの きろくは ないよ。\nしるしの ある ひを おしてね。'));
+    } else {
+      detail.append(node('div','day-stats','いっかいで せいかい　'+row.first+' / '+row.total+' もん'),
+        node('div','day-stats','クリア '+row.results.length+'かい　シール '+row.results.filter(r=>r.earned).length+'まい'));
+      for (const r of [...row.results].reverse()) {
+        const line = node('div','result-line');
+        const label = node('div','',course(r));
+        label.append(node('small','',(r.daily?'きょうの もんだい':'じゆう')+'　ステージ '+(r.i+1)));
+        line.append(label,node('b','best-stars','★'.repeat(r.stars)));
+        if (r.earned) {
+          const b = button('','',()=>album(r,date),'seal-button');
+          b.setAttribute('aria-label','シールちょうを みる');
+          b.append(seal(r));
+          line.append(b);
+        }
+        detail.append(line);
+      }
+    }
+    body.append(calendar,detail);
+    panel.append(body);
+  }
+  function summary(date) {
+    const panel = journal('これまで','summary',date);
+    const data = Players.data;
     const scores = node('div','scores');
     const totals = Object.values(data.stats).reduce((t,r) => ({total:t.total+r.total,first:t.first+r.first}),{total:0,first:0});
     const rate = r => r.total ? Math.round(100*r.first/r.total)+'%' : '―';
@@ -295,7 +420,7 @@ const Family = (() => {
     const metrics = [
       ['といた もんだい',totals.total+'もん'],['いっかいで せいかい', rate(totals)],
       ['ステージ クリア', data.clears+'かい'],['あつめた ほし', '★ '+Players.stars()],
-      ['スタンプ',data.stamps.length+'にち'],['れんぞく',Players.streak()+'にち'],
+      ['シール',collected(Players.collection())+'まい'],['きょうの もんだい クリア',data.stamps.length+'にち'],['れんぞく クリア',Players.streak()+'にち'],
     ];
     for (const [id,r] of Object.entries(data.stats)) metrics.push([subjects[id]?.name || 'おとな', r.first+'/'+r.total+'　'+rate(r)]);
     for (const [label,n] of metrics) {
@@ -303,8 +428,7 @@ const Family = (() => {
       line.append(label,node('b','',n));
       scores.append(line);
     }
-    body.append(calendar,scores);
-    panel.append(body);
+    panel.append(scores);
   }
-  return { init, pick, home, leave, clear, next };
+  return { init, pick, home, leave, clear, next, reward };
 })();

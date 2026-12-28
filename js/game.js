@@ -1319,23 +1319,24 @@ const Game = {
     this.fwStopped = false;
     UI.hideQuiz();
     const st = this.stats;
-    const ratio = st.total ? st.first / st.total : 1;
+    const ratio = st.total ? st.first / st.total : 0;
     const stars = ratio >= 0.85 ? 3 : ratio >= 0.5 ? 2 : 1;
     const key = this.starKey(this.levelNo, this.stageIdx);
     const rec = this.record();
+    const earned = stars >= 2 && !(this.kokugo && Kokugo.sample) && !(rec.stars[key] >= 2);
     rec.stars[key] = Math.max(rec.stars[key] || 0, stars);
     const left = this.adult ? Math.ceil(this.clock.left) : null;
     if (this.adult) {
       rec.best = rec.best || {};
       rec.best[key] = Math.max(rec.best[key] || 0, left); // のこり じかんの さいこう
     }
-    Players.finish(this);
+    Players.finish(this, stars, earned);
     Players.set(this.recordKey(), rec); // モードごとに べつの きろく
     this.after(2.8, () => {
       this.mode = 'clear';
       UI.hud(false);
       // けっか画面に きりかわっても BGM・こえ・はなびの おとは そのまま（やりなおさない）
-      UI.showClear({ stars, correct: st.correct, db: st.db, last: this.stageIdx >= STAGES.length - 1, lv: this.levelNo, log: this.qlog, adult: this.adult, kokugo: this.kokugo, left });
+      UI.showClear({ stars, earned, correct: st.correct, db: st.db, last: this.stageIdx >= STAGES.length - 1, lv: this.levelNo, log: this.qlog, adult: this.adult, kokugo: this.kokugo, left });
     });
   },
 

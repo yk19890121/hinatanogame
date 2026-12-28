@@ -148,6 +148,18 @@ const Store = {
       return d;
     }
   },
+  removeRecords(keys, prefix) {
+    try {
+      const remove = new Set(keys.map(k => 'macho_' + k));
+      for (const k of Object.keys(localStorage)) {
+        if (remove.has(k) || k.startsWith('macho_' + prefix)) localStorage.removeItem(k);
+      }
+      return true;
+    } catch {
+      document.getElementById('saveWarning').hidden = false;
+      return false;
+    }
+  },
   set(k, v) {
     try {
       localStorage.setItem('macho_' + k, JSON.stringify(v));

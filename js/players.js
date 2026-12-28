@@ -106,6 +106,31 @@ const Players = (() => {
     if (!data.day?.done) data.day = null;
     save();
   }
+  // 日課の達成日（従来の data.stamps）とは別に、実際に遊んだ日ごとに記録。
+  const history = date => get('history1_' + date.slice(0,7), {});
+  function logDay(update) {
+    const date = dateKey(), month = history(date);
+    update(month[date] ||= { total:0, first:0, results:[] });
+    set('history1_' + date.slice(0,7), month);
+  }
+  const albums = { ...subjects, adult:{ name:'おとな', levels:ADULT_LEVELS.length } };
+  function stage(game) {
+    const id = subject(game);
+    return { id, lv:game.levelNo - (id === 'word' ? 5 : 0), i:game.stageIdx };
+  }
+  function collection() {
+    const pages = [];
+    for (const [id,s] of Object.entries(albums)) {
+      const k = Learn.modes[id] ? 'progressLearn_v1_' + id :
+        id === 'adult' ? 'progressAdult' : id === 'kokugo' ? 'progressKokugo' : 'progress2';
+      const best = get(k,null)?.stars || {};
+      for (let lv=1; lv<=s.levels; lv++) {
+        const scores = STAGES.map((_,i) => best[level({id,lv}) + '-' + (i+1)] || 0);
+        pages.push({ id,lv,scores,count:scores.filter(n => n>=2).length });
+      }
+    }
+    return pages;
+  }
   // 通常の誤答→再挑戦も、最初に答えた1回だけ数える。
   function answer(game, ok) {
     if (!current || (game.kokugo && Kokugo.sample)) return;
@@ -113,10 +138,13 @@ const Players = (() => {
     const row = data.stats[id] ||= { total: 0, first: 0 };
     row.total++;
     if (ok) row.first++;
+    logDay(r => { r.total++; if (ok) r.first++; });
     save();
   }
-  function finish(game) {
+  function finish(game, stars, earned) {
     if (!current || (game.kokugo && Kokugo.sample)) return;
+    logDay(r => r.results.push({ ...stage(game), stars, earned, daily:!!game.daily }));
+    if (earned) set('lastSeal', stage(game));
     const k = stageKey(game.playMode, game.levelNo, game.stageIdx);
     data.recent[k] = ++data.clears;
     const day = data.day, run = game.daily;
@@ -129,10 +157,20 @@ const Players = (() => {
     }
     save();
   }
+  function resetRecords() {
+    const keys = ['progress','progress_v1_backup','progress2','progressAdult','progressKokugo',
+      'progressKokugoSample','lastSeal',...Object.keys(Learn.modes).map(id => 'progressLearn_v1_' + id)].map(key);
+    const prefix = key('history1_');
+    if (!Store.removeRecords(keys, prefix)) return false;
+    for (const k of memory.keys()) if (keys.includes(k) || k.startsWith(prefix)) memory.delete(k);
+    data = { settings:data.settings, stats:{}, stamps:[], recent:{}, clears:0 };
+    save();
+    return true;
+  }
   function stars() {
     const keys = ['progress2','progressAdult','progressKokugo', ...Object.keys(Learn.modes).map(id => 'progressLearn_v1_' + id)];
     return keys.reduce((sum,k) => sum + Object.values(get(k, null)?.stars || {}).reduce((a,b) => a + Number(b),0),0);
   }
-  return { list, icons, subjects, register, select, get, set, dateKey, streak, today, configure, mode, level, answer, finish, stars,
+  return { resetRecords, list, icons, subjects, stage, albums, collection, history, register, select, get, set, dateKey, streak, today, configure, mode, level, answer, finish, stars,
     get current() { return current; }, get data() { return data; } };
 })();
