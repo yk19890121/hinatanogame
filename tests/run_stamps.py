@@ -28,6 +28,23 @@ with sync_playwright() as pw:
     }""")
     click('#album')
     assert '2 / 192' in p.inner_text('.seal-total')
+    for subject in ev('Object.keys(Players.albums)'):
+        p.select_option('.album-bar select',subject)
+        click('.highlight .seal-slot:last-child button')
+        p.wait_for_function("Game.mode==='play'||UI.onScreen('read')")
+        assert ev('[Game.playMode,Game.levelNo,Game.stageIdx,Game.daily]')==[
+            'normal' if subject=='word' else subject,6 if subject=='word' else 1,3,None]
+        if subject=='kokugo':
+            click('#btnReadBack')
+        else:
+            if subject=='flags':
+                ev('Game.unlockAt=0')
+                click('#learnPanel .preview-skip')
+            click('#btnPause')
+            assert p.inner_text('#btnPauseDaily')=='シールちょうへ'
+            click('#btnPauseDaily')
+        assert p.is_visible('.seal-book') and ev('!Game.albumRun && Players.today().done===0')
+        print('album launch and back:',subject)
     p.select_option('.album-bar select','word')
     assert ev("document.querySelector('.highlight .seal').dataset.seal==='dragon5'")
     click('#familyBack')
@@ -51,19 +68,24 @@ with sync_playwright() as pw:
     assert 'しるしだけ' in p.inner_text('.day-detail')
     click('#goToday')
     click('#familyBack')
-    ev("()=>{Game.daily=null;Game.levelNo=1;Game.enterStage(0)}")
+    click('#album')
+    click('.seal-play:has(.tried)')
+    assert ev('Game.mode==="play" && !Game.daily && Game.albumRun && Game.levelNo===1 && Game.stageIdx===0')
     finish(4)
     assert p.locator('#cMsg .new-seal').count()==1
     click('#btnAgain')
     finish(6)
     assert not p.locator('#cMsg .new-seal').count()
     assert ev('Game.starsFor(1,0)')==3
-    ev('Family.leave(Family.home)')
+    click('#btnNext')
+    assert p.is_visible('.highlight [data-seal="dragon0"]')
+    assert ev('!Game.albumRun && Players.today().done===1')
+    click('#familyBack')
     click('#records')
     assert 'シール 1まい' in p.inner_text('.day-detail')
     assert '13 / 21' in p.inner_text('.day-detail')
     click('.result-line button')
-    click('.seal-slot button')
+    click('.seal-slot button:has([data-seal=dragon0])')
     assert p.is_visible('dialog .seal')
     click('dialog button')
     click('#familyBack')

@@ -35,6 +35,7 @@ const Game = {
   get lesson() { return Learn.modes[this.playMode]; },
   lessonRecords: new Map(),
   daily: null,
+  albumRun: null,
   get kokugo() { return this.playMode === 'kokugo'; }, // こくごモード（物語を よんで 3択。ルールは さんすうモードと おなじ）
 
   init() {
@@ -310,7 +311,7 @@ const Game = {
       return this.loadLesson(i);
     }
     if (!this.kokugo) return this.startStage(i);
-    if (this.daily) return this.loadLesson(i);
+    if (this.daily || this.albumRun) return this.loadLesson(i);
     const lv = this.levelNo, r = Kokugo.get(lv, i + 1);
     if (!r) { // まだ よみこみ中: おわったら もういちど（ステージえらびに いる とき だけ）
       Kokugo.load(lv, i + 1).then(() => setTimeout(() => { if (this.mode === 'demo' && this.kokugo && this.levelNo === lv && UI.onScreen('select')) this.enterStage(i); }, 0));

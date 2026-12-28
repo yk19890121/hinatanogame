@@ -127,6 +127,7 @@ const Family = (() => {
   }
   function normalMode() {
     game.daily = null;
+    game.albumRun = null;
     game.setPlayMode('normal');
     syncMode();
   }
@@ -178,17 +179,22 @@ const Family = (() => {
     const item = day.items[day.done];
     MediaAudio.Sfx.play('daily_start');
     game.daily = { date: day.date, index: day.done };
+    playItem(item);
+  }
+  function playItem(item) {
     game.setPlayMode(Players.mode(item));
     game.levelNo = Players.level(item);
     syncMode();
     game.enterStage(item.i);
   }
-  function leave(destination = daily) {
+  function leave(destination) {
+    const run = game.albumRun;
     game.startDemo();
     Sound.suspend(false);
     MediaAudio.BGM.shuffle();
-    if (destination === pick) normalMode();
-    destination();
+    if (destination === pick || run) normalMode();
+    if (run && !destination) return album(run.item,run.date,run.scroll);
+    (destination || daily)();
   }
   function clear() {
     const day = Players.data.day;
@@ -320,7 +326,7 @@ const Family = (() => {
     return panel;
   }
   const collected = pages => pages.reduce((sum,p) => sum + p.count,0);
-  function album(target = Players.get('lastSeal',{}),date) {
+  function album(target = Players.get('lastSeal',{}),date,scroll) {
     const pages = Players.collection();
     const panel = journal('シールちょう','album',date);
     panel.classList.add('album-panel');
@@ -365,17 +371,21 @@ const Family = (() => {
           b.append(seal(item),node('span','best-stars','★'.repeat(stars)));
           slot.append(b);
         } else {
-          const empty = node('span',stars?'seal empty tried':'seal empty',stars?'★':'');
-          empty.setAttribute('role','img');
-          empty.setAttribute('aria-label',title+(stars?' ほし 1つ':' まだ'));
-          slot.append(empty);
+          const play = button('','',() => {
+            game.daily = null;
+            game.albumRun = { item, date, scroll:book.scrollTop };
+            playItem(item);
+          },'seal-button seal-play');
+          play.setAttribute('aria-label',title+(stars?' ほし 1つ':' まだ')+' あそぶ');
+          play.append(node('span',stars?'seal empty tried':'seal empty',stars?'★':'▶'));
+          slot.append(play);
         }
         row.append(slot);
       });
       book.append(row);
       return row;
     });
-    panel.append(bar,book,node('div','family-note','○ まだ　　★ あと ひとつ　　★★・★★★ で シール ゲット！'));
+    panel.append(bar,book,node('div','family-note','▶ と ★ を おすと あそべるよ！　★★・★★★ で シール ゲット！'));
     function focusPage(id,lv) {
       const row = rows[pages.findIndex(p => p.id===id && p.lv===lv)];
       if (!row) return;
@@ -388,6 +398,11 @@ const Family = (() => {
       jump.value = '';
     };
     focusPage(target.id,target.lv);
+    if (scroll != null) {
+      const row = book.querySelector('.highlight');
+      if (row && row.offsetTop >= scroll + header.offsetHeight &&
+          row.offsetTop + row.offsetHeight <= scroll + book.clientHeight) book.scrollTop = scroll;
+    }
   }
 
   function records(date = new Date()) {

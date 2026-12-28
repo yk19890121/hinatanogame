@@ -44,7 +44,7 @@ const UI = (() => {
     click('loadRetry', () => game.enterStage(game.lessonIndex));
     click('loadBack', () => {
       game.cancelLesson();
-      if (game.daily) Family.leave();
+      if (game.daily || game.albumRun) Family.leave();
       else game.openSelect();
     });
     initReading();
@@ -65,7 +65,7 @@ const UI = (() => {
     });
     syncMode();
     click('btnOverRetry', () => game.startStage(game.stageIdx));
-    click('btnOverSel', () => game.toSelect());
+    click('btnOverSel', () => game.albumRun ? Family.leave() : game.toSelect());
     click('btnSettings', () => openSettings('title'));
     click('btnFull', toggleFull);
     click('btnSelBack', () => {
@@ -112,20 +112,23 @@ const UI = (() => {
     click('btnRetry', () => game.enterStage(game.stageIdx));
     click('btnPauseDaily', () => Family.leave());
     click('btnPausePlayer', () => Family.leave(Family.pick));
-    click('btnToSelect', () => {
+    function chooseStage() {
       // ステージを自由に選んだ後は、今日の進み具合を変えない。
-      if (game.daily) titleMode = 'normal';
+      if (game.daily || game.albumRun) titleMode = 'normal';
+      game.albumRun = null;
       game.daily = null;
       game.toSelect();
-    });
+    }
+    click('btnToSelect', chooseStage);
     click('btnNext', () => {
+      if (game.albumRun) return Family.leave();
       if (game.daily) return Family.next();
       const last = game.stageIdx >= STAGES.length - 1;
       if (last) game.toSelect();
       else game.enterStage(game.stageIdx + 1);
     });
     click('btnAgain', () => game.enterStage(game.stageIdx));
-    click('btnClearSel', () => game.daily ? Family.leave() : game.toSelect());
+    click('btnClearSel', () => game.daily ? Family.leave() : chooseStage());
     click('btnVoice', () => game.repeatQuestion());
     document.querySelectorAll('.seg').forEach((seg) => {
       seg.addEventListener('click', (e) => {
@@ -160,7 +163,8 @@ const UI = (() => {
     if (name === 'select') refreshCards();
     if (name === 'pause') {
       $('banner').replaceChildren();
-      $('btnPauseDaily').hidden = !game.daily;
+      $('btnPauseDaily').hidden = !game.daily && !game.albumRun;
+      $('btnPauseDaily').textContent = game.albumRun ? 'シールちょうへ' : 'きょうの もんだいへ';
     }
     document.body.classList.toggle('in-menu', !!name);
   }
@@ -192,7 +196,7 @@ const UI = (() => {
     });
     click('btnReadBack', () => {
       Sound.play('select');
-      if (game.daily) Family.leave();
+      if (game.daily || game.albumRun) Family.leave();
       else game.toSelect();
     });
     window.addEventListener('resize', () => { if (screens.read.classList.contains('on')) layoutReading(true); });
@@ -549,6 +553,7 @@ const UI = (() => {
     $('btnAgain').hidden = !!game.daily;
     $('btnClearSel').textContent = game.daily ? 'きょうの もんだいへ' : 'ステージを えらぶ';
     if (game.daily) Family.clear();
+    if (game.albumRun) $('btnNext').textContent = 'シールちょうへ';
     if (!(game.kokugo && Kokugo.sample)) Family.reward(r.earned);
     renderLog(r.log || []);
     show('clear');
@@ -556,6 +561,7 @@ const UI = (() => {
 
   /* ---------------- ゲームオーバー（オトナモード） ---------------- */
   function showOver(r) {
+    $('btnOverSel').textContent = game.albumRun ? 'シールちょうへ' : 'ステージを えらぶ';
     $('overLevel').textContent = `おとなモード・レベル${r.lv}・ステージ${r.stage + 1}`;
     $('overTitle').textContent = r.kind === 'time' ? 'タイムアップ！' : 'ゲームオーバー';
     $('overMsg').textContent = `${r.correct}もん せいかい！ よく がんばったね！`;

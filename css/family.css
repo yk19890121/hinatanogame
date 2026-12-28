@@ -172,6 +172,9 @@
 .seal-slot .seal-button { position:relative; width:100%; min-height:40px; padding-bottom:5px }
 .seal-slot .seal { width:var(--disk) }
 .seal-slot .seal.empty { background:#ffffffaa; border:2px dashed #a2afc8; font-size:calc(var(--disk) * .6) }
+.seal-slot .seal-play { padding:0; min-height:44px; border-radius:12px }
+.seal-play .seal.empty:not(.tried) { color:#506db5; border-color:#92ace2; font-size:calc(var(--disk) * .39); padding-left:.13em }
+.seal-play:active .seal.empty { background:#dceaff }
 .seal-slot .seal.tried { background:#fff0c2; color:#e48900; border-color:#eda52b }
 .seal-slot .best-stars { position:absolute; bottom:0; border-radius:1em; padding:.08em .34em; color:#ffdf5b; background:#293765; font-size:calc(var(--disk) * .25); -webkit-text-stroke:0 }
 @media(max-width:620px) {
