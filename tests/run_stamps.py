@@ -28,8 +28,8 @@ with sync_playwright() as pw:
     }""")
     click('#album')
     assert '2 / 192' in p.inner_text('.seal-total')
-    p.select_option('.album-bar select','5')
-    assert ev("document.querySelector('.seal').dataset.seal==='dragon5'")
+    p.select_option('.album-bar select','word')
+    assert ev("document.querySelector('.highlight .seal').dataset.seal==='dragon5'")
     click('#familyBack')
     click('#today')
     click('#startDaily')
@@ -84,16 +84,27 @@ with sync_playwright() as pw:
     click('#album')
     assert '192 / 192' in p.inner_text('.seal-total')
     assert ev("""()=>{
-        const keys=new Set();
-        for(let i=0;i<48;i++){
-            document.querySelectorAll('.seal-book .seal').forEach(s=>keys.add(s.dataset.seal));
-            document.querySelector('#nextPage').click();
-        }
-        return keys.size;
+        const seals=[...document.querySelectorAll('.seal-book .seal')];
+        return new Set(seals.map(s=>s.dataset.seal)).size;
     }""")==192
-    assert ev("""async()=>Promise.all([...document.querySelectorAll('.seal-book .seal-art')].map(async a=>{
+    assert ev("""async()=>Promise.all([...document.querySelectorAll('.seal-book > .seal-row:nth-child(2) .seal-art')].map(async a=>{
         const img=new Image();img.src=a.style.backgroundImage.split('"')[1];await img.decode();return img.naturalWidth;
     }))""")==[1448]*4
+    for width,height,minimum in [(933,693,40),(667,375,24),(568,320,8),(1024,768,40)]:
+        p.set_viewport_size(dict(width=width,height=height))
+        assert ev("""()=>{
+          const book=document.querySelector('.seal-book');
+          const bottom=book.getBoundingClientRect().bottom;
+          const top=book.firstChild.getBoundingClientRect().bottom;
+          return [...book.querySelectorAll('.seal')].filter(el=>{
+            const r=el.getBoundingClientRect();
+            return r.top>=top && r.bottom<=bottom;
+          }).length;
+        }""")>=minimum, width
+    p.select_option('.album-bar select','adult')
+    click('.highlight .seal-button')
+    assert 'おとな' in p.inner_text('dialog')
+    click('dialog button')
     click('#familyBack')
     click('#switchPlayer')
     click('.person:first-child')

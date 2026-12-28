@@ -3,6 +3,7 @@ const Family = (() => {
   const $ = id => document.getElementById(id);
   const root = $('scrFamily');
   const subjects = Players.subjects;
+  const shortNames = { blocks: 'つみき', pieces: 'かたち', word: 'ぶんしょう' };
   let game, syncMode, syncSettings, soundSettings;
   const node = (tag, cls, text = '') => {
     const el = document.createElement(tag);
@@ -26,7 +27,6 @@ const Family = (() => {
     const day = Players.data?.day;
     const finished = day && day.done === day.items.length;
     const next = day?.items[day.done]?.id;
-    const shortNames = { blocks: 'つみき', pieces: 'かたち', word: 'ぶんしょう' };
     // [ポーズ, ふきだし, セリフの id（content/voice/lines.json。おうちの ひと向けの 設定は 声なし）]
     const [pose, line, voice] = {
       create: ['wave', 'なんて よぼう？', 'g_create'],
@@ -322,40 +322,72 @@ const Family = (() => {
   const collected = pages => pages.reduce((sum,p) => sum + p.count,0);
   function album(target = Players.get('lastSeal',{}),date) {
     const pages = Players.collection();
-    const index = Math.max(0,pages.findIndex(p => p.id===target.id && p.lv===target.lv));
-    const page = pages[index];
     const panel = journal('シールちょう','album',date);
+    panel.classList.add('album-panel');
     const bar = node('div','album-bar');
-    const select = node('select','');
-    select.setAttribute('aria-label','シールの ページ');
-    pages.forEach((p,j) => select.add(new Option(course(p)+'　'+p.count+'/4',j,false,j===index)));
-    select.onchange = () => album(pages[+select.value],date);
-    const turn = d => album(pages[(index+d+pages.length)%pages.length],date);
-    bar.append(button('prevPage','◀',() => turn(-1),'family-light'),select,
-      button('nextPage','▶',() => turn(1),'family-light'));
+    const jump = node('select','');
+    jump.setAttribute('aria-label','ゲームを さがす');
+    jump.add(new Option('ゲームを さがす',''));
+    for (const [id,s] of Object.entries(Players.albums)) {
+      const group = pages.filter(p => p.id===id);
+      jump.add(new Option(s.name+'　'+collected(group)+' / '+group.length*4,id));
+    }
+    bar.append(jump,node('strong','seal-total','あつめた シール　'+collected(pages)+' / '+pages.length*4+' まい'));
     const book = node('div','seal-book');
-    page.scores.forEach((stars,i) => {
-      const item = {...page,i};
-      const slot = node('div','seal-slot');
-      slot.append(node('b','','ステージ '+(i+1)));
-      if (stars>=2) {
-        const b = button('','',() => {
-          const d = node('dialog','seal-large');
-          d.append(seal(item),node('strong','',course(page)+'　ステージ '+(i+1)),
-            button('','とじる',()=>d.close(),'family-btn'));
-          panel.append(d);
-          d.onclose = () => d.remove();
-          d.showModal();
-        },'seal-button');
-        b.setAttribute('aria-label','ステージ '+(i+1)+' の シールを みる');
-        b.append(seal(item));
-        slot.append(b);
-      } else slot.append(node('span','seal empty','？'));
-      slot.append(node('span','best-stars','★'.repeat(stars)+'☆'.repeat(3-stars)));
-      book.append(slot);
+    const header = node('div','seal-head');
+    for (let i=0;i<2;i++) {
+      const row = node('div','seal-row');
+      row.append(node('span','','ステージ'));
+      STAGES.forEach((_,j) => row.append(node('b','',j+1)));
+      header.append(row);
+    }
+    book.append(header);
+    function enlarge(item,stars) {
+      const d = node('dialog','seal-large');
+      d.append(seal(item),node('strong','',course(item)+'　ステージ '+(item.i+1)),
+        node('b','best-stars','★'.repeat(stars)),button('','とじる',()=>d.close(),'family-btn'));
+      panel.append(d);
+      d.onclose = () => d.remove();
+      d.showModal();
+    }
+    const rows = pages.map(page => {
+      const row = node('div','seal-row');
+      const label = node('div','seal-label',shortNames[page.id] || Players.albums[page.id].name);
+      label.append(node('small','',(Learn.modes[page.id]?'コース':'レベル')+page.lv));
+      row.append(label);
+      page.scores.forEach((stars,i) => {
+        const item = {id:page.id,lv:page.lv,i};
+        const title = course(page)+' ステージ '+(i+1);
+        const slot = node('div','seal-slot');
+        if (stars>=2) {
+          const b = button('','',()=>enlarge(item,stars),'seal-button');
+          b.setAttribute('aria-label',title+' ほし '+stars+'つの シールを みる');
+          b.append(seal(item),node('span','best-stars','★'.repeat(stars)));
+          slot.append(b);
+        } else {
+          const empty = node('span',stars?'seal empty tried':'seal empty',stars?'★':'');
+          empty.setAttribute('role','img');
+          empty.setAttribute('aria-label',title+(stars?' ほし 1つ':' まだ'));
+          slot.append(empty);
+        }
+        row.append(slot);
+      });
+      book.append(row);
+      return row;
     });
-    panel.append(bar,book,node('strong','seal-total','あつめた シール　'+collected(pages)+' / '+pages.length*4+' まい'),
-      node('div','family-note','★★ か ★★★ で クリアすると、ステージごとに 1まい もらえるよ！'));
+    panel.append(bar,book,node('div','family-note','○ まだ　　★ あと ひとつ　　★★・★★★ で シール ゲット！'));
+    function focusPage(id,lv) {
+      const row = rows[pages.findIndex(p => p.id===id && p.lv===lv)];
+      if (!row) return;
+      book.querySelector('.highlight')?.classList.remove('highlight');
+      row.classList.add('highlight');
+      book.scrollTop = row.offsetTop - header.offsetHeight;
+    }
+    jump.onchange = () => {
+      focusPage(jump.value,1);
+      jump.value = '';
+    };
+    focusPage(target.id,target.lv);
   }
 
   function records(date = new Date()) {
