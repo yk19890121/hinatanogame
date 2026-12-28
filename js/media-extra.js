@@ -274,5 +274,45 @@ Object.assign(MEDIA.voice, {
     "src": "assets/voice/lines/next_kokugo.mp3",
     "line": "つぎは こくご！",
     "duration": 1.608
+  },
+  "line_next_word": {
+    "src": "assets/voice/lines/next_word.mp3",
+    "line": "つぎは ぶんしょう！",
+    "duration": 1.824
+  },
+  "line_next_seasons": {
+    "src": "assets/voice/lines/next_seasons.mp3",
+    "line": "つぎは きせつ！",
+    "duration": 1.32
+  },
+  "line_next_flags": {
+    "src": "assets/voice/lines/next_flags.mp3",
+    "line": "つぎは こっき！",
+    "duration": 1.656
+  },
+  "line_next_odd": {
+    "src": "assets/voice/lines/next_odd.mp3",
+    "line": "つぎは なかまはずれ！",
+    "duration": 2.04
+  },
+  "line_next_blocks": {
+    "src": "assets/voice/lines/next_blocks.mp3",
+    "line": "つぎは つみき！",
+    "duration": 1.728
+  },
+  "line_next_pieces": {
+    "src": "assets/voice/lines/next_pieces.mp3",
+    "line": "つぎは かたち！",
+    "duration": 1.632
+  },
+  "line_next_space": {
+    "src": "assets/voice/lines/next_space.mp3",
+    "line": "つぎは うちゅう！",
+    "duration": 1.488
+  },
+  "line_next_heritage": {
+    "src": "assets/voice/lines/next_heritage.mp3",
+    "line": "つぎは せかいいさん！",
+    "duration": 2.088
   }
 });
